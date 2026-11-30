@@ -1294,3 +1294,4 @@ h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;color:#1b2a44}
 .cta-band{background:#1b2a44}
 .foot-brand span{font-family:"Newsreader",Georgia,serif;text-transform:none;letter-spacing:0;font-size:24px;color:#f7f6f2}.foot-brand small{display:none}.wrap{width:min(1280px,100% - 48px)}
 .logo-mark{width:40px;height:40px}.foot-brand img{width:44px;height:44px}
+.logo-mark{width:52px!important;height:52px!important}.logo-txt{font-size:26px}.foot-brand img{width:64px!important;height:64px!important}.foot-brand span{font-size:28px}@media(max-width:639px){.logo-mark{width:44px!important;height:44px!important}.logo-txt{font-size:20px}}

@@ -130,3 +130,13 @@ p, li, dd, h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 
 /* logo écusson */
 .g-mark { width: 40px; height: 40px; color: inherit; margin-right: 12px; }
+
+/* logo plus voyant dans l'en-tête et le pied de page */
+.nav__logo img.g-mark { width: 52px; height: 52px; margin-right: 12px; }
+.nav__logo { font-size: 26px; }
+.footer .nav__logo img.g-mark { width: 64px; height: 64px; }
+.footer .nav__logo { font-size: 28px; }
+@media (max-width: 639px) {
+  .nav__logo img.g-mark { width: 44px; height: 44px; margin-right: 8px; }
+  .nav__logo { font-size: clamp(18px, 5vw, 22px); }
+}
