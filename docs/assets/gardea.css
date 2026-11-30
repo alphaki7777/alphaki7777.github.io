@@ -127,3 +127,6 @@ p, li, dd, h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 .step__when { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .step h3, .step > p:last-child { padding-inline: 8px; }
 .step h3 { font-weight: 500; }
+
+/* logo écusson */
+.g-mark { width: 40px; height: 40px; color: inherit; margin-right: 12px; }
