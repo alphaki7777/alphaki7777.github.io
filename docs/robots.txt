@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /outils/
+Disallow: /logos/
 
-Sitemap: https://www.votre-domaine.fr/sitemap.xml
+Sitemap: https://alphaki7777.github.io/sitemap.xml

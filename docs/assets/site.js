@@ -1,4 +1,4 @@
-/* Gardéa : script commun à toutes les pages.
+/* Le Mans Conciergerie : script commun à toutes les pages.
    Chaque bloc ne s'active que si les éléments concernés existent sur la page. */
 document.documentElement.classList.add('js');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -80,7 +80,7 @@ function trackLead(name) {
   if (window.fbq) fbq('track', 'Lead');
 }
 function sendForm(data) {
-  data.access_key = WEB3FORMS_KEY; data.from_name = 'Site Gardéa' + (EN ? ' (EN)' : ''); if (EN) { data.subject = '[EN] ' + data.subject; data.langue = 'anglais (version EN du site)'; } data.provenance = sourceInfo();
+  data.access_key = WEB3FORMS_KEY; data.from_name = 'Site Le Mans Conciergerie' + (EN ? ' (EN)' : ''); if (EN) { data.subject = '[EN] ' + data.subject; data.langue = 'anglais (version EN du site)'; } data.provenance = sourceInfo();
   return fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
     .then(r => r.json()).then(r => { if (String(r.success) !== 'true') throw new Error(r.message); return r; });
 }
@@ -347,7 +347,7 @@ if (cform) {
     const btn = $('button[type=submit]', cform); btn.disabled = true;
     msg.className = 'msg'; msg.textContent = L('Envoi en cours…', 'Sending…');
     const data = Object.fromEntries(new FormData(cform));
-    data.subject = 'Gardéa : propriétaire pilote – ' + data.nom + ' (' + data.type_logement + ', ' + data.quartier + ')';
+    data.subject = 'Le Mans Conciergerie : propriétaire pilote – ' + data.nom + ' (' + data.type_logement + ', ' + data.quartier + ')';
     data.replyto = data.email;
     sendForm(data).then(() => {
       msg.className = 'msg ok'; msg.textContent = L('Merci ' + data.nom.split(' ')[0] + ', votre demande est bien envoyée. Je vous rappelle rapidement pour fixer un rendez-vous.', 'Thank you ' + data.nom.split(' ')[0] + ', your request has been sent. I\'ll call you back shortly to arrange a visit.');
@@ -480,7 +480,7 @@ $$('[data-tiers]').forEach(box => {
   draw(+range.value);
 });
 
-/* ---------- Gardéa : offre de lancement, avis Google, calculateur des tarifs ---------- */
+/* ---------- Le Mans Conciergerie : offre de lancement, avis Google, calculateur des tarifs ---------- */
 // Offre de lancement : retirée automatiquement après la date de data-offre-fin (outils/config.py)
 (() => {
   const fin = document.body.dataset.offreFin;
