@@ -209,3 +209,4 @@ p, li, dd, h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 @media (max-width: 1023px) { .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .article-side { position: static; margin-top: 32px; } }
 @media (max-width: 599px) { .posts { grid-template-columns: minmax(0, 1fr); } }
 .prose ol { list-style: decimal; padding-left: 1.4em; } .prose ul { list-style: disc; } .prose li { margin: 4px 0; } .zone-inline, .side-links, .toc ol { list-style: none; } .toc ol { list-style: decimal; }
+@media (max-width: 599px) { .pit-steps .rows__value { display: block; width: auto; max-width: none; white-space: normal; } }
