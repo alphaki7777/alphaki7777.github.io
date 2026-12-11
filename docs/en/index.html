@@ -155,22 +155,32 @@
           </ul>
         </div>
         <form class="form span-6 start-7" action="https://api.web3forms.com/submit" method="post" data-endpoint="https://api.web3forms.com/submit"
-              data-sent="Message sent, thank you. I will call you back within 24 hours to arrange the visit."
+              data-sent="Thank you, it’s on its way to me. I will call you back within 24 hours to arrange the visit. Speak soon, Roman." data-steps
               data-sending="Sending…" data-fix="{n} field(s) to fix."
               data-failed="Your message could not be sent (connection problem). It is still in the form: try again, or email me at lemansconciergerie@gmail.com." novalidate>
           <input type="hidden" name="access_key" value="7c89f90e-c488-481c-9d68-d91c05da00f8">
           <input type="hidden" name="subject" value="Le Mans Conciergerie : nouveau propriétaire pilote (EN)">
           <input type="hidden" name="from_name" value="Site Le Mans Conciergerie">
           <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" hidden>
-          <div class="field"><label for="f-nom">Full name</label><input id="f-nom" name="nom" autocomplete="name" required data-error="Write your name."></div>
-          <div class="field"><label for="f-tel">Phone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required data-error="Write a number to call you back."></div>
-          <div class="field field--full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-error="Write an address with an @."></div>
-          <div class="field"><label for="f-q">Area or town</label><select id="f-q" name="quartier" required data-error="Choose the area."><option value="">Choose</option><option value="Le Mans – centre-ville, Vieux-Mans">Le Mans – centre-ville, Vieux-Mans</option><option value="Le Mans – autres quartiers">Le Mans – autres quartiers</option><option value="Allonnes">Allonnes</option><option value="Coulaines">Coulaines</option><option value="Arnage">Arnage</option><option value="Changé">Changé</option><option value="Sargé-lès-Le Mans">Sargé-lès-Le Mans</option><option value="La Chapelle-Saint-Aubin">La Chapelle-Saint-Aubin</option><option value="Ruaudin">Ruaudin</option><option value="Yvré-l'Évêque">Yvré-l'Évêque</option><option value="Saint-Saturnin">Saint-Saturnin</option><option value="Mulsanne">Mulsanne</option><option value="Autre commune voisine">Autre commune voisine</option></select></div>
-          <div class="field"><label for="f-type">Type of property</label><select id="f-type" name="type_logement" required data-error="Choose the type."><option value="">Choose</option><option value="Studio">Studio</option><option value="T2">T2</option><option value="T3">T3</option><option value="T4 or larger">T4 or larger</option><option value="House">House</option></select></div>
-          <div class="field field--full"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
-          <p class="t-small">Never send codes, keys or Airbnb or Booking logins here.</p>
-          <div class="field field--full field--check"><input id="f-ok" name="consentement" type="checkbox" value="oui" required data-error="Tick the box to send."><label for="f-ok">I agree that Le Mans Conciergerie may use this information to contact me about my property. <a class="link" href="../en/privacy.html">Privacy</a></label></div>
-          <div class="btn-row"><button class="btn btn--primary" type="submit">Get a call back within 24 hours</button></div>
+          <p class="fsteps__bar" aria-hidden="true"><span></span></p>
+          <fieldset class="fstep" data-title="Your property">
+            <legend class="fstep__legend">Your property</legend>
+            <div class="field"><label for="f-q">Area or town</label><select id="f-q" name="quartier" required data-error="Choose the area."><option value="">Choose</option><option value="Le Mans – centre-ville, Vieux-Mans">Le Mans – centre-ville, Vieux-Mans</option><option value="Le Mans – autres quartiers">Le Mans – autres quartiers</option><option value="Allonnes">Allonnes</option><option value="Coulaines">Coulaines</option><option value="Arnage">Arnage</option><option value="Changé">Changé</option><option value="Sargé-lès-Le Mans">Sargé-lès-Le Mans</option><option value="La Chapelle-Saint-Aubin">La Chapelle-Saint-Aubin</option><option value="Ruaudin">Ruaudin</option><option value="Yvré-l'Évêque">Yvré-l'Évêque</option><option value="Saint-Saturnin">Saint-Saturnin</option><option value="Mulsanne">Mulsanne</option><option value="Autre commune voisine">Autre commune voisine</option></select></div>
+            <div class="field"><label for="f-type">Type of property</label><select id="f-type" name="type_logement" required data-error="Choose the type."><option value="">Choose</option><option value="Studio">Studio</option><option value="T2">T2</option><option value="T3">T3</option><option value="T4 or larger">T4 or larger</option><option value="House">House</option></select></div>
+          </fieldset>
+          <fieldset class="fstep" data-title="Your details">
+            <legend class="fstep__legend">Your details</legend>
+            <div class="field"><label for="f-nom">Full name</label><input id="f-nom" name="nom" autocomplete="name" required minlength="2" data-error="Write your name."></div>
+            <div class="field"><label for="f-tel">Phone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9+ .]{10,20}" data-error="Write a phone number, e.g. +44 7700 900123."></div>
+            <div class="field field--full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-error="Write a full address, with an @ and a dot."></div>
+          </fieldset>
+          <fieldset class="fstep" data-title="Your message">
+            <legend class="fstep__legend">Your message</legend>
+            <div class="field field--full"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message" rows="3" placeholder="For example: one-bed flat near the station, already on Airbnb."></textarea></div>
+            <p class="t-small">Never send codes, keys or Airbnb or Booking logins here.</p>
+            <div class="field field--full field--check"><input id="f-ok" name="consentement" type="checkbox" value="oui" required data-error="Tick the box so I can contact you."><label for="f-ok">I agree that Le Mans Conciergerie may use this information to contact me about my property. <a class="link" href="../en/privacy.html">Privacy</a></label></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Get a call back within 24 hours</button></div>
+          </fieldset>
           <p class="form__status" role="status" data-form-status></p>
         </form>
       </div>

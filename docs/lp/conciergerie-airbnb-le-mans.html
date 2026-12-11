@@ -91,22 +91,32 @@
           </ul>
         </div>
         <form class="form span-6 start-7" action="https://api.web3forms.com/submit" method="post" data-endpoint="https://api.web3forms.com/submit"
-              data-sent="Message envoyé, merci. Je vous rappelle sous 24 h pour fixer le rendez-vous."
+              data-sent="Merci, c’est bien reçu. Je vous rappelle sous 24&nbsp;h pour fixer le rendez-vous. À très vite, Roman." data-steps
               data-sending="Envoi…" data-fix="{n} champ(s) à corriger."
               data-failed="Votre message n’a pas pu être envoyé (problème de connexion). Il est toujours dans le formulaire : réessayez, ou écrivez-moi à lemansconciergerie@gmail.com." novalidate>
           <input type="hidden" name="access_key" value="7c89f90e-c488-481c-9d68-d91c05da00f8">
           <input type="hidden" name="subject" value="Le Mans Conciergerie : demande via annonce Google (conciergerie)">
           <input type="hidden" name="from_name" value="Site Le Mans Conciergerie">
           <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" hidden>
-          <div class="field"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required data-error="Écrivez votre nom."></div>
-          <div class="field"><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required data-error="Écrivez un numéro pour vous rappeler."></div>
-          <div class="field field--full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-error="Écrivez une adresse avec un @."></div>
-          <div class="field"><label for="f-q">Quartier ou commune</label><select id="f-q" name="quartier" required data-error="Choisissez le quartier."><option value="">Choisir</option><option value="Le Mans – centre-ville, Vieux-Mans">Le Mans – centre-ville, Vieux-Mans</option><option value="Le Mans – autres quartiers">Le Mans – autres quartiers</option><option value="Allonnes">Allonnes</option><option value="Coulaines">Coulaines</option><option value="Arnage">Arnage</option><option value="Changé">Changé</option><option value="Sargé-lès-Le Mans">Sargé-lès-Le Mans</option><option value="La Chapelle-Saint-Aubin">La Chapelle-Saint-Aubin</option><option value="Ruaudin">Ruaudin</option><option value="Yvré-l'Évêque">Yvré-l'Évêque</option><option value="Saint-Saturnin">Saint-Saturnin</option><option value="Mulsanne">Mulsanne</option><option value="Autre commune voisine">Autre commune voisine</option></select></div>
-          <div class="field"><label for="f-type">Type de logement</label><select id="f-type" name="type_logement" required data-error="Choisissez le type."><option value="">Choisir</option><option value="Studio">Studio</option><option value="T2">T2</option><option value="T3">T3</option><option value="T4 et plus">T4 et plus</option><option value="Maison">Maison</option></select></div>
-          <div class="field field--full"><label for="f-msg">Message (facultatif)</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
-          <p class="t-small">Ne m'envoyez jamais de codes, de clés ou d'identifiants Airbnb ou Booking ici.</p>
-          <div class="field field--full field--check"><input id="f-ok" name="consentement" type="checkbox" value="oui" required data-error="Cochez la case pour envoyer."><label for="f-ok">J'accepte que Le Mans Conciergerie utilise ces informations pour me recontacter au sujet de mon logement. <a class="link" href="../confidentialite.html">Confidentialité</a></label></div>
-          <div class="btn-row"><button class="btn btn--primary" type="submit">Être rappelé sous 24 h</button></div>
+          <p class="fsteps__bar" aria-hidden="true"><span></span></p>
+          <fieldset class="fstep" data-title="Votre logement">
+            <legend class="fstep__legend">Votre logement</legend>
+            <div class="field"><label for="f-q">Quartier ou commune</label><select id="f-q" name="quartier" required data-error="Choisissez le quartier ou la commune."><option value="">Choisir</option><option value="Le Mans – centre-ville, Vieux-Mans">Le Mans – centre-ville, Vieux-Mans</option><option value="Le Mans – autres quartiers">Le Mans – autres quartiers</option><option value="Allonnes">Allonnes</option><option value="Coulaines">Coulaines</option><option value="Arnage">Arnage</option><option value="Changé">Changé</option><option value="Sargé-lès-Le Mans">Sargé-lès-Le Mans</option><option value="La Chapelle-Saint-Aubin">La Chapelle-Saint-Aubin</option><option value="Ruaudin">Ruaudin</option><option value="Yvré-l'Évêque">Yvré-l'Évêque</option><option value="Saint-Saturnin">Saint-Saturnin</option><option value="Mulsanne">Mulsanne</option><option value="Autre commune voisine">Autre commune voisine</option></select></div>
+            <div class="field"><label for="f-type">Type de logement</label><select id="f-type" name="type_logement" required data-error="Choisissez le type de logement."><option value="">Choisir</option><option value="Studio">Studio</option><option value="T2">T2</option><option value="T3">T3</option><option value="T4 et plus">T4 et plus</option><option value="Maison">Maison</option></select></div>
+          </fieldset>
+          <fieldset class="fstep" data-title="Vos coordonnées">
+            <legend class="fstep__legend">Vos coordonnées</legend>
+            <div class="field"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required minlength="2" data-error="Écrivez votre nom, pour savoir qui rappeler."></div>
+            <div class="field"><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9+ .]{10,20}" data-error="Écrivez un numéro à 10 chiffres, par exemple 06 12 34 56 78."></div>
+            <div class="field field--full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-error="Écrivez une adresse complète, avec un @ et un point."></div>
+          </fieldset>
+          <fieldset class="fstep" data-title="Votre message">
+            <legend class="fstep__legend">Votre message</legend>
+            <div class="field field--full"><label for="f-msg">Message (facultatif)</label><textarea id="f-msg" name="message" rows="3" placeholder="Par exemple : T2 près de la gare, déjà sur Airbnb, je cherche quelqu’un pour les ménages du week-end."></textarea></div>
+            <p class="t-small">Ne m'envoyez jamais de codes, de clés ou d'identifiants Airbnb ou Booking ici.</p>
+            <div class="field field--full field--check"><input id="f-ok" name="consentement" type="checkbox" value="oui" required data-error="Cochez la case pour que je puisse vous recontacter."><label for="f-ok">J'accepte que Le Mans Conciergerie utilise ces informations pour me recontacter au sujet de mon logement. <a class="link" href="../confidentialite.html">Confidentialité</a></label></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Être rappelé sous 24 h</button></div>
+          </fieldset>
           <p class="form__status" role="status" data-form-status></p>
         </form>
       </div>
