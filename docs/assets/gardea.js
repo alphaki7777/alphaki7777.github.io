@@ -48,6 +48,47 @@
     f.className = 'map'; f.src = box.dataset.mapSrc; f.title = box.dataset.mapTitle; f.loading = 'lazy';
     box.replaceWith(f);
   }));
+  // simulateur de revenus (accueil) : fourchette indicative calculée dans le navigateur, hypothèses dans data-sim (outils/config.py)
+  $$('form[data-sim]').forEach(f => {
+    const cfg = JSON.parse(f.dataset.sim), out = k => $(`[data-o=${k}]`, f), c = $('[name=couchages]', f);
+    const r10 = n => Math.round(n / 10) * 10, range = (a, b) => fmt(r10(a)).replace(/\s*€\s*/, '') + ' – ' + fmt(r10(b));
+    const draw = () => {
+      const [lo, hi, cmin, cmax] = cfg.types[$('[name=type]', f).value];
+      const n = Math.min(12, Math.max(1, Math.round(+c.value || 1)));
+      const pos = Math.min(1, Math.max(0, (n - cmin) / ((cmax - cmin) || 1)));
+      const prix = lo + (hi - lo) * pos, [n0, n1] = cfg.nuits;
+      out('prix').textContent = fmt(Math.round(prix / 5) * 5) + (EN ? ' / night' : ' / nuit');
+      out('brut').textContent = range(prix * n0, prix * n1);
+      out('com').textContent = range(prix * n0 * cfg.com, prix * n1 * cfg.com);
+      out('net').textContent = range(prix * n0 * (1 - cfg.com), prix * n1 * (1 - cfg.com));
+    };
+    $$('[data-step]', f).forEach(b => b.addEventListener('click', () => { c.value = Math.min(12, Math.max(1, (+c.value || 1) + +b.dataset.step)); draw(); }));
+    f.addEventListener('input', draw); f.addEventListener('change', draw); f.addEventListener('submit', e => e.preventDefault()); draw();
+    // « Recevoir mon estimation détaillée » : reporte le quartier et le type dans le formulaire de contact
+    $('[data-sim-go]', f)?.addEventListener('click', () => {
+      const form = $('#contact form'); if (!form) return;
+      const set = (sel, v) => { const el = $(sel, form); if (el && [...el.options].some(o => o.value === v)) el.value = v; };
+      set('[name=quartier]', $('[name=quartier]', f).value); set('[name=type_logement]', $('[name=type]', f).value);
+      const msg = $('[name=message]', form);
+      if (msg && !msg.value) msg.value = (EN ? 'Estimator: ' : 'Simulateur : ') + $('[name=type]', f).value + ', ' + c.value + (EN ? ' beds, ' : ' couchages, ') + out('brut').textContent + (EN ? ' a month.' : ' par mois.');
+      track('simulateur_estimation');
+    });
+  });
+  // apparition douce au défilement (fondu + léger glissement), jamais sous prefers-reduced-motion ni sans JavaScript
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    $$('[data-reveal]').forEach(el => { if (el.getBoundingClientRect().top > innerHeight * 0.9) { el.classList.add('rv'); io.observe(el); } });
+  }
+  // en-tête : ombre légère dès qu'on a quitté le haut de la page
+  const bar = $('.nav');
+  if (bar) { const on = () => bar.classList.toggle('is-scrolled', scrollY > 8); on(); addEventListener('scroll', on, { passive: true }); }
+  // barre de progression de lecture (articles du blog)
+  const art = $('article.prose, main article');
+  if (art && /\/blog\//.test(location.pathname)) {
+    const p = document.createElement('div'); p.className = 'read-progress'; p.setAttribute('aria-hidden', 'true'); document.body.append(p);
+    const upd = () => { const r = art.getBoundingClientRect(), h = r.height - innerHeight; p.style.transform = `scaleX(${Math.min(1, Math.max(0, h > 0 ? -r.top / h : 1))})`; };
+    upd(); addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd);
+  }
   // bandeau de consentement : seulement si Google Tag Manager est configuré (config.GTM_ID), choix gardé 6 mois
   if (typeof window.lmcLoadGTM === 'function') {
     const KEY = 'lmc-consent', SIX_MOIS = 15552000000;
