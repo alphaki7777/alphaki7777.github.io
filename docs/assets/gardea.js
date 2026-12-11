@@ -21,5 +21,16 @@
     };
     f.addEventListener('input', draw); f.addEventListener('change', draw); f.addEventListener('submit', e => e.preventDefault()); draw();
   });
+  // Formulaire : état visible et annonce adaptée (succès poli, erreur prioritaire), sans toucher à l'envoi du kit
+  $$('form.form [data-form-status]').forEach(st => {
+    const form = st.closest('form');
+    new MutationObserver(() => {
+      const t = st.textContent.trim();
+      const state = !t ? '' : t === form.dataset.sent ? 'ok' : (t === form.dataset.failed || /\d/.test(t) && t === (form.dataset.fix || '').replace('{n}', t.match(/\d+/)[0])) ? 'err' : 'info';
+      st.dataset.state = state;
+      st.setAttribute('role', state === 'err' ? 'alert' : 'status');
+      if (state === 'ok' || state === 'err' && t === form.dataset.failed) { st.tabIndex = -1; st.focus({ preventScroll: false }); }
+    }).observe(st, { childList: true, characterData: true, subtree: true });
+  });
   $$('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 })();

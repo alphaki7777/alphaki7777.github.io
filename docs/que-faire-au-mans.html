@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Que faire au Mans ? Visites, sorties, événements</title>
-<meta name="description" content="Que faire au Mans : Cité Plantagenêt, cathédrale, muraille romaine, circuit des 24 Heures, Arche de la Nature, abbaye de l'Épau et rillettes.">
+<title>Que faire au Mans : sorties, visites | Le Mans Conciergerie</title>
+<meta name="description" content="Que faire au Mans ? Vieux-Mans, circuit, musées, parcs et sorties : la sélection de Le Mans Conciergerie pour vos voyageurs. Découvrez nos idées.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#efe9e0">
 <meta name="geo.region" content="FR-72">
@@ -20,16 +20,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Le Mans Conciergerie">
-<meta property="og:title" content="Que faire au Mans ? Le guide">
-<meta property="og:description" content="Que faire au Mans : Cité Plantagenêt, cathédrale, muraille romaine, circuit des 24 Heures, Arche de la Nature, abbaye de l'Épau et rillettes.">
+<meta property="og:title" content="Que faire au Mans : sorties, visites | Le Mans Conciergerie">
+<meta property="og:description" content="Que faire au Mans ? Vieux-Mans, circuit, musées, parcs et sorties : la sélection de Le Mans Conciergerie pour vos voyageurs. Découvrez nos idées.">
 <meta property="og:url" content="https://alphaki7777.github.io/que-faire-au-mans.html">
 <meta property="og:image" content="https://alphaki7777.github.io/images/partage-gardea.jpg">
 <meta property="og:image:alt" content="Que faire au Mans ? Le guide">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&amp;family=Hanken+Grotesk:wght@400..600&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&amp;family=Hanken+Grotesk:wght@400..600&amp;display=swap"></noscript>
+<link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script type="application/ld+json">
 {
@@ -165,6 +162,7 @@
   ]
 }
 </script>
+<!-- Mesure d'audience sans cookies (Plausible ou Umami) : désactivée. Pour l'activer, voir STATS dans outils/config.py. -->
 </head>
 <body data-root="" data-page="activites" data-reviews="">
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -211,10 +209,11 @@
   <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16l1.6-5A2 2 0 0 1 7.5 9.6h9a2 2 0 0 1 1.9 1.4L20 16v3H4z"/><path d="M4 16h16"/><circle cx="7.5" cy="16.5" r="1"/><circle cx="16.5" cy="16.5" r="1"/></symbol>
   <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 </svg>
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a href="index.html" class="logo" aria-label="Le Mans Conciergerie, Conciergerie au Mans, accueil"><img loading="lazy" class="logo-mark" src="images/logo-ecusson-entete.svg" alt="" width="40" height="40"><span class="logo-txt">Le Mans Conciergerie<small>Conciergerie au Mans</small></span></a>
+    <a href="index.html" class="logo" aria-label="Le Mans Conciergerie, Conciergerie au Mans, accueil"><img class="logo-mark" src="images/logo-ecusson-entete.svg" alt="" width="40" height="40"><span class="logo-txt">Le Mans Conciergerie<small>Conciergerie au Mans</small></span></a>
     <div class="lang-sw" role="group" aria-label="Langue"><a href="que-faire-au-mans.html" lang="fr" hreflang="fr" aria-current="true" aria-label="Version française">FR</a><a href="en/things-to-do-in-le-mans.html" lang="en" hreflang="en" aria-label="English version">EN</a></div>
     <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><i></i><i></i></button>
     <nav class="menu" id="menu" aria-label="Navigation principale">
@@ -235,7 +234,7 @@
         <p class="lead rv" style="--d:.08s">Patrimoine, sport auto, nature, bonnes tables : l'essentiel à voir au Mans et autour.</p>
         <nav class="chips rv" style="--d:.14s" aria-label="Thèmes"><a href="#patrimoine">Patrimoine</a><a href="#sport-auto">Sport automobile</a><a href="#nature">Nature</a><a href="#sorties">Sorties et saveurs</a><a href="#evenements">Grands événements</a></nav>
       </div>
-      <figure class="phero-ph"><img loading="lazy" src="assets/img/activites/plantagenet.webp" alt="Le palais des Comtes du Maine et la cathédrale dans la Cité Plantagenêt" width="800" height="500" fetchpriority="high"></figure>
+      <figure class="phero-ph"><img src="assets/img/activites/plantagenet.webp" alt="Le palais des Comtes du Maine et la cathédrale dans la Cité Plantagenêt" fetchpriority="high" decoding="async" width="800" height="500" srcset="assets/img/activites/plantagenet.w400.webp 400w, assets/img/activites/plantagenet.webp 800w" sizes="(max-width: 1023px) calc(100vw - 32px), 560px"></figure>
     </div>
   </div>
 </section>
@@ -245,43 +244,43 @@
     <div class="theme" id="patrimoine">
       <h2 class="rv"><svg class="i"><use href="#i-church"/></svg>Patrimoine</h2>
       <div class="things">
-        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/plantagenet.webp" alt="Le palais des Comtes du Maine et la cathédrale dans la Cité Plantagenêt" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cite_Plantagenet_01.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="cite-plantagenet" aria-haspopup="dialog">Cité Plantagenêt</button></h3><p>Le Vieux-Mans : ruelles pavées et maisons à colombages, décor de nombreux films.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/cathedrale.webp" alt="La cathédrale Saint-Julien du Mans en automne" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cathedrale_St_Julien_ext_autumn.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="cathedrale-saint-julien" aria-haspopup="dialog">Cathédrale Saint-Julien</button></h3><p>Une cathédrale romane et gothique, avec un chœur et des vitraux remarquables.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/muraille.webp" alt="L'enceinte romaine du Mans et ses motifs de pierre" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_Enceinte_R01.jpg" rel="noopener" target="_blank">Marc Ryckaert</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-wall"/></svg></span><h3><button type="button" class="act-open" data-fiche="muraille-gallo-romaine" aria-haspopup="dialog">Muraille gallo-romaine</button></h3><p>Une enceinte romaine parmi les mieux conservées d'Europe, ornée de motifs en pierre.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.18s"><figure class="act-ph"><img src="assets/img/activites/chimeres.webp" alt="Projections lumineuses sur l'enceinte romaine pendant la Nuit des Chimères" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:La_nuit_des_Chim%C3%A8res_2015_-_enceinte_romaine_du_Mans.jpg" rel="noopener" target="_blank">Mila Simakova</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-sparkle"/></svg></span><h3><button type="button" class="act-open" data-fiche="nuit-des-chimeres" aria-haspopup="dialog">Nuit des Chimères</button></h3><p>L'été, des projections lumineuses animent les façades de la Cité Plantagenêt.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/plantagenet.webp" alt="Le palais des Comtes du Maine et la cathédrale dans la Cité Plantagenêt" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/plantagenet.w400.webp 400w, assets/img/activites/plantagenet.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cite_Plantagenet_01.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="cite-plantagenet" aria-haspopup="dialog">Cité Plantagenêt</button></h3><p>Le Vieux-Mans : ruelles pavées et maisons à colombages, décor de nombreux films.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/cathedrale.webp" alt="La cathédrale Saint-Julien du Mans en automne" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/cathedrale.w400.webp 400w, assets/img/activites/cathedrale.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cathedrale_St_Julien_ext_autumn.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="cathedrale-saint-julien" aria-haspopup="dialog">Cathédrale Saint-Julien</button></h3><p>Une cathédrale romane et gothique, avec un chœur et des vitraux remarquables.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/muraille.webp" alt="L'enceinte romaine du Mans et ses motifs de pierre" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/muraille.w400.webp 400w, assets/img/activites/muraille.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_Enceinte_R01.jpg" rel="noopener" target="_blank">Marc Ryckaert</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-wall"/></svg></span><h3><button type="button" class="act-open" data-fiche="muraille-gallo-romaine" aria-haspopup="dialog">Muraille gallo-romaine</button></h3><p>Une enceinte romaine parmi les mieux conservées d'Europe, ornée de motifs en pierre.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.18s"><figure class="act-ph"><img src="assets/img/activites/chimeres.webp" alt="Projections lumineuses sur l'enceinte romaine pendant la Nuit des Chimères" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/chimeres.w400.webp 400w, assets/img/activites/chimeres.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:La_nuit_des_Chim%C3%A8res_2015_-_enceinte_romaine_du_Mans.jpg" rel="noopener" target="_blank">Mila Simakova</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-sparkle"/></svg></span><h3><button type="button" class="act-open" data-fiche="nuit-des-chimeres" aria-haspopup="dialog">Nuit des Chimères</button></h3><p>L'été, des projections lumineuses animent les façades de la Cité Plantagenêt.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
       </div>
     </div>
     <div class="theme" id="sport-auto">
       <h2 class="rv"><svg class="i"><use href="#i-car"/></svg>Sport automobile</h2>
       <div class="things">
-        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/circuit.webp" alt="Le virage Porsche du circuit des 24 Heures" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Virage_du_circuit_des_24_heures.jpg" rel="noopener" target="_blank">Yvandathies</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="circuit-des-24-heures" aria-haspopup="dialog">Circuit des 24 Heures</button></h3><p>Le circuit de la Sarthe, dont une partie emprunte des routes ouvertes le reste de l'année.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/musee.webp" alt="Le bâtiment du musée des 24 Heures du Mans" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_automobile_de_la_Sarthe_2014.jpg" rel="noopener" target="_blank">Aviator12</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-car"/></svg></span><h3><button type="button" class="act-open" data-fiche="musee-des-24-heures-du-mans" aria-haspopup="dialog">Musée des 24 Heures du Mans</button></h3><p>L'histoire de la course et de ses voitures, à l'entrée du circuit.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/bugatti.webp" alt="Les stands et la ligne droite du circuit Bugatti" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Stands_du_Circuit_Bugatti.jpg" rel="noopener" target="_blank">Like tears in rain</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="circuit-bugatti" aria-haspopup="dialog">Circuit Bugatti</button></h3><p>Le circuit permanent, qui accueille notamment les courses de moto.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/circuit.webp" alt="Le virage Porsche du circuit des 24 Heures" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/circuit.w400.webp 400w, assets/img/activites/circuit.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Virage_du_circuit_des_24_heures.jpg" rel="noopener" target="_blank">Yvandathies</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="circuit-des-24-heures" aria-haspopup="dialog">Circuit des 24 Heures</button></h3><p>Le circuit de la Sarthe, dont une partie emprunte des routes ouvertes le reste de l'année.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/musee.webp" alt="Le bâtiment du musée des 24 Heures du Mans" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/musee.w400.webp 400w, assets/img/activites/musee.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_automobile_de_la_Sarthe_2014.jpg" rel="noopener" target="_blank">Aviator12</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-car"/></svg></span><h3><button type="button" class="act-open" data-fiche="musee-des-24-heures-du-mans" aria-haspopup="dialog">Musée des 24 Heures du Mans</button></h3><p>L'histoire de la course et de ses voitures, à l'entrée du circuit.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/bugatti.webp" alt="Les stands et la ligne droite du circuit Bugatti" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/bugatti.w400.webp 400w, assets/img/activites/bugatti.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Stands_du_Circuit_Bugatti.jpg" rel="noopener" target="_blank">Like tears in rain</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="circuit-bugatti" aria-haspopup="dialog">Circuit Bugatti</button></h3><p>Le circuit permanent, qui accueille notamment les courses de moto.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
       </div>
     </div>
     <div class="theme" id="nature">
       <h2 class="rv"><svg class="i"><use href="#i-leaf"/></svg>Nature</h2>
       <div class="things">
-        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/arche.webp" alt="L'Huisne à l'entrée de l'Arche de la Nature" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Huisne_Arche_de_la_Nature.JPG" rel="noopener" target="_blank">Le Mans (Wikimedia Commons)</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener" target="_blank">CC BY 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-leaf"/></svg></span><h3><button type="button" class="act-open" data-fiche="arche-de-la-nature" aria-haspopup="dialog">Arche de la Nature</button></h3><p>Un vaste espace naturel aux portes du Mans : forêt, prairies et chemins de balade.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/jardin.webp" alt="La roseraie du jardin des Plantes du Mans" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_jardin_des_Plantes_07.jpg" rel="noopener" target="_blank">Fab5669</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-leaf"/></svg></span><h3><button type="button" class="act-open" data-fiche="jardin-des-plantes" aria-haspopup="dialog">Jardin des Plantes</button></h3><p>Un jardin du XIXᵉ siècle, mi-à la française, mi-à l'anglaise, en plein centre.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/sarthe.webp" alt="La Sarthe le long du quai Louis-Blanc au Mans" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Sarthe_01.jpg" rel="noopener" target="_blank">Fab5669</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-water"/></svg></span><h3><button type="button" class="act-open" data-fiche="bords-de-sarthe" aria-haspopup="dialog">Bords de Sarthe</button></h3><p>Promenade le long de la rivière, au pied de la Cité Plantagenêt.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.18s"><figure class="act-ph"><img src="assets/img/activites/epau.webp" alt="La salle capitulaire de l'abbaye de l'Épau" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Yvre_-_Abbaye_Epau_01.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="abbaye-de-l-epau" aria-haspopup="dialog">Abbaye de l'Épau</button></h3><p>Une abbaye cistercienne du XIIIᵉ siècle, fondée par la reine Bérengère.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/arche.webp" alt="L'Huisne à l'entrée de l'Arche de la Nature" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/arche.w400.webp 400w, assets/img/activites/arche.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Huisne_Arche_de_la_Nature.JPG" rel="noopener" target="_blank">Le Mans (Wikimedia Commons)</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener" target="_blank">CC BY 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-leaf"/></svg></span><h3><button type="button" class="act-open" data-fiche="arche-de-la-nature" aria-haspopup="dialog">Arche de la Nature</button></h3><p>Un vaste espace naturel aux portes du Mans : forêt, prairies et chemins de balade.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/jardin.webp" alt="La roseraie du jardin des Plantes du Mans" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/jardin.w400.webp 400w, assets/img/activites/jardin.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_jardin_des_Plantes_07.jpg" rel="noopener" target="_blank">Fab5669</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-leaf"/></svg></span><h3><button type="button" class="act-open" data-fiche="jardin-des-plantes" aria-haspopup="dialog">Jardin des Plantes</button></h3><p>Un jardin du XIXᵉ siècle, mi-à la française, mi-à l'anglaise, en plein centre.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/sarthe.webp" alt="La Sarthe le long du quai Louis-Blanc au Mans" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/sarthe.w400.webp 400w, assets/img/activites/sarthe.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_-_Sarthe_01.jpg" rel="noopener" target="_blank">Fab5669</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-water"/></svg></span><h3><button type="button" class="act-open" data-fiche="bords-de-sarthe" aria-haspopup="dialog">Bords de Sarthe</button></h3><p>Promenade le long de la rivière, au pied de la Cité Plantagenêt.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.18s"><figure class="act-ph"><img src="assets/img/activites/epau.webp" alt="La salle capitulaire de l'abbaye de l'Épau" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/epau.w400.webp 400w, assets/img/activites/epau.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Yvre_-_Abbaye_Epau_01.jpg" rel="noopener" target="_blank">Selbymay</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-church"/></svg></span><h3><button type="button" class="act-open" data-fiche="abbaye-de-l-epau" aria-haspopup="dialog">Abbaye de l'Épau</button></h3><p>Une abbaye cistercienne du XIIIᵉ siècle, fondée par la reine Bérengère.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
       </div>
     </div>
     <div class="theme" id="sorties">
       <h2 class="rv"><svg class="i"><use href="#i-fork"/></svg>Sorties et saveurs</h2>
       <div class="things">
-        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/jacobins.webp" alt="La place des Jacobins au Mans" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_Place_des_Jacobins.jpg" rel="noopener" target="_blank">Martpan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-pin"/></svg></span><h3><button type="button" class="act-open" data-fiche="quartier-des-jacobins" aria-haspopup="dialog">Quartier des Jacobins</button></h3><p>Au pied de la cathédrale : place animée, cinéma et salles de spectacle.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/jacobins.webp" alt="La place des Jacobins au Mans" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/jacobins.w400.webp 400w, assets/img/activites/jacobins.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Le_Mans_Place_des_Jacobins.jpg" rel="noopener" target="_blank">Martpan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-pin"/></svg></span><h3><button type="button" class="act-open" data-fiche="quartier-des-jacobins" aria-haspopup="dialog">Quartier des Jacobins</button></h3><p>Au pied de la cathédrale : place animée, cinéma et salles de spectacle.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
         <article class="card-s act no-ph rv" style="--d:0.06s"><div class="act-ill"><svg class="i"><use href="#i-calendar"/></svg></div><div class="act-bd"><h3><button type="button" class="act-open" data-fiche="marches" aria-haspopup="dialog">Marchés</button></h3><p>Des marchés de plein air en centre-ville pour les produits locaux.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/rillettes.webp" alt="Un pot de rillettes du Mans" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Rillettes_du_Mans.jpg" rel="noopener" target="_blank">Nikchick</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener" target="_blank">CC BY-SA 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-fork"/></svg></span><h3><button type="button" class="act-open" data-fiche="rillettes-et-specialites" aria-haspopup="dialog">Rillettes et spécialités</button></h3><p>Les rillettes du Mans, le poulet de Loué, les pommes et le cidre de la Sarthe.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/rillettes.webp" alt="Un pot de rillettes du Mans" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/rillettes.w400.webp 400w, assets/img/activites/rillettes.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Rillettes_du_Mans.jpg" rel="noopener" target="_blank">Nikchick</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener" target="_blank">CC BY-SA 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-fork"/></svg></span><h3><button type="button" class="act-open" data-fiche="rillettes-et-specialites" aria-haspopup="dialog">Rillettes et spécialités</button></h3><p>Les rillettes du Mans, le poulet de Loué, les pommes et le cidre de la Sarthe.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
       </div>
     </div>
     <div class="theme" id="evenements">
       <h2 class="rv"><svg class="i"><use href="#i-calendar"/></svg>Grands événements</h2>
       <div class="things">
-        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/h24.webp" alt="Des voitures en course pendant les 24 Heures du Mans 2023" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:2023_24_Hours_of_Le_Mans_(53271755981).jpg" rel="noopener" target="_blank">mickael LE ROUZIC</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="24-heures-du-mans" aria-haspopup="dialog">24 Heures du Mans</button></h3><p>La célèbre course d'endurance automobile, chaque année en juin.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/moto.webp" alt="Des motos sur la piste pendant les 24 Heures Motos" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:24_heures_du_mans_moto_2010_(4538544109).jpg" rel="noopener" target="_blank">bibi95</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="24-heures-motos" aria-haspopup="dialog">24 Heures Motos</button></h3><p>L'endurance à moto, au printemps, sur le circuit Bugatti.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
-        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/classic.webp" alt="Des voitures de course anciennes sur la grille du Mans Classic" width="800" height="500" loading="lazy" decoding="async"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:DSC04002-Le_Mans_Classic_2018.jpg" rel="noopener" target="_blank">Y.Leclercq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-car"/></svg></span><h3><button type="button" class="act-open" data-fiche="le-mans-classic" aria-haspopup="dialog">Le Mans Classic</button></h3><p>Un rassemblement de voitures de course anciennes, certaines années.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.00s"><figure class="act-ph"><img src="assets/img/activites/h24.webp" alt="Des voitures en course pendant les 24 Heures du Mans 2023" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/h24.w400.webp 400w, assets/img/activites/h24.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:2023_24_Hours_of_Le_Mans_(53271755981).jpg" rel="noopener" target="_blank">mickael LE ROUZIC</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="24-heures-du-mans" aria-haspopup="dialog">24 Heures du Mans</button></h3><p>La célèbre course d'endurance automobile, chaque année en juin.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.06s"><figure class="act-ph"><img src="assets/img/activites/moto.webp" alt="Des motos sur la piste pendant les 24 Heures Motos" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/moto.w400.webp 400w, assets/img/activites/moto.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:24_heures_du_mans_moto_2010_(4538544109).jpg" rel="noopener" target="_blank">bibi95</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-flag"/></svg></span><h3><button type="button" class="act-open" data-fiche="24-heures-motos" aria-haspopup="dialog">24 Heures Motos</button></h3><p>L'endurance à moto, au printemps, sur le circuit Bugatti.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
+        <article class="card-s act rv" style="--d:0.12s"><figure class="act-ph"><img src="assets/img/activites/classic.webp" alt="Des voitures de course anciennes sur la grille du Mans Classic" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/classic.w400.webp 400w, assets/img/activites/classic.webp 800w" sizes="(max-width: 599px) calc(100vw - 32px), (max-width: 1023px) 45vw, 260px"><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:DSC04002-Le_Mans_Classic_2018.jpg" rel="noopener" target="_blank">Y.Leclercq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></figcaption></figure><div class="act-bd"><span class="act-ic"><svg class="i"><use href="#i-car"/></svg></span><h3><button type="button" class="act-open" data-fiche="le-mans-classic" aria-haspopup="dialog">Le Mans Classic</button></h3><p>Un rassemblement de voitures de course anciennes, certaines années.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
         <article class="card-s act no-ph rv" style="--d:0.18s"><div class="act-ill"><svg class="i"><use href="#i-music"/></svg></div><div class="act-bd"><h3><button type="button" class="act-open" data-fiche="europajazz" aria-haspopup="dialog">Europajazz</button></h3><p>Un festival de jazz qui fait vivre Le Mans et ses environs chaque année.</p><span class="act-more" aria-hidden="true">Adresse et contacts <svg class="i"><use href="#i-arrow"/></svg></span></div></article>
       </div>
     </div>
@@ -309,8 +308,8 @@
   </div>
 </section>
 <dialog class="fiche" id="fiche-cite-plantagenet" aria-labelledby="fiche-cite-plantagenet-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Cité Plantagenêt"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/plantagenet.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Cité Plantagenêt"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/plantagenet.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/plantagenet.w400.webp 400w, assets/img/activites/plantagenet.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-cite-plantagenet-t">Cité Plantagenêt</h2>
     <p>Le cœur historique du Mans : rues pavées, maisons à pans de bois en couleur et hôtels Renaissance, entre l'enceinte romaine et la cathédrale.</p>
@@ -328,8 +327,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-cathedrale-saint-julien" aria-labelledby="fiche-cathedrale-saint-julien-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Cathédrale Saint-Julien"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/cathedrale.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Cathédrale Saint-Julien"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/cathedrale.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/cathedrale.w400.webp 400w, assets/img/activites/cathedrale.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-cathedrale-saint-julien-t">Cathédrale Saint-Julien</h2>
     <p>Une nef romane et un chœur gothique : la cathédrale domine la Cité Plantagenêt.</p>
@@ -346,8 +345,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-muraille-gallo-romaine" aria-labelledby="fiche-muraille-gallo-romaine-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Muraille gallo-romaine"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/muraille.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Muraille gallo-romaine"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/muraille.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/muraille.w400.webp 400w, assets/img/activites/muraille.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-muraille-gallo-romaine-t">Muraille gallo-romaine</h2>
     <p>L'enceinte de l'antique Vindunum, capitale des Aulerques Cénomans. Elle date du Bas-Empire romain : les études récentes la placent au début du IVᵉ siècle.</p>
@@ -364,8 +363,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-nuit-des-chimeres" aria-labelledby="fiche-nuit-des-chimeres-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Nuit des Chimères"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/chimeres.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Nuit des Chimères"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/chimeres.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/chimeres.w400.webp 400w, assets/img/activites/chimeres.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-nuit-des-chimeres-t">Nuit des Chimères</h2>
     <p>Un parcours gratuit de projections lumineuses sur les façades et les monuments de la Cité Plantagenêt, chaque soir de l'été, à la tombée de la nuit.</p>
@@ -382,8 +381,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-circuit-des-24-heures" aria-labelledby="fiche-circuit-des-24-heures-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Circuit des 24 Heures"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/circuit.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Circuit des 24 Heures"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/circuit.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/circuit.w400.webp 400w, assets/img/activites/circuit.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-circuit-des-24-heures-t">Circuit des 24 Heures</h2>
     <p>Le circuit de la Sarthe, long de plus de 13 km, emprunte en partie des routes ouvertes à la circulation le reste de l'année.</p>
@@ -399,8 +398,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-musee-des-24-heures-du-mans" aria-labelledby="fiche-musee-des-24-heures-du-mans-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Musée des 24 Heures du Mans"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/musee.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Musée des 24 Heures du Mans"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/musee.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/musee.w400.webp 400w, assets/img/activites/musee.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-musee-des-24-heures-du-mans-t">Musée des 24 Heures du Mans</h2>
     <p>Le musée s'appelle aujourd'hui M24 – Musée du Sport Automobile. Il retrace l'histoire de la course et expose des voitures qui ont marqué l'endurance.</p>
@@ -417,8 +416,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-circuit-bugatti" aria-labelledby="fiche-circuit-bugatti-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Circuit Bugatti"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/bugatti.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Circuit Bugatti"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/bugatti.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/bugatti.w400.webp 400w, assets/img/activites/bugatti.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-circuit-bugatti-t">Circuit Bugatti</h2>
     <p>Le circuit permanent du Mans, ouvert en 1965. Il partage ses stands avec le grand circuit des 24 Heures.</p>
@@ -434,8 +433,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-arche-de-la-nature" aria-labelledby="fiche-arche-de-la-nature-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Arche de la Nature"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/arche.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Arche de la Nature"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/arche.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/arche.w400.webp 400w, assets/img/activites/arche.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-arche-de-la-nature-t">Arche de la Nature</h2>
     <p>Un grand espace naturel le long de l'Huisne, aux portes du centre-ville : bois, prairies et chemins de balade.</p>
@@ -453,8 +452,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-jardin-des-plantes" aria-labelledby="fiche-jardin-des-plantes-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Jardin des Plantes"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/jardin.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Jardin des Plantes"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/jardin.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/jardin.w400.webp 400w, assets/img/activites/jardin.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-jardin-des-plantes-t">Jardin des Plantes</h2>
     <p>Un parc d'environ 5 hectares dessiné par Alphand, en plein centre-ville : une partie à la française, une partie à l'anglaise.</p>
@@ -471,8 +470,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-bords-de-sarthe" aria-labelledby="fiche-bords-de-sarthe-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Bords de Sarthe"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/sarthe.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Bords de Sarthe"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/sarthe.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/sarthe.w400.webp 400w, assets/img/activites/sarthe.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-bords-de-sarthe-t">Bords de Sarthe</h2>
     <p>Les quais longent la Sarthe en contrebas de la Cité Plantagenêt, avec vue sur l'enceinte romaine.</p>
@@ -489,8 +488,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-abbaye-de-l-epau" aria-labelledby="fiche-abbaye-de-l-epau-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Abbaye de l'Épau"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/epau.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Abbaye de l'Épau"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/epau.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/epau.w400.webp 400w, assets/img/activites/epau.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-abbaye-de-l-epau-t">Abbaye de l'Épau</h2>
     <p>Fondée en 1230 par la reine Bérengère de Navarre, veuve de Richard Cœur de Lion, l'abbaye est l'un des grands ensembles cisterciens de l'ouest de la France.</p>
@@ -507,8 +506,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-quartier-des-jacobins" aria-labelledby="fiche-quartier-des-jacobins-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Quartier des Jacobins"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/jacobins.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Quartier des Jacobins"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/jacobins.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/jacobins.w400.webp 400w, assets/img/activites/jacobins.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-quartier-des-jacobins-t">Quartier des Jacobins</h2>
     <p>Au pied de la cathédrale, la place des Jacobins est l'un des lieux de vie du centre-ville.</p>
@@ -525,7 +524,7 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-marches" aria-labelledby="fiche-marches-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Marchés"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Marchés"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
   
   <div class="fiche-in">
     <h2 id="fiche-marches-t">Marchés</h2>
@@ -542,8 +541,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-rillettes-et-specialites" aria-labelledby="fiche-rillettes-et-specialites-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Rillettes et spécialités"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/rillettes.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Rillettes et spécialités"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/rillettes.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/rillettes.w400.webp 400w, assets/img/activites/rillettes.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-rillettes-et-specialites-t">Rillettes et spécialités</h2>
     <p>Les rillettes du Mans se trouvent chez les charcutiers et sur les marchés de la ville.</p>
@@ -559,8 +558,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-24-heures-du-mans" aria-labelledby="fiche-24-heures-du-mans-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche 24 Heures du Mans"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/h24.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche 24 Heures du Mans"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/h24.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/h24.w400.webp 400w, assets/img/activites/h24.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-24-heures-du-mans-t">24 Heures du Mans</h2>
     <p>La course d'endurance automobile organisée par l'Automobile Club de l'Ouest depuis 1923, sur le circuit des 24 Heures.</p>
@@ -577,8 +576,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-24-heures-motos" aria-labelledby="fiche-24-heures-motos-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche 24 Heures Motos"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/moto.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche 24 Heures Motos"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/moto.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/moto.w400.webp 400w, assets/img/activites/moto.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-24-heures-motos-t">24 Heures Motos</h2>
     <p>La course d'endurance à moto organisée par l'Automobile Club de l'Ouest, sur le circuit Bugatti.</p>
@@ -595,8 +594,8 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-le-mans-classic" aria-labelledby="fiche-le-mans-classic-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Le Mans Classic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <img class="fiche-ph" src="assets/img/activites/classic.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Le Mans Classic"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img class="fiche-ph" src="assets/img/activites/classic.webp" alt="" loading="lazy" decoding="async" width="800" height="500" srcset="assets/img/activites/classic.w400.webp 400w, assets/img/activites/classic.webp 800w" sizes="(max-width: 699px) calc(100vw - 32px), 640px">
   <div class="fiche-in">
     <h2 id="fiche-le-mans-classic-t">Le Mans Classic</h2>
     <p>Un rassemblement de voitures de course historiques sur le circuit des 24 Heures, qui retrace l'histoire de la course.</p>
@@ -613,7 +612,7 @@
   </div>
 </dialog>
 <dialog class="fiche" id="fiche-europajazz" aria-labelledby="fiche-europajazz-t">
-  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Europajazz"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+  <div class="fiche-top"><button type="button" class="fiche-x" aria-label="Fermer la fiche Europajazz"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
   
   <div class="fiche-in">
     <h2 id="fiche-europajazz-t">Europajazz</h2>
@@ -629,86 +628,8 @@
     <p class="fiche-maj">Informations à vérifier avant votre visite (mises à jour le 22 novembre 2026).</p>
   </div>
 </dialog>
-<style>
-.card-s.act{cursor:pointer}
-.card-s.act:focus-within{box-shadow:0 0 0 3px var(--green-l),0 18px 40px -24px rgba(28,27,25,.4)}
-.act-open{all:unset;cursor:pointer;display:inline;text-align:left}
-.act-open:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:4px}
-.act-more{display:inline-flex;align-items:center;gap:.35rem;margin-top:.75rem;font-size:.85rem;font-weight:600;color:var(--green)}
-.act-more svg.i{width:15px;height:15px;transition:transform .3s var(--out)}
-.card-s.act:hover .act-more svg.i{transform:translateX(3px)}
-.act-ph figcaption{z-index:1}
-html.fiche-on{overflow:hidden}
-dialog.fiche{margin:auto;padding:0;border:0;border-radius:20px;width:min(620px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px -30px rgba(0,0,0,.5)}
-dialog.fiche::backdrop{background:rgba(28,27,25,.58)}
-dialog.fiche[open]{animation:fiche-in .32s var(--out)}
-@keyframes fiche-in{from{opacity:0;transform:translateY(14px) scale(.98)}}
-.fiche-top{position:sticky;top:0;height:0;z-index:2;display:flex;justify-content:flex-end}
-.fiche-x{margin:.75rem .75rem 0 0;width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px -8px rgba(28,27,25,.4)}
-.fiche-x:hover{background:var(--sand)}
-.fiche-x:focus-visible,.fiche a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-.fiche-ph{display:block;width:100%;height:auto;aspect-ratio:16/7;max-height:34vh;object-fit:cover}
-.fiche-in{padding:1.5rem 1.6rem 1.6rem}
-.fiche-in h2{font-size:clamp(1.5rem,4vw,1.9rem);margin:0 3rem .6rem 0}
-.fiche:not(:has(.fiche-ph)) .fiche-in{padding-top:1.4rem}
-.fiche-in>p{color:var(--ink-2);margin:0 0 .6rem}
-.fiche-info{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.15rem;border-top:1px solid var(--line)}
-.fiche-info li{display:flex;gap:.8rem;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
-.fiche-info svg.i{width:20px;height:20px;color:var(--green);margin-top:.1rem}
-.fiche-info b{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-bottom:.1rem}
-.fiche-info a{color:var(--green);overflow-wrap:anywhere}
-.fiche-go{display:inline-flex;align-items:center;gap:.3rem;margin-top:.45rem;padding:.4rem .85rem;border-radius:999px;background:var(--green);color:#fff!important;font-weight:600;font-size:.86rem;text-decoration:none}
-.fiche-go svg.i{width:15px;height:15px;color:#fff;margin:0}
-.fiche-info li>div>span{display:block}
-.fiche-maj{margin:1rem 0 0;font-size:.8rem;color:var(--muted)}
-.ot-box{display:flex;gap:1rem;align-items:flex-start;margin-top:2rem;padding:1.2rem 1.4rem;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
-.ot-box>svg.i{color:var(--green);margin-top:.15rem}
-.ot-box p{margin:0;font-size:.95rem;overflow-wrap:anywhere}
-.ot-box a{color:var(--green)}
-.maj-note{margin-top:1rem;font-size:.8rem;color:var(--muted)}
-@media(max-width:560px){dialog.fiche{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:20px 20px 0 0}.fiche-in{padding:1.25rem 1.1rem 1.4rem}.ot-box{padding:1rem}}
-@media(prefers-reduced-motion:reduce){dialog.fiche[open]{animation:none}}
-</style>
-<script>
-(() => {
-  const cards = document.querySelectorAll('.card-s.act');
-  if (!cards.length) return;
-  let last = null;
-  const FOC = 'a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])';
-  const open = (btn) => {
-    const d = document.getElementById('fiche-' + btn.dataset.fiche);
-    if (!d || d.open) return;
-    last = btn;
-    if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
-    document.documentElement.classList.add('fiche-on');
-    d.scrollTop = 0;
-    d.querySelector('.fiche-x').focus();
-  };
-  const close = (d) => { if (typeof d.close === 'function') d.close(); else { d.removeAttribute('open'); d.dispatchEvent(new Event('close')); } };
-  cards.forEach(c => c.addEventListener('click', e => {
-    if (e.target.closest('a')) return;
-    const b = c.querySelector('.act-open');
-    if (b) open(b);
-  }));
-  document.querySelectorAll('dialog.fiche').forEach(d => {
-    d.querySelector('.fiche-x').addEventListener('click', () => close(d));
-    d.addEventListener('click', e => { if (e.target === d) close(d); });
-    d.addEventListener('close', () => {
-      document.documentElement.classList.remove('fiche-on');
-      if (last) { last.focus(); last = null; }
-    });
-    d.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { e.preventDefault(); close(d); return; }
-      if (e.key !== 'Tab') return;
-      const f = [...d.querySelectorAll(FOC)].filter(x => x.offsetParent !== null || x === document.activeElement);
-      if (!f.length) return;
-      const a = f[0], z = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
-      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
-    });
-  });
-})();
-</script>
+<link rel="stylesheet" href="assets/que-faire.css">
+<script src="assets/que-faire.js" defer></script>
 
 <section>
   <div class="wrap">
