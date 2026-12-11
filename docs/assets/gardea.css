@@ -403,7 +403,8 @@ main > .crumbs + :is(section, article) { padding-top: 28px; }
   background: repeating-linear-gradient(135deg, var(--cream) 0 14px, color-mix(in oklab, var(--brass) 10%, var(--cream)) 14px 28px); border: 1.5px dashed color-mix(in oklab, var(--brass) 70%, transparent); box-shadow: none; }
 .founder__mono { display: grid; place-items: center; width: 112px; height: 112px; border-radius: 50%; background: var(--navy); color: var(--brass); font-family: var(--font-display); font-size: 52px; }
 .ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.ticks li { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; }
+.ticks li { display: grid; grid-template-columns: 20px minmax(0, 1fr); column-gap: 10px; align-items: start; }
+.ticks li > .todo { grid-column: 2; justify-self: start; margin-top: 4px; }
 .ticks .ico { width: 20px; height: 20px; color: var(--sage-ink); margin-top: 2px; }
 @media (max-width: 1023px) { .founder__ph { max-width: 420px; } }
 
@@ -489,3 +490,4 @@ main > .crumbs + :is(section, article) { padding-top: 28px; }
 .form.is-sent [data-form-status]::before { content: ""; justify-self: center; width: 56px; height: 56px; border-radius: 50%;
   background: color-mix(in oklab, var(--sage) 18%, var(--cream)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233F6B5B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 26px no-repeat; }
 @media (max-width: 639px) { #contact .form { padding: 22px; } .fstep { grid-template-columns: minmax(0, 1fr); } }
+.incl-no .ico { color: var(--muted); }
