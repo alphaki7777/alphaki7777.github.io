@@ -280,3 +280,41 @@ main > .crumbs + :is(section, article) { padding-top: 28px; }
 .consent p { margin: 0; }
 .consent .btn-row { justify-content: flex-end; }
 .consent__open { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; }
+
+/* ================================================================ refonte décembre 2026 : identité (DESIGN.md)
+   Titres en bleu nuit, texte en anthracite, laiton pour les détails, sauge pour les validations.
+   Contrastes vérifiés (AA) : anthracite/blanc cassé 12,6:1 ; bleu nuit/blanc 14,9:1 ; laiton/bleu nuit 6,1:1 ;
+   sauge foncée #3F6B5B/blanc cassé 5,7:1. La sauge claire #5E8C7B ne sert qu'aux icônes et filets (3,6:1). */
+:root { --head: var(--navy); --dur: 240ms; --ease: cubic-bezier(.2, .7, .2, 1); }
+.ground-inverse, .footer--dark, .hero__over, .h24 { --head: currentColor; }
+:where(h1, h2, h3, h4) { color: var(--head); }
+::selection { background: color-mix(in oklab, var(--brass) 45%, transparent); color: var(--navy); }
+
+/* boutons : bleu nuit + blanc, ou laiton + bleu nuit ; léger relief au survol */
+.btn { border-radius: var(--r-btn); transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease); }
+.btn--primary:hover { box-shadow: var(--shadow-soft); }
+.btn--gold { background: var(--brass); color: var(--navy); border-color: transparent; }
+.btn--gold:hover { background: color-mix(in oklab, var(--brass) 88%, #fff); color: var(--navy); box-shadow: var(--shadow-soft); }
+@media (prefers-reduced-motion: no-preference) { .btn:hover { transform: translateY(-1px); } .btn:active { transform: translateY(0); } }
+
+/* focus visible partout, au clavier */
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; border-radius: 4px; }
+.ground-inverse :focus-visible, .footer--dark :focus-visible, .hero__over :focus-visible { outline-color: var(--brass); }
+
+/* cadres et cartes : coins de 16 px, ombre douce */
+.frame, .card, .calc, .form, .plan { border-radius: var(--r-lg); }
+.frame--photo { box-shadow: var(--shadow-soft); }
+.card { transition: box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease); }
+
+/* icônes (style Lucide, trait 1,75) */
+.ico { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.ico-badge { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: color-mix(in oklab, var(--sage) 14%, var(--cream)); color: var(--sage-ink); }
+.ground-inverse .ico-badge { background: color-mix(in oklab, var(--brass) 18%, var(--navy)); color: var(--brass); }
+
+/* filet laiton sous les petits intitulés */
+.kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--sage-ink); }
+.kicker::before { content: ""; width: 24px; height: 2px; background: var(--brass); border-radius: 2px; }
+.ground-inverse .kicker, .hero__over .kicker { color: var(--brass); }
+
+/* transitions de page douces (navigateurs compatibles), sans effet si le mouvement est réduit */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; } }
