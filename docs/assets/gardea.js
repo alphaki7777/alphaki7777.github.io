@@ -21,6 +21,14 @@
     };
     f.addEventListener('input', draw); f.addEventListener('change', draw); f.addEventListener('submit', e => e.preventDefault()); draw();
   });
+  // suivi des conversions : événements envoyés à la couche de données (lus par Google Tag Manager seulement s'il est chargé)
+  window.dataLayer = window.dataLayer || [];
+  const track = (event, extra = {}) => window.dataLayer.push({ event, page_path: location.pathname, ...extra });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]'); if (!a) return;
+    const h = a.getAttribute('href');
+    if (h.startsWith('tel:')) track('clic_telephone'); else if (h.includes('wa.me/')) track('clic_whatsapp'); else if (h.startsWith('mailto:')) track('clic_email');
+  });
   // Formulaire : état visible et annonce adaptée (succès poli, erreur prioritaire), sans toucher à l'envoi du kit
   $$('form.form [data-form-status]').forEach(st => {
     const form = st.closest('form');
@@ -30,6 +38,7 @@
       st.dataset.state = state;
       st.setAttribute('role', state === 'err' ? 'alert' : 'status');
       if (state === 'ok' || state === 'err' && t === form.dataset.failed) { st.tabIndex = -1; st.focus({ preventScroll: false }); }
+      if (state === 'ok' && !st.dataset.tracked) { st.dataset.tracked = '1'; track('formulaire_envoye', { form_subject: ($('[name=subject]', form) || {}).value || '' }); }
     }).observe(st, { childList: true, characterData: true, subtree: true });
   });
   $$('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
@@ -39,4 +48,28 @@
     f.className = 'map'; f.src = box.dataset.mapSrc; f.title = box.dataset.mapTitle; f.loading = 'lazy';
     box.replaceWith(f);
   }));
+  // bandeau de consentement : seulement si Google Tag Manager est configuré (config.GTM_ID), choix gardé 6 mois
+  if (typeof window.lmcLoadGTM === 'function') {
+    const KEY = 'lmc-consent', SIX_MOIS = 15552000000;
+    let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+    const save = v => { try { localStorage.setItem(KEY, JSON.stringify({ v, t: Date.now() })); } catch (e) {} };
+    const T = EN ? { p: 'We use audience-measurement and advertising cookies (Google) only with your consent.', ok: 'Accept', no: 'Refuse', more: 'Privacy', manage: 'Manage cookies' }
+                 : { p: 'Nous utilisons des cookies de mesure d’audience et de publicité (Google) seulement avec votre accord.', ok: 'Accepter', no: 'Refuser', more: 'Confidentialité', manage: 'Gérer les cookies' };
+    const privacy = ($('a[href*="confidentialite"], a[href*="privacy"]') || {}).href || '#';
+    const show = () => {
+      if ($('.consent')) return;
+      const box = document.createElement('div');
+      box.className = 'consent'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', T.manage);
+      box.innerHTML = `<p>${T.p} <a class="link" href="${privacy}">${T.more}</a></p><div class="btn-row"><button class="btn btn--secondary" type="button" data-c="no">${T.no}</button><button class="btn btn--secondary" type="button" data-c="ok">${T.ok}</button></div>`;
+      box.addEventListener('click', e => {
+        const b = e.target.closest('[data-c]'); if (!b) return;
+        save(b.dataset.c); box.remove();
+        if (b.dataset.c === 'ok') window.lmcLoadGTM(); else if (window.lmcGTM) location.reload();
+      });
+      document.body.append(box);
+    };
+    if (!saved || Date.now() - saved.t > SIX_MOIS) show();
+    const legal = $('.footer__legal');
+    if (legal) { const m = document.createElement('button'); m.type = 'button'; m.className = 'link consent__open'; m.textContent = T.manage; m.addEventListener('click', show); legal.append(m); }
+  }
 })();
