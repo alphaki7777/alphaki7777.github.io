@@ -194,6 +194,7 @@ p, li, dd, h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 /* ===== Pages SEO : articles, blog, contact, communes ===== */
 .side-ph { min-height: clamp(300px, 34vw, 480px); }
 .map { width: 100%; height: clamp(300px, 36vw, 440px); border: 0; border-radius: 16px; display: block; background: var(--surface); }
+.map--facade { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 16px; padding: 32px; }
 .toc { background: var(--surface); border-radius: 12px; padding: 16px 20px; margin: 24px 0 8px; }
 .toc p { margin: 0 0 8px; }
 .toc ol { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }

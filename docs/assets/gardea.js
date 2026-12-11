@@ -33,4 +33,10 @@
     }).observe(st, { childList: true, characterData: true, subtree: true });
   });
   $$('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
+  // carte Google Maps de la page Contact : chargée seulement au clic (aucun cookie Google avant)
+  $$('[data-map-load]').forEach(b => b.addEventListener('click', () => {
+    const box = b.closest('[data-map-src]'), f = document.createElement('iframe');
+    f.className = 'map'; f.src = box.dataset.mapSrc; f.title = box.dataset.mapTitle; f.loading = 'lazy';
+    box.replaceWith(f);
+  }));
 })();
