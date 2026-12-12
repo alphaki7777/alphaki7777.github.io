@@ -27,10 +27,7 @@
 <meta property="og:image" content="https://alphaki7777.github.io/images/partage-gardea.jpg">
 <meta property="og:image:alt" content="The owners' blog for Le Mans">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&amp;family=Hanken+Grotesk:wght@400..600&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&amp;family=Hanken+Grotesk:wght@400..600&amp;display=swap"></noscript>
+<link rel="preload" href="../assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <script type="application/ld+json">
 {
@@ -90,6 +87,7 @@
   ]
 }
 </script>
+<!-- Mesure d'audience sans cookies (Plausible ou Umami) : désactivée. Pour l'activer, voir STATS dans outils/config.py. -->
 </head>
 <body data-root="" data-page="blog" data-reviews="">
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -139,7 +137,7 @@
 </svg>
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a href="../en/index.html" class="logo" aria-label="Le Mans Conciergerie, Concierge service in Le Mans, home"><img loading="lazy" class="logo-mark" src="../images/logo-ecusson-entete.svg" alt="" width="40" height="40"><span class="logo-txt">Le Mans Conciergerie<small>Concierge service in Le Mans</small></span></a>
+    <a href="../en/index.html" class="logo" aria-label="Le Mans Conciergerie, Concierge service in Le Mans, home"><img class="logo-mark" src="../images/logo-ecusson-entete.svg" alt="" width="40" height="40"><span class="logo-txt">Le Mans Conciergerie<small>Concierge service in Le Mans</small></span></a>
     <div class="lang-sw" role="group" aria-label="Language"><a href="../blog.html" lang="fr" hreflang="fr" aria-label="Version française">FR</a><a href="../en/blog.html" lang="en" hreflang="en" aria-current="true" aria-label="English version">EN</a></div>
     <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
     <nav class="menu" id="menu" aria-label="Main navigation">
@@ -160,7 +158,7 @@
         <p class="lead rv" style="--d:.08s">Practical guides to renting in Le Mans.</p>
         <p class="rv" style="--d:.14s"><a class="btn ghost" href="things-to-do-in-le-mans.html">Things to do in Le Mans? Our guide <svg class="i"><use href="#i-arrow"/></svg></a></p>
       </div>
-      <figure class="phero-ph"><img loading="lazy" src="../images/1584622650111-993a426fbf0a-800.webp" alt="Modern bathroom with a glass shower and double basin" width="800" height="560" fetchpriority="high"></figure>
+      <figure class="phero-ph"><img src="../images/1584622650111-993a426fbf0a-800.webp" alt="Modern bathroom with a glass shower and double basin" fetchpriority="high" decoding="async" width="800" height="560" srcset="../images/1584622650111-993a426fbf0a-800.w400.webp 400w, ../images/1584622650111-993a426fbf0a-800.webp 800w" sizes="(max-width: 1023px) calc(100vw - 32px), 560px"></figure>
     </div>
   </div>
 </section>
@@ -170,15 +168,16 @@
     <div class="filters chips rv" id="blog-filters" role="group" aria-label="Filter articles"><button type="button" data-v="tout" aria-pressed="true">All articles</button><button type="button" data-v="le-mans" aria-pressed="false">Le Mans</button><button type="button" data-v="reglementation" aria-pressed="false">Regulations</button><button type="button" data-v="conseils" aria-pressed="false">Advice</button></div>
     <div class="posts">
       <a class="post rv feat" href="blog/renting-your-home-24-hours-of-le-mans.html" data-cat="le-mans">
-        <div class="ph"><img loading="lazy" src="../images/1600585154340-be6161a56a0c-2000.webp" alt="House lit up in the evening" width="2000" height="1333"></div>
-        <div class="bd"><div class="meta"><span class="tag">Le Mans</span><span>6 min read</span></div><h3>Renting your home during the 24 Hours of Le Mans: the owner's guide</h3><p>When to open your calendar, how to set your prices, getting the home ready and handling arrivals during the busiest week of the year in Le Mans.</p><span class="more">Read the article <svg class="i"><use href="#i-arrow"/></svg></span></div>
+        <div class="ph"><img loading="lazy" src="../images/1600585154340-be6161a56a0c-2000.webp" alt="House lit up in the evening" decoding="async" width="2000" height="1333" srcset="../images/1600585154340-be6161a56a0c-2000.w400.webp 400w, ../images/1600585154340-be6161a56a0c-2000.w800.webp 800w, ../images/1600585154340-be6161a56a0c-2000.w1200.webp 1200w, ../images/1600585154340-be6161a56a0c-2000.w1600.webp 1600w, ../images/1600585154340-be6161a56a0c-2000.webp 2000w" sizes="(max-width: 1023px) calc(100vw - 32px), 640px"></div>
+        <div class="bd"><div class="meta"><span class="tag">Le Mans</span><span>6 min read</span></div><h2 class="sr" id="articles-h">Articles</h2>
+<h3>Renting your home during the 24 Hours of Le Mans: the owner's guide</h3><p>When to open your calendar, how to set your prices, getting the home ready and handling arrivals during the busiest week of the year in Le Mans.</p><span class="more">Read the article <svg class="i"><use href="#i-arrow"/></svg></span></div>
       </a>
       <a class="post rv" href="blog/furnished-holiday-let-le-mans-rules.html" data-cat="reglementation">
-        <div class="ph"><img loading="lazy" src="../images/1586023492125-27b2c045efd7-800.webp" alt="Living area in a furnished home" width="800" height="560"></div>
+        <div class="ph"><img loading="lazy" src="../images/1586023492125-27b2c045efd7-800.webp" alt="Living area in a furnished home" decoding="async" width="800" height="560" srcset="../images/1586023492125-27b2c045efd7-800.w400.webp 400w, ../images/1586023492125-27b2c045efd7-800.webp 800w" sizes="(max-width: 1023px) calc(100vw - 32px), 640px"></div>
         <div class="bd"><div class="meta"><span class="tag">Regulations</span><span>5 min read</span></div><h3>Furnished holiday lets in Le Mans: the rules to know before you rent</h3><p>Town hall declaration, main or second home, co-ownership, tax: what to check before renting your home on Airbnb or Booking.com in Le Mans.</p><span class="more">Read the article <svg class="i"><use href="#i-arrow"/></svg></span></div>
       </a>
       <a class="post rv" href="blog/preparing-your-home-for-5-star-reviews.html" data-cat="conseils">
-        <div class="ph"><img loading="lazy" src="../images/1631049307264-da0ec9d70304-800.webp" alt="Welcoming bedroom with a made bed" width="800" height="560"></div>
+        <div class="ph"><img loading="lazy" src="../images/1631049307264-da0ec9d70304-800.webp" alt="Welcoming bedroom with a made bed" decoding="async" width="800" height="560" srcset="../images/1631049307264-da0ec9d70304-800.w400.webp 400w, ../images/1631049307264-da0ec9d70304-800.webp 800w" sizes="(max-width: 1023px) calc(100vw - 32px), 640px"></div>
         <div class="bd"><div class="meta"><span class="tag">Tips</span><span>5 min read</span></div><h3>Preparing your home for 5-star reviews</h3><p>Cleanliness, equipment, photos, welcome and little extras: the details that make the difference in Airbnb and Booking.com reviews, with a ready-to-use checklist.</p><span class="more">Read the article <svg class="i"><use href="#i-arrow"/></svg></span></div>
       </a>
     </div>
@@ -201,7 +200,7 @@
     <div class="foot-grid">
       <div>
         <a class="foot-brand" href="../en/index.html"><img loading="lazy" src="../images/logo-ecusson-entete.svg" alt="" width="44" height="44"><span>Le Mans Conciergerie<br><small>Concierge service in Le Mans</small></span></a>
-        <p class="foot-sign">Le Mans Conciergerie — the Pole Position method</p>
+        <p class="foot-sign">Airbnb and Booking concierge in Le Mans</p>
         <p>Check-in, cleaning, linen and photos between every stay, in and around Le Mans. Your listing, your prices and your money stay yours.</p>
       </div>
       <div><h3>Site</h3><ul><li><a href="../en/index.html">Home</a></li><li><a href="../en/pricing.html">Pricing</a></li><li><a href="../en/services.html">Services</a></li><li><a href="../en/about.html">About me</a></li><li><a href="../en/faq.html">FAQ</a></li><li><a href="../en/things-to-do-in-le-mans.html">Le Mans</a></li><li><a href="../en/blog.html">Blog</a></li></ul></div>
