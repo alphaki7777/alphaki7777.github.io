@@ -1297,3 +1297,7 @@ h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;color:#1b2a44}
 .logo-mark{width:52px!important;height:52px!important}.logo-txt{font-size:26px}.foot-brand img{width:64px!important;height:64px!important}.foot-brand span{font-size:28px}@media(max-width:639px){.logo-mark{width:44px!important;height:44px!important}.logo-txt{font-size:20px}}
 .foot-sign{margin:.6rem 0 0;font-family:"Newsreader",Georgia,serif;font-size:17px;color:#c9a24a}
 @media(max-width:400px){.nav-in{gap:.4rem}.logo{gap:.5rem;min-width:0}.logo-txt{font-size:17px}.logo-txt small{display:none}.logo-mark{width:34px;height:34px}.lang-sw a{min-width:28px}}
+
+/* Logo « LM » en couleur */
+.logo .logo-lm{display:block;height:46px;width:auto}.foot-brand .logo-lm{display:block;height:52px;width:auto}
+@media (max-width:360px){.logo .logo-lm{height:38px}}

@@ -434,3 +434,8 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
   main > .hero--split > .wrap { height: auto; min-height: calc(100svh - var(--nav) - var(--photo, 0px) - var(--hgap) - var(--hpadb) - var(--bar)); }
   main > .hero--split .hero-text.hero-split { height: auto; }
 }
+
+/* Logo « LM » en couleur (images/logo-lm-horizontal*.svg) */
+.nav__logo .g-logo { display: block; height: 56px; width: auto; }
+.footer .nav__logo .g-logo { height: 52px; }
+@media (max-width: 639px) { .nav__logo .g-logo { height: 46px; } }
