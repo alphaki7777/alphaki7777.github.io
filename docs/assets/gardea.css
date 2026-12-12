@@ -427,3 +427,10 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
 .plan-opts { margin-top: 8px; padding-top: 20px; border-top: 1px solid rgba(27, 42, 68, .12); display: grid; gap: 6px; }
 .plan-opts__t { margin: 0; font-weight: 600; font-size: 15px; }
 .plan-opts .t-small { margin: 0; }
+/* hero en deux colonnes (qui suis-je…) : il grandit quand le texte est plus haut que l'écran,
+   pour que le bouton ne passe jamais sous la section suivante */
+@media (min-width: 640px) {
+  main > .hero--split { height: auto; min-height: 100vh; min-height: 100svh; }
+  main > .hero--split > .wrap { height: auto; min-height: calc(100svh - var(--nav) - var(--photo, 0px) - var(--hgap) - var(--hpadb) - var(--bar)); }
+  main > .hero--split .hero-text.hero-split { height: auto; }
+}
