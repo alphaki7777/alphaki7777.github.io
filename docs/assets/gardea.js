@@ -68,12 +68,26 @@
     all('.tl__i', tl).forEach(li => li.classList.toggle('is-on', li.getBoundingClientRect().top + 8 < mark));
   });
 
+  // articles du blog : une fine barre en haut de l'écran suit la lecture
+  const art = document.querySelector('main .prose');
+  if (art && /\/blog\//.test(location.pathname)) {
+    const bar = document.createElement('div'); bar.className = 'read-bar'; bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+    const drawBar = () => { const r = art.getBoundingClientRect(); bar.style.transform = `scaleX(${Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - vh() * .6))).toFixed(3)})`; };
+    addEventListener('scroll', () => requestAnimationFrame(drawBar), { passive: true }); drawBar();
+  }
+
   if (still) {
     tls.forEach(tl => { tl.style.setProperty('--tl', 1); all('.tl__i', tl).forEach(li => li.classList.add('is-on')); });
     all('.start__i').forEach(li => li.classList.add('is-in'));
     addEventListener('scroll', onScrollNav, { passive: true }); onScrollNav();
     return;
   }
+
+  // toutes les pages : les blocs de contenu sous l'ouverture apparaissent au défilement (titres, cartes, lignes de liste, questions, articles)
+  const SEL = 'main > section:not(.hero) .wrap > :not(.grid):not(script):not(style), main > section:not(.hero) .grid > *, main .rows > li, main .faq > .faq__item, main .posts > li, main .prose > :is(h2, h3, p, ul, ol, figure, .toc, .article-cta), main .card';
+  const cand = all(SEL).filter(el => !el.closest('.hero, form, [data-moment], .phone, .tl, .cmp, .nav, footer') && !el.hasAttribute('data-rv') && el.offsetParent !== null);
+  cand.filter(el => !cand.some(o => o !== el && el.contains(o)) && !el.querySelector('[data-rv]')).forEach(el => el.setAttribute('data-rv', ''));
 
   // apparitions : ce qui est déjà à l'écran reste visible, le reste apparaît en cascade
   const items = all('[data-rv]');
