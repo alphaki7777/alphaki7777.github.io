@@ -422,3 +422,4 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
 .rv-card figcaption span { color: var(--muted, #5b6474); font-size: 13px; }
 @media (max-width: 479px) { .rv-card { width: 280px; padding: 20px; } }
 @media (prefers-reduced-motion: reduce) { .rv-track { animation: none; } .rv-row { overflow-x: auto; } .rv-dup { display: none; } }
+.rv-card__tr { margin: -4px 0 0; font-size: 13px; font-style: normal; color: var(--muted, #5b6474); }
