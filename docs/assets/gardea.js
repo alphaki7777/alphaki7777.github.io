@@ -110,6 +110,18 @@
     io.observe(p);
   });
 
+  // provenance de la demande (publicité, réseau, fiche Google…) jointe au formulaire.
+  // Lue dans l'adresse de la page et le site d'origine, sans cookie ni stockage dans le navigateur.
+  all('form[data-endpoint]').forEach(f => {
+    const q = new URLSearchParams(location.search);
+    const utm = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].map(k => q.get(k)).filter(Boolean).join(' / ');
+    let ref = '';
+    try { const r = document.referrer && new URL(document.referrer); if (r && r.host !== location.host) ref = r.host; } catch (e) {}
+    const i = document.createElement('input');
+    i.type = 'hidden'; i.name = 'provenance'; i.value = utm || (ref ? 'site : ' + ref : 'direct ou navigation interne');
+    f.appendChild(i);
+  });
+
   let tick = false;
   const onScroll = () => { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; drawTl(); onScrollNav(); }); };
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);

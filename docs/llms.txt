@@ -1,0 +1,33 @@
+# Le Mans Conciergerie
+
+> Conciergerie Airbnb et Booking au Mans (Sarthe) et dans les communes voisines, toute l'année. Ménage, linge, arrivée des voyageurs par boîte à clés, messages aux voyageurs et photos de chaque pièce après chaque ménage. Le propriétaire garde son annonce, ses prix et ses revenus.
+
+Micro-entreprise tenue par Roman, au Mans. Un seul interlocuteur, joignable tous les jours de 8 h à 20 h.
+
+## L'offre
+
+- Commission : 15 % du prix des nuits louées, sans minimum ni frais d'entrée.
+- Forfait ménage et linge par séjour : studio 55 €, T2 70 €, T3 90 €, maison sur devis. TVA non applicable (art. 293 B du CGI).
+- Sans engagement : 30 jours de préavis.
+- Création ou reprise de l'annonce comprise.
+- Arrivée des voyageurs en autonomie par boîte à clés. La remise des clés en main propre est une option sur devis.
+- Options sur devis : tonte de la pelouse, entretien de la piscine, remise des clés en main propre, autres services.
+- Zone : Le Mans, Allonnes, Arnage, Changé, Coulaines, La Chapelle-Saint-Aubin, Mulsanne, Ruaudin, Saint-Saturnin, Sargé-lès-le-Mans, Yvré-l'Évêque.
+
+## Pages principales
+
+- [Accueil](https://alphaki7777.github.io/): présentation, déroulé d'un changement de voyageurs, avis
+- [Tarifs](https://alphaki7777.github.io/tarifs.html): commission, forfaits ménage, options, calcul du mois
+- [Services](https://alphaki7777.github.io/services.html): détail de ce qui est fait à chaque séjour
+- [Co-hôte Airbnb au Mans](https://alphaki7777.github.io/co-hote-airbnb-le-mans.html)
+- [Gestion de location courte durée au Mans](https://alphaki7777.github.io/gestion-location-courte-duree-le-mans.html)
+- [Qui suis-je](https://alphaki7777.github.io/qui-suis-je.html)
+- [FAQ](https://alphaki7777.github.io/faq.html)
+- [Contact](https://alphaki7777.github.io/contact.html)
+- [Blog](https://alphaki7777.github.io/blog.html): conseils pour louer sur Airbnb au Mans
+
+## English
+
+- [Home](https://alphaki7777.github.io/en/)
+- [Pricing](https://alphaki7777.github.io/en/pricing.html)
+- [Services](https://alphaki7777.github.io/en/services.html)
