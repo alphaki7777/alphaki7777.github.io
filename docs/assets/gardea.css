@@ -401,3 +401,8 @@ html.rv-on .phone[data-phone] .msg.is-in { opacity: 1; transform: none; }
 main .card, .post-item { transition: background-color .2s, border-color .2s, box-shadow .25s var(--ease-o); }
 main .card:hover { box-shadow: 0 14px 30px -22px rgba(27, 42, 68, .45); }
 @media print { html.rv-on [data-rv], .phone[data-phone] .msg { opacity: 1 !important; transform: none !important; } .qc, .read-bar { display: none !important; } }
+/* accueil : le bandeau s'agrandit plutôt que de couper le haut du texte sur les écrans peu hauts */
+main > .hero--film { height: auto; min-height: 100vh; min-height: 100svh; }
+main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: auto; }
+.hero--film .hero__fill, .hero--film .hero__media { min-height: max(520px, calc(100svh - var(--nav) - var(--hgap) - var(--hpadb) - var(--bar))); }
+@media (min-width: 640px) and (max-height: 820px) { .hero--film h1 { font-size: clamp(36px, 2.4vw + 16px, 52px); } }
