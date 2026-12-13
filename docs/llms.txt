@@ -16,7 +16,7 @@ Micro-entreprise tenue par Roman, au Mans. Un seul interlocuteur, joignable tous
 
 ## Pages principales
 
-- [Accueil](https://alphaki7777.github.io/): présentation, déroulé d'un changement de voyageurs, avis
+- [Accueil](https://alphaki7777.github.io/): présentation, tarifs et contrat, déroulé entre deux voyageurs, démarrage en 4 étapes
 - [Tarifs](https://alphaki7777.github.io/tarifs.html): commission, forfaits ménage, options, calcul du mois
 - [Services](https://alphaki7777.github.io/services.html): détail de ce qui est fait à chaque séjour
 - [Co-hôte Airbnb au Mans](https://alphaki7777.github.io/co-hote-airbnb-le-mans.html)

@@ -122,6 +122,22 @@
     f.appendChild(i);
   });
 
+  // mesure d'audience (Plausible ou Umami, sans cookie) : clics « Appeler », « WhatsApp » et formulaires envoyés.
+  // Ne fait rien tant que l'outil n'est pas activé (outils/config.py, STATS).
+  const track = (name, tries = 0) => {
+    if (window.plausible) return window.plausible(name);
+    if (window.umami && window.umami.track) return window.umami.track(name);
+    if (tries < 20 && document.querySelector('script[data-website-id]')) setTimeout(() => track(name, tries + 1), 250);
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    const h = a.getAttribute('href');
+    if (h.startsWith('tel:')) track('Appeler');
+    else if (/wa\.me|whatsapp/i.test(h)) track('WhatsApp');
+  });
+  if (document.querySelector('[data-form-sent]')) track('Formulaire envoyé');
+
   let tick = false;
   const onScroll = () => { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; drawTl(); onScrollNav(); }); };
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
