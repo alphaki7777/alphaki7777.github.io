@@ -125,8 +125,8 @@
   // mesure d'audience (Plausible ou Umami, sans cookie) : clics « Appeler », « WhatsApp » et formulaires envoyés.
   // Ne fait rien tant que l'outil n'est pas activé (outils/config.py, STATS).
   const track = (name, tries = 0) => {
-    if (window.plausible) return window.plausible(name);
     if (window.umami && window.umami.track) return window.umami.track(name);
+    if (window.plausible) return window.plausible(name);
     if (tries < 20 && document.querySelector('script[data-website-id]')) setTimeout(() => track(name, tries + 1), 250);
   };
   document.addEventListener('click', e => {
