@@ -16,18 +16,18 @@ Micro-entreprise tenue par Roman, au Mans. Un seul interlocuteur, joignable tous
 
 ## Pages principales
 
-- [Accueil](https://alphaki7777.github.io/): présentation, tarifs et contrat, déroulé entre deux voyageurs, démarrage en 4 étapes
-- [Tarifs](https://alphaki7777.github.io/tarifs.html): commission, forfaits ménage, options, calcul du mois
-- [Services](https://alphaki7777.github.io/services.html): détail de ce qui est fait à chaque séjour
-- [Co-hôte Airbnb au Mans](https://alphaki7777.github.io/co-hote-airbnb-le-mans.html)
-- [Gestion de location courte durée au Mans](https://alphaki7777.github.io/gestion-location-courte-duree-le-mans.html)
-- [Qui suis-je](https://alphaki7777.github.io/qui-suis-je.html)
-- [FAQ](https://alphaki7777.github.io/faq.html)
-- [Contact](https://alphaki7777.github.io/contact.html)
-- [Blog](https://alphaki7777.github.io/blog.html): conseils pour louer sur Airbnb au Mans
+- [Accueil](https://lemansconciergerie.fr/): présentation, tarifs et contrat, déroulé entre deux voyageurs, démarrage en 4 étapes
+- [Tarifs](https://lemansconciergerie.fr/tarifs.html): commission, forfaits ménage, options, calcul du mois
+- [Services](https://lemansconciergerie.fr/services.html): détail de ce qui est fait à chaque séjour
+- [Co-hôte Airbnb au Mans](https://lemansconciergerie.fr/co-hote-airbnb-le-mans.html)
+- [Gestion de location courte durée au Mans](https://lemansconciergerie.fr/gestion-location-courte-duree-le-mans.html)
+- [Qui suis-je](https://lemansconciergerie.fr/qui-suis-je.html)
+- [FAQ](https://lemansconciergerie.fr/faq.html)
+- [Contact](https://lemansconciergerie.fr/contact.html)
+- [Blog](https://lemansconciergerie.fr/blog.html): conseils pour louer sur Airbnb au Mans
 
 ## English
 
-- [Home](https://alphaki7777.github.io/en/)
-- [Pricing](https://alphaki7777.github.io/en/pricing.html)
-- [Services](https://alphaki7777.github.io/en/services.html)
+- [Home](https://lemansconciergerie.fr/en/)
+- [Pricing](https://lemansconciergerie.fr/en/pricing.html)
+- [Services](https://lemansconciergerie.fr/en/services.html)
