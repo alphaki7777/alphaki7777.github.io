@@ -447,3 +447,7 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
 /* bloc d'accueil : espace entre la petite ligne et le titre, bouton sur une seule ligne sur mobile */
 .hero--film .hero-notice + h1 { margin-top: 16px; }
 @media (max-width: 479px) { .hero--film .hero__over .btn { padding-inline: 12px; font-size: 15px; } }
+/* accueil : vidéo de la maison de Mulsanne (horizontale sur ordinateur, verticale sur téléphone) */
+.vid { display: block; width: 100%; height: auto; margin-top: 40px; border-radius: 14px; background: #1b2a44; }
+.vid--v { display: none; }
+@media (max-width: 639px) { .vid--h { display: none; } .vid--v { display: block; max-width: 360px; margin: 32px auto 0; } }
