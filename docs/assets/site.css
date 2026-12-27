@@ -1301,3 +1301,6 @@ h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;color:#1b2a44}
 /* Logo « LM » en couleur */
 .logo .logo-lm{display:block;height:46px;width:auto}.foot-brand .logo-lm{display:block;height:52px;width:auto}
 @media (max-width:360px){.logo .logo-lm{height:38px}}
+
+/* pied de page : intitulés sans balise de titre (même aspect que l’ancien h3) */
+.site-foot .foot-h{color:#9ca3ad;font:500 .9rem var(--sans);letter-spacing:0;margin:0 0 .8rem;max-width:none}

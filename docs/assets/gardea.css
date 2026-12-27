@@ -447,3 +447,11 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
 /* bloc d'accueil : espace entre la petite ligne et le titre, bouton sur une seule ligne sur mobile */
 .hero--film .hero-notice + h1 { margin-top: 16px; }
 @media (max-width: 479px) { .hero--film .hero__over .btn { padding-inline: 12px; font-size: 15px; } }
+
+/* avis : chaque avis une seule fois, sur une ligne à l'ordinateur, à faire glisser sur mobile */
+.rv-row { overflow-x: auto; margin-top: 40px; scroll-snap-type: x proximity; }
+.rv-track { animation: none; }
+.rv-card { scroll-snap-align: start; }
+@media (min-width: 1024px) { .rv-row { overflow: visible; } .rv-track { display: grid; grid-template-columns: repeat(4, 1fr); width: auto; } .rv-card { width: auto; } }
+/* pied de page : intitulés de colonnes sans balise de titre */
+.footer .footer__h { font: 500 var(--t-small)/1.4 var(--font-text); letter-spacing: 0; color: var(--muted); margin: 0 0 var(--s-4); max-width: none; }
