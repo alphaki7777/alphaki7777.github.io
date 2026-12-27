@@ -19,47 +19,8 @@ function animate(dur, draw) {
 const WEB3FORMS_KEY = '7c89f90e-c488-481c-9d68-d91c05da00f8'; // clé Web3Forms (publique, faite pour être dans la page)
 const CONTACT_EMAIL = 'lemansconciergerie@gmail.com';
 
-/* ---------- Mesure d'audience et publicité (SEA / SMO) ----------
-   Collez vos identifiants pour activer le suivi sur TOUT le site. Rien n'est chargé
-   tant que le visiteur n'a pas accepté (obligatoire en France, recommandations CNIL). */
-const TRACKING = {
-  ga4: '',           // Google Analytics 4, ex. 'G-XXXXXXXXXX'
-  googleAds: '',     // Google Ads, ex. 'AW-XXXXXXXXX'
-  googleAdsLead: '', // conversion Google Ads « demande d'audit », ex. 'AW-XXXXXXXXX/AbCdEfGhIj'
-  metaPixel: ''      // Pixel Meta (Facebook / Instagram), ex. '123456789012345'
-};
-window.dataLayer = window.dataLayer || [];
-const CONSENT_KEY = 'gardea-consentement', SRC_KEY = 'gardea-provenance';
-function loadTracking() {
-  if (window.__lmcTags) return; window.__lmcTags = true;
-  if (TRACKING.ga4 || TRACKING.googleAds) {
-    const s = document.createElement('script'); s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + (TRACKING.ga4 || TRACKING.googleAds);
-    document.head.append(s);
-    window.gtag = function () { dataLayer.push(arguments); };
-    gtag('js', new Date());
-    if (TRACKING.ga4) gtag('config', TRACKING.ga4);
-    if (TRACKING.googleAds) gtag('config', TRACKING.googleAds);
-  }
-  if (TRACKING.metaPixel) {
-    !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/fr_FR/fbevents.js');
-    fbq('init', TRACKING.metaPixel); fbq('track', 'PageView');
-  }
-}
-function showConsent() {
-  if ($('.consent')) return;
-  const box = document.createElement('div'); box.className = 'consent'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Cookies');
-  box.innerHTML = L('<p>Nous utilisons des cookies de mesure d\'audience et de publicité pour savoir comment vous nous avez trouvés. <a href="' + ROOT + 'mentions-legales.html#cookies">En savoir plus</a></p><div class="row-c"><button type="button" data-c="non">Refuser</button><button type="button" class="ok" data-c="oui">Accepter</button></div>',
-    '<p>We use audience measurement and advertising cookies to find out how you found us. <a href="' + ROOT + 'legal-notice.html#cookies">Learn more</a></p><div class="row-c"><button type="button" data-c="non">Decline</button><button type="button" class="ok" data-c="oui">Accept</button></div>');
-  box.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; store('localStorage', CONSENT_KEY, b.dataset.c); if (b.dataset.c === 'oui') loadTracking(); box.remove(); });
-  document.body.append(box);
-}
+const SRC_KEY = 'gardea-provenance';
 const ROOT = document.body.dataset.root || '';
-if (Object.values(TRACKING).some(Boolean)) {
-  const c = store('localStorage', CONSENT_KEY);
-  if (c === 'oui') loadTracking(); else if (c !== 'non') showConsent();
-  const cs = $('#cookie-settings'); if (cs) { cs.hidden = false; cs.addEventListener('click', e => { e.preventDefault(); showConsent(); }); }
-}
 // Provenance des visiteurs (campagnes Google Ads, Meta, liens des réseaux…)
 (() => {
   const p = new URLSearchParams(location.search), found = {};
@@ -71,24 +32,11 @@ function sourceInfo() {
   let s = null; try { s = JSON.parse(store('sessionStorage', SRC_KEY)); } catch (e) {}
   return (s ? Object.entries(s).map(([k, v]) => k + '=' + v).join(' | ') : 'accès direct') + ' | page=' + location.pathname;
 }
-function trackLead(name) {
-  dataLayer.push({ event: 'generate_lead', form_name: name });
-  if (window.gtag) {
-    if (TRACKING.ga4) gtag('event', 'generate_lead', { form_name: name });
-    if (TRACKING.googleAdsLead) gtag('event', 'conversion', { send_to: TRACKING.googleAdsLead });
-  }
-  if (window.fbq) fbq('track', 'Lead');
-}
 function sendForm(data) {
   data.access_key = WEB3FORMS_KEY; data.from_name = 'Site Le Mans Conciergerie' + (EN ? ' (EN)' : ''); if (EN) { data.subject = '[EN] ' + data.subject; data.langue = 'anglais (version EN du site)'; } data.provenance = sourceInfo();
   return fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
     .then(r => r.json()).then(r => { if (String(r.success) !== 'true') throw new Error(r.message); return r; });
 }
-document.addEventListener('click', e => {
-  const a = e.target.closest('a.btn, button.btn'); if (!a) return;
-  dataLayer.push({ event: 'cta_click', cta_text: a.textContent.trim().slice(0, 60) });
-  if (window.gtag && TRACKING.ga4) gtag('event', 'cta_click', { cta_text: a.textContent.trim().slice(0, 60) });
-});
 $$('.soc').forEach(a => { if (a.getAttribute('href') !== '#') { a.target = '_blank'; a.rel = 'me noopener'; } });
 
 /* ---------- Données ---------- */
@@ -320,7 +268,7 @@ if (wiz) {
     // Envoi de la demande (le résultat s'affiche même si l'envoi échoue)
     const data = { subject: 'Estimation en ligne Le Mans Conciergerie – ' + r.quartier + ', ' + r.surface + ' m²', nom: $('#w-nom').value || '(non renseigné)', email: em.value || '(non renseigné)', telephone: tel.value || '(non renseigné)', estimation: resume };
     if (okEmail) data.replyto = em.value;
-    sendForm(data).then(() => trackLead('estimation')).catch(() => {});
+    sendForm(data).catch(() => {});
     showEst(r);
     wizGo(3);
   });
@@ -351,7 +299,7 @@ if (cform) {
     data.replyto = data.email;
     sendForm(data).then(() => {
       msg.className = 'msg ok'; msg.textContent = L('Merci ' + data.nom.split(' ')[0] + ', votre demande est bien envoyée. Je vous rappelle rapidement pour fixer un rendez-vous.', 'Thank you ' + data.nom.split(' ')[0] + ', your request has been sent. I\'ll call you back shortly to arrange a visit.');
-      trackLead('contact'); cform.reset();
+      cform.reset();
     }).catch(() => {
       msg.className = 'msg err'; msg.textContent = L('L\'envoi a échoué. Écrivez-nous directement à ', 'Sending failed. Please email us directly at ') + CONTACT_EMAIL + '.';
     }).finally(() => { btn.disabled = false; });
@@ -393,7 +341,7 @@ if (aform) {
     data.subject = 'Demande d\'audit gratuit – ' + data.nom + ' (' + data.surface + ' m², ' + data.quartier + ')';
     if (okEmail) data.replyto = em.value;
     sendForm(data).then(() => {
-      trackLead('audit'); store('sessionStorage', 'lmc-audit', '');
+      store('sessionStorage', 'lmc-audit', '');
       $('#done-t').textContent = L('Merci ' + data.nom.split(' ')[0] + ', c\'est envoyé !', 'Thank you ' + data.nom.split(' ')[0] + ', it\'s on its way!');
       aform.hidden = true; const d = $('#done'); d.hidden = false; d.focus();
     }).catch(() => {
