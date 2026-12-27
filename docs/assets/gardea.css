@@ -458,5 +458,5 @@ main > .hero--film > .wrap, main > .hero--film > .wrap > .hero-text { height: au
 
 /* liens vers les réseaux sociaux, ajoutés par outils/reseaux.py */
 footer ul.reseaux { display: flex; flex-direction: row; flex-basis: 100%; grid-column: 1 / -1; gap: 12px; margin: 24px 0; padding: 0; list-style: none; }
-footer ul.reseaux a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid currentColor; border-radius: 50%; color: #f7f6f2; }
+footer ul.reseaux a { display: grid; place-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid currentColor; border-radius: 50%; color: #f7f6f2; }
 footer ul.reseaux svg { width: 20px; height: 20px; }
