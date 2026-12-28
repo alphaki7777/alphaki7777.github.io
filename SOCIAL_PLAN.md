@@ -4,7 +4,7 @@ Tout ce qui est écrit ici reprend l'offre du site. Si un prix ou une condition 
 
 ## Rythme conseillé
 
-- **Instagram et Facebook :** 3 posts par semaine (mardi, jeudi, dimanche), le même contenu sur les deux. Avec 30 idées, cela fait 10 semaines.
+- **Instagram, TikTok et Facebook :** 2 posts par semaine (mardi et jeudi), le même contenu partout. Avec 30 idées, cela fait 15 semaines.
 - **Stories :** 2 à 3 par semaine, prises pendant un ménage. Elles n'ont pas besoin d'être parfaites.
 - **LinkedIn :** 1 post par semaine, plutôt les conseils et la réglementation.
 - **Fiche Google :** 1 post toutes les deux semaines.
@@ -29,6 +29,12 @@ Mieux vaut un post par semaine toute l'année que dix posts en janvier puis plus
 > Audit gratuit ⬇️
 
 Lien : https://lemansconciergerie.fr/contact.html
+
+**TikTok** (80 caractères au plus)
+
+> 🔑 Conciergerie Airbnb au Mans
+> Ménage, linge, clés
+> 📞 07 70 88 31 62
 
 **Facebook**
 
@@ -70,15 +76,21 @@ Lien : https://lemansconciergerie.fr/contact.html
 | 14 | Carrousel | Écrire une annonce qui donne envie | /blog/rediger-annonce-airbnb-qui-convertit.html |
 | 15 | Carrousel | Prendre ses photos au téléphone : lumière du jour, téléphone droit, pièce rangée | /blog/rediger-annonce-airbnb-qui-convertit.html |
 | 16 | Post texte | Co-hôte ou conciergerie, quelle différence | /blog/co-hote-ou-conciergerie-difference.html |
-| 17 | Post texte | Les règles à connaître avant de louer un meublé au Mans | /blog/meuble-de-tourisme-le-mans-regles.html |
+| 17 | Post texte | Les règles à connaître avant de louer un meublé au Mans, dont le numéro d'enregistrement prévu en 2027 | /blog/meuble-de-tourisme-le-mans-regles.html |
 | 18 | Post texte | Gérer son logement quand on n'habite pas au Mans | /blog/gerer-airbnb-a-distance-le-mans.html |
 
 ### 24 Heures du Mans et Le Mans
 
+**Les dates 2027** (sites officiels, relevées le 28 décembre 2026) :
+
+- 24 Heures Motos : du 8 au 11 avril
+- Grand Prix de France moto : du 14 au 16 mai
+- 24 Heures du Mans : du 9 au 13 juin, départ le samedi 12 juin
+
 | # | Format | Idée | Quand |
 |---|---|---|---|
 | 19 | Carrousel | La check-list du propriétaire avant la course | Janvier ou février |
-| 20 | Post texte | « Vous louez pendant les 24 Heures ? Ouvrez votre calendrier dès maintenant. » | Hiver |
+| 20 | Post texte | « Les 24 Heures du Mans, c'est du 9 au 13 juin 2027. Votre calendrier est ouvert ? » | Janvier |
 | 21 | Story ou vidéo | Le linge prévu en double pour la semaine de course | Quelques jours avant la course |
 | 22 | Carrousel | Trois lieux à conseiller à vos voyageurs (Cité Plantagenêt, cathédrale, abbaye de l'Épau) | Printemps |
 | 23 | Photo | Une commune par mois : Mulsanne, Arnage, Changé… avec un repère local de sa page | Toute l'année |
