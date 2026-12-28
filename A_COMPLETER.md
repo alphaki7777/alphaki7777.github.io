@@ -20,11 +20,13 @@ Il me faut le nom de l'assureur et le numéro de contrat. En attendant, rien n'e
 ## 3. Google Analytics et Tag Manager
 
 - [x] **Tag Manager :** `GTM-5CCCSJSW` est en place dans `docs/assets/suivi.js`. Le conteneur est encore vide : il servira à la publicité Google Ads.
-- [ ] **Google Analytics :** il manque l'identifiant `G-…`. Dans Google Analytics : Administration > Flux de données > votre site > ID de mesure. Il remplace `G-XXXX` en haut de `docs/assets/suivi.js`.
+- [x] **Google Analytics :** `G-50HTBL110H` est en place dans le même fichier.
+- [ ] Dans Google Analytics, vérifier que les visites arrivent (Rapports > Temps réel), puis marquer `generate_lead`, `click_phone` et `click_whatsapp` comme événements clés.
+- [ ] Ne pas activer la « collecte de données fournies par les utilisateurs » : la page Confidentialité dit que le contenu du formulaire n'est jamais envoyé à Google.
 
-Tant que l'identifiant `G-…` manque, rien n'est chargé et le bandeau cookies ne s'affiche pas. Ensuite :
+Rien n'est chargé avant l'accord du visiteur :
 
-- Analytics se charge seulement si le visiteur accepte la mesure d'audience ;
+- Analytics se charge seulement s'il accepte la mesure d'audience ;
 - Tag Manager se charge seulement s'il accepte la publicité.
 
 **Ne créez pas de balise Google Analytics dans Tag Manager :** les visites seraient comptées deux fois. Pour les balises Google Ads, exigez `ad_storage`, `ad_user_data` et `ad_personalization`.

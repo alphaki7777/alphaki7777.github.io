@@ -1,19 +1,19 @@
 /* Le Mans Conciergerie : consentement aux cookies et suivi Google (Tag Manager, Analytics 4), avec Consent Mode v2.
 
-   POUR ACTIVER LE SUIVI : remplacez G-XXXX par l'identifiant Google Analytics (voir A_COMPLETER.md).
+   POUR ACTIVER LE SUIVI : voir A_COMPLETER.md.
    Tant que c'est l'exemple, rien n'est chargé et le bandeau ne s'affiche pas.
    - Analytics (GA4) est chargé ici, après accord pour la mesure. Ne créez pas de balise GA4 dans Tag Manager : les visites seraient comptées deux fois.
    - Tag Manager sert à la publicité (Google Ads). Il est chargé après accord pour la publicité. */
 (() => {
   const GTM = 'GTM-5CCCSJSW';
-  const GA4 = 'G-XXXX';
+  const GA4 = 'G-50HTBL110H';
 
   const vrai = (id, forme) => forme.test(id) && !/^G(TM)?-X+$/.test(id);
   const gtm = vrai(GTM, /^GTM-[A-Z0-9]{5,}$/), ga4 = vrai(GA4, /^G-[A-Z0-9]{6,}$/);
   if (!ga4) return;
 
   const EN = /^en/i.test(document.documentElement.lang), L = (fr, en) => EN ? en : fr;
-  const CLE = 'lmc-cookies', ENVOI = 'lmc-formulaire', DUREE = 182 * 864e5; // choix gardé 6 mois
+  const CLE = 'lmc-cookies', ENVOI = 'lmc-formulaire', DUREE = 182 * 864e5, VIE = 390 * 86400; // choix gardé 6 mois, cookies de Google 13 mois au plus
   const lire = () => {
     try { const c = JSON.parse(localStorage.getItem(CLE)); return c && Date.now() - c.date < DUREE ? c : null; } catch (e) { return null; }
   };
@@ -29,6 +29,7 @@
     ad_personalization: c && c.pub ? 'granted' : 'denied'
   });
   gtag('consent', 'default', etat(null));
+  gtag('set', { cookie_expires: VIE }); // avant 'js', sinon Google garde sa propre durée
 
   const autorise = () => !!choix && (choix.mesure || choix.pub);
   function script(src) { const s = document.createElement('script'); s.async = true; s.src = src; document.head.append(s); }
@@ -44,7 +45,7 @@
       chargeGa = true;
       script('https://www.googletagmanager.com/gtag/js?id=' + GA4);
       gtag('js', new Date());
-      gtag('config', GA4, { cookie_expires: 390 * 86400, allow_google_signals: false }); // cookies gardés 13 mois au plus
+      gtag('config', GA4, { cookie_expires: VIE, allow_google_signals: false });
     }
   }
 
@@ -84,7 +85,8 @@
 .cookies label{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;font-size:inherit;color:inherit}.cookies input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#1b2a44}
 .cookies__b{display:flex;gap:10px}.cookies button{font:inherit;font-weight:500;cursor:pointer;min-height:44px;border-radius:8px}
 .cookies__b button{flex:1;padding:10px 14px;border:1px solid #1b2a44;background:#1b2a44;color:#fff}.cookies__c{display:block;width:100%;margin-top:6px;border:0;background:none;color:inherit;text-decoration:underline}
-.cookies button:focus-visible,.cookies input:focus-visible,.cookies a:focus-visible{outline:3px solid #c9a24a;outline-offset:2px}`;
+.cookies button:focus-visible,.cookies input:focus-visible,.cookies a:focus-visible{outline:3px solid #c9a24a;outline-offset:2px}
+@media(min-width:900px){.cookies{left:auto;right:16px}}`;
   let boite = null;
   function fermer() { if (boite) boite.remove(); boite = null; }
   function enregistrer(mesure, pub) {
