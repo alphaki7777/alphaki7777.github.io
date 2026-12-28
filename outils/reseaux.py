@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Affiche les liens Instagram, Facebook et LinkedIn dans le pied de page de toutes les pages.
+"""Affiche les liens Instagram, TikTok, Facebook et LinkedIn dans le pied de page de toutes les pages.
 
 1. Collez les adresses complètes ci-dessous (laissez vide un réseau qui n'existe pas).
 2. Lancez : python3 outils/reseaux.py
@@ -12,12 +12,14 @@ import re
 
 RESEAUX = {
     "Instagram": "https://www.instagram.com/lemansconciergerie.fr",
+    "TikTok": "https://www.tiktok.com/@lemansconciergeri",
     "Facebook": "",   # ex. https://www.facebook.com/...
     "LinkedIn": "",   # ex. https://www.linkedin.com/...
 }
 
 ICONES = {
     "Instagram": '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/>',
+    "TikTok": '<path d="M13.5 2.500v13a4.500 4.500 0 1 1-4.500-4.500"/><path d="M13.500 2.500c.4 3.500 2.700 5.600 6.250 5.800"/>',
     "Facebook": '<path d="M14.5 21v-7.5H17l.5-3h-3V8.8c0-1 .4-1.8 1.8-1.8h1.4V4.2C17.300 4.100 16.500 4 15.600 4 13 4 11.500 5.600 11.500 8.300v2.200H9v3h2.500V21"/>',
     "LinkedIn": '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.500V17M8 7.300v.1M12 17v-6.500M12 13.500c0-1.800 1-3 2.500-3s2.300 1.100 2.300 3V17"/>',
 }

@@ -1299,6 +1299,6 @@ h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;color:#1b2a44}
 .site-foot .foot-h{color:#9ca3ad;font:500 .9rem var(--sans);letter-spacing:0;margin:0 0 .8rem;max-width:none}
 
 /* liens vers les réseaux sociaux, ajoutés par outils/reseaux.py */
-footer ul.reseaux { display: flex; flex-direction: row; flex-basis: 100%; grid-column: 1 / -1; gap: 12px; margin: 24px 0; padding: 0; list-style: none; }
+footer ul.reseaux { display: flex; flex-direction: row; flex-basis: 100%; grid-column: 1 / -1; gap: 12px !important; margin: 24px 0; padding: 0; list-style: none; }
 footer ul.reseaux a { display: grid; place-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid currentColor; border-radius: 50%; color: #f7f6f2; }
 footer ul.reseaux svg { width: 20px; height: 20px; }
