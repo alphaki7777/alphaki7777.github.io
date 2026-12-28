@@ -16,7 +16,7 @@ function animate(dur, draw) {
   requestAnimationFrame(step);
   setTimeout(() => { if (!done) { done = true; draw(1); } }, dur + 120);
 }
-const WEB3FORMS_KEY = '7c89f90e-c488-481c-9d68-d91c05da00f8'; // clé Web3Forms (publique, faite pour être dans la page)
+const WEB3FORMS_KEY = '803b3f59-4a6d-459c-a663-c1a6a3bc2694'; // clé Web3Forms (publique, faite pour être dans la page)
 const CONTACT_EMAIL = 'lemansconciergerie@gmail.com';
 
 const SRC_KEY = 'gardea-provenance';
