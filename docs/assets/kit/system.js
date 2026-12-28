@@ -294,7 +294,9 @@ function forms() {
       const wait = setTimeout(() => say(form.dataset.sending || 'Sending'), 300);
       if (button) { button.disabled = true; button.setAttribute('aria-busy', 'true'); }
       try {
-        const res = await fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        // « redirect » ne sert qu'à l'envoi sans script : ici, Web3Forms répondrait par une redirection que le navigateur bloque
+        const data = new FormData(form); data.delete('redirect');
+        const res = await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(String(res.status));
         clearTimeout(wait); form.reset(); say(form.dataset.sent || 'Sent.');
         // page « merci » après un envoi réussi (data-thanks), sinon le message reste affiché sous le bouton
