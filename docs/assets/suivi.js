@@ -1,23 +1,23 @@
 /* Le Mans Conciergerie : consentement aux cookies et suivi Google (Tag Manager, Analytics 4), avec Consent Mode v2.
 
-   POUR ACTIVER LE SUIVI : remplacez les identifiants ci-dessous (voir A_COMPLETER.md).
-   Tant que ce sont des exemples (XXXX), rien n'est chargé et le bandeau ne s'affiche pas.
-   - Avec Tag Manager : la balise GA4 se crée dans Tag Manager. GA4 n'est pas chargé une seconde fois ici.
-   - Sans Tag Manager : GA4 est chargé directement. */
+   POUR ACTIVER LE SUIVI : remplacez G-XXXX par l'identifiant Google Analytics (voir A_COMPLETER.md).
+   Tant que c'est l'exemple, rien n'est chargé et le bandeau ne s'affiche pas.
+   - Analytics (GA4) est chargé ici, après accord pour la mesure. Ne créez pas de balise GA4 dans Tag Manager : les visites seraient comptées deux fois.
+   - Tag Manager sert à la publicité (Google Ads). Il est chargé après accord pour la publicité. */
 (() => {
-  const GTM = 'GTM-XXXX';
+  const GTM = 'GTM-5CCCSJSW';
   const GA4 = 'G-XXXX';
 
   const vrai = (id, forme) => forme.test(id) && !/^G(TM)?-X+$/.test(id);
-  const gtm = vrai(GTM, /^GTM-[A-Z0-9]{5,}$/), ga4 = !gtm && vrai(GA4, /^G-[A-Z0-9]{6,}$/);
-  if (!gtm && !ga4) return;
+  const gtm = vrai(GTM, /^GTM-[A-Z0-9]{5,}$/), ga4 = vrai(GA4, /^G-[A-Z0-9]{6,}$/);
+  if (!ga4) return;
 
   const EN = /^en/i.test(document.documentElement.lang), L = (fr, en) => EN ? en : fr;
   const CLE = 'lmc-cookies', ENVOI = 'lmc-formulaire', DUREE = 182 * 864e5; // choix gardé 6 mois
   const lire = () => {
     try { const c = JSON.parse(localStorage.getItem(CLE)); return c && Date.now() - c.date < DUREE ? c : null; } catch (e) { return null; }
   };
-  let choix = lire(), charge = false;
+  let choix = lire(), chargeGa = false, chargeGtm = false;
 
   /* ---------- Consent Mode v2 : tout est refusé par défaut ---------- */
   window.dataLayer = window.dataLayer || [];
@@ -33,13 +33,15 @@
   const autorise = () => !!choix && (choix.mesure || choix.pub);
   function script(src) { const s = document.createElement('script'); s.async = true; s.src = src; document.head.append(s); }
   function charger() {
-    if (charge || !autorise()) return;
-    charge = true;
+    if (!autorise()) return;
     gtag('consent', 'update', etat(choix));
-    if (gtm) {
+    if (gtm && choix.pub && !chargeGtm) {
+      chargeGtm = true;
       window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
       script('https://www.googletagmanager.com/gtm.js?id=' + GTM);
-    } else {
+    }
+    if (choix.mesure && !chargeGa) {
+      chargeGa = true;
       script('https://www.googletagmanager.com/gtag/js?id=' + GA4);
       gtag('js', new Date());
       gtag('config', GA4, { cookie_expires: 390 * 86400, allow_google_signals: false }); // cookies gardés 13 mois au plus
@@ -48,8 +50,8 @@
 
   /* ---------- Événements : envoyés seulement après accord, sans donnée personnelle ---------- */
   function evenement(nom, details = {}) {
-    if (!charge) return;
-    if (gtm) window.dataLayer.push({ event: nom, ...details }); else gtag('event', nom, details);
+    if (chargeGa) gtag('event', nom, { ...details, send_to: GA4 });
+    if (chargeGtm) window.dataLayer.push({ event: 'lmc_' + nom, ...details }); // nom à part, pour ne pas compter deux fois
   }
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]');
@@ -70,7 +72,7 @@
     });
   });
   // formulaire : signalé par assets/kit/system.js quand l'envoi a réussi, compté sur la page de remerciement
-  document.addEventListener('lmc:formulaire-envoye', () => { if (charge) try { sessionStorage.setItem(ENVOI, '1'); } catch (e) {} });
+  document.addEventListener('lmc:formulaire-envoye', () => { if (chargeGa || chargeGtm) try { sessionStorage.setItem(ENVOI, '1'); } catch (e) {} });
   function formulaireRecu() {
     if (!document.querySelector('[data-form-sent]')) return;
     try { if (sessionStorage.getItem(ENVOI)) { sessionStorage.removeItem(ENVOI); evenement('generate_lead', { form_name: 'audit' }); } } catch (e) {}
@@ -86,7 +88,7 @@
   let boite = null;
   function fermer() { if (boite) boite.remove(); boite = null; }
   function enregistrer(mesure, pub) {
-    const avant = charge && choix;
+    const avant = (chargeGa || chargeGtm) && choix;
     choix = { mesure, pub, date: Date.now() };
     try { localStorage.setItem(CLE, JSON.stringify(choix)); } catch (e) {}
     fermer();
@@ -97,8 +99,7 @@
       document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^_g(a|cl|id|at)/.test(n))
         .forEach(n => hotes.forEach(h => { document.cookie = n + '=; Max-Age=0; path=/' + h; }));
       location.reload();
-    } else if (charge) gtag('consent', 'update', etat(choix));
-    else charger();
+    } else charger();
   }
   const lienInfos = [...document.querySelectorAll('footer a')].find(a => /(confidentialite|privacy)\.html$/.test(a.getAttribute('href') || ''));
   function ouvrir(detail, focus) {
