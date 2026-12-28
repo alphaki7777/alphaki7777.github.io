@@ -1,4 +1,18 @@
+# Moteurs de recherche et assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot, Siri) : bienvenue
 User-agent: *
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /outils/
 Disallow: /logos/

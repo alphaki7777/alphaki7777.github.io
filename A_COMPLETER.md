@@ -45,7 +45,8 @@ Rien n'est chargé avant l'accord du visiteur :
 
 - [ ] **Fiche Google Business Profile :** la terminer et la faire valider, avec le site `https://lemansconciergerie.fr`, le téléphone 07 70 88 31 62 et la commune, exactement comme sur le site.
 - [ ] **Google Search Console** (https://search.google.com/search-console) : ajouter le domaine, le valider avec une ligne TXT chez OVH, puis envoyer `https://lemansconciergerie.fr/sitemap.xml`.
-- [ ] **Bing Webmaster Tools** (https://www.bing.com/webmasters) : importer le site depuis Search Console.
+- [ ] **Bing Webmaster Tools** (https://www.bing.com/webmasters) : importer le site depuis Search Console. Bing alimente aussi Copilot. La clé IndexNow (`docs/2bb787e036d54d2363b8eafa4304c75f.txt`) permet de le prévenir des nouvelles pages.
+- [ ] **Être cité par les IA :** se faire ajouter dans les comparatifs et annuaires qu'elles lisent (Toploc, Pages Jaunes, réseau de co-hôtes Airbnb), puis poser la question à ChatGPT, Gemini et Perplexity une fois par mois et noter la réponse. À chaque changement de prix, corriger aussi `docs/llms.txt`.
 - [ ] **Avis de propriétaires :** en demander un sur la fiche Google à chaque client, sans rien offrir en échange. Les avis du site viennent de voyageurs, pas encore de propriétaires.
 - [ ] **Liens locaux :** office de tourisme, mairies des communes desservies, annuaires d'artisans et de commerçants de la Sarthe, partenaires (agences, artisans, photographe). Quelques vrais liens valent mieux qu'un achat de liens.
 - [ ] **Photo de vous** pour la page « Qui suis-je », et vraies photos avant/après.
