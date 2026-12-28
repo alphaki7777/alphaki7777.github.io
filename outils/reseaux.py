@@ -12,7 +12,7 @@ import re
 
 RESEAUX = {
     "Instagram": "https://www.instagram.com/lemansconciergerie.fr",
-    "TikTok": "https://www.tiktok.com/@lemansconciergeri",
+    "TikTok": "https://www.tiktok.com/@lemansconciergerie.fr",
     "Facebook": "",   # ex. https://www.facebook.com/...
     "LinkedIn": "",   # ex. https://www.linkedin.com/...
 }
