@@ -68,10 +68,10 @@ Les gens qui vous connaissent déjà et cherchent votre nom.
 
 1. Le Mans Conciergerie (20)
 2. Site de Le Mans Conciergerie (28)
-3. Le Mans Conciergerie : 15 % (27)
+3. Le Mans Conciergerie : 18 % (27)
 4. Conciergerie Airbnb et Booking (30)
 5. Un seul numéro, le mien (23)
-6. 15 % des nuitées, sans minimum (30)
+6. 18 % des nuitées, sans minimum (30)
 7. Sans durée d’engagement (23)
 8. Votre audit gratuit (19)
 9. Premier ménage offert (21)
@@ -84,7 +84,7 @@ Les gens qui vous connaissent déjà et cherchent votre nom.
 
 **4 descriptions** (90 caractères au plus)
 
-1. Ménage, linge, messages et arrivée des voyageurs au Mans. 15 % des nuitées + forfait. (85)
+1. Ménage, linge, messages et arrivée des voyageurs au Mans. 18 % des nuitées + forfait. (85)
 2. Vous gardez votre annonce, vos prix et vos revenus. 30 jours de préavis pour arrêter. (85)
 3. Je viens voir votre logement, c’est gratuit. Le premier ménage est offert. (74)
 4. Un seul numéro, tous les jours de 8 h à 20 h. Une photo de chaque pièce après le ménage. (88)
@@ -102,8 +102,8 @@ Les propriétaires qui cherchent une conciergerie. C’est le groupe principal.
 **15 titres** (30 caractères au plus)
 
 1. Conciergerie Airbnb au Mans (27)
-2. Conciergerie au Mans : 15 % (27)
-3. 15 % des nuitées, sans minimum (30)
+2. Conciergerie au Mans : 18 % (27)
+3. 18 % des nuitées, sans minimum (30)
 4. Sans durée d’engagement (23)
 5. Audit gratuit au Mans (21)
 6. Premier ménage offert (21)
@@ -119,7 +119,7 @@ Les propriétaires qui cherchent une conciergerie. C’est le groupe principal.
 
 **4 descriptions** (90 caractères au plus)
 
-1. 15 % des nuitées + forfait ménage et linge : 55 € studio, 70 € T2, 90 € T3. Sans minimum. (89)
+1. 18 % des nuitées + forfait ménage et linge : 55 € studio, 70 € T2, 90 € T3. Sans minimum. (89)
 2. Pas de durée d’engagement ni frais d’entrée. Un mois sans location ne vous coûte rien. (86)
 3. Tarif fondateur 12 % pendant 6 mois, 3 premiers propriétaires, avant le 31 mars 2027. (85)
 4. Je viens voir votre logement gratuitement. Le premier ménage est offert, pour juger. (84)
@@ -143,7 +143,7 @@ Ceux qui veulent déléguer la gestion, sans penser au mot « conciergerie ».
 5. Ménage et linge dès 55 € (24)
 6. Je réponds à vos voyageurs (26)
 7. Boîte à clés et arrivées (24)
-8. 15 % des nuitées, sans minimum (30)
+8. 18 % des nuitées, sans minimum (30)
 9. Sans durée d’engagement (23)
 10. Vous fixez vos prix (19)
 11. Vos revenus restent chez vous (29)
@@ -157,7 +157,7 @@ Ceux qui veulent déléguer la gestion, sans penser au mot « conciergerie ».
 1. Ménage, linge, messages, arrivées : je m’occupe du logement entre deux voyageurs. (81)
 2. Vous habitez loin ? Vous recevez une photo de chaque pièce après chaque ménage. (79)
 3. Airbnb et Booking vous versent l’argent directement. Une seule facture par mois. (80)
-4. 15 % des nuitées + forfait ménage. Sans minimum, sans engagement, 30 jours de préavis. (86)
+4. 18 % des nuitées + forfait ménage. Sans minimum, sans engagement, 30 jours de préavis. (86)
 
 ## 4. Co-hôte Airbnb
 
@@ -178,7 +178,7 @@ Ceux qui utilisent déjà le vocabulaire d’Airbnb.
 5. Vous acceptez les réservations (30)
 6. Je réponds à vos voyageurs (26)
 7. Ménage et linge gérés (21)
-8. 15 % des nuitées, sans minimum (30)
+8. 18 % des nuitées, sans minimum (30)
 9. Sans durée d’engagement (23)
 10. Audit gratuit au Mans (21)
 11. Premier ménage offert (21)
@@ -191,7 +191,7 @@ Ceux qui utilisent déjà le vocabulaire d’Airbnb.
 
 1. Ajoutez-moi comme co-hôte : messages, arrivées, ménage et linge. L’annonce reste à vous. (88)
 2. Vous fixez les prix et acceptez les réservations. L’argent arrive sur votre compte. (83)
-3. 15 % des nuitées + forfait ménage et linge dès 55 €. Sans minimum ni frais d’entrée. (84)
+3. 18 % des nuitées + forfait ménage et linge dès 55 €. Sans minimum ni frais d’entrée. (84)
 4. Audit gratuit de votre logement, premier ménage offert, 30 jours de préavis. (76)
 
 ## 5. Communes
@@ -210,7 +210,7 @@ Une annonce par commune, chacune vers sa page. Le modèle ci-dessous est pour Mu
 2. Votre Airbnb à Mulsanne (23)
 3. Conciergerie près du Mans (25)
 4. Pas de frais de déplacement (27)
-5. 15 % des nuitées, sans minimum (30)
+5. 18 % des nuitées, sans minimum (30)
 6. Sans durée d’engagement (23)
 7. Audit gratuit à Mulsanne (24)
 8. Premier ménage offert (21)
@@ -226,7 +226,7 @@ Une annonce par commune, chacune vers sa page. Le modèle ci-dessous est pour Mu
 
 1. À Mulsanne, je m’occupe du ménage, du linge, des messages et des arrivées. (74)
 2. Pas de frais de déplacement au Mans et dans les 10 communes autour. (67)
-3. 15 % des nuitées + forfait ménage et linge. Maison sur devis. Sans minimum. (75)
+3. 18 % des nuitées + forfait ménage et linge. Maison sur devis. Sans minimum. (75)
 4. Je viens voir votre logement gratuitement. Le premier ménage est offert. (72)
 
 ## 6. 24 Heures
@@ -248,7 +248,7 @@ Les propriétaires qui louent pour la course. À activer de janvier à juin, en 
 5. Linge prévu en double (21)
 6. Je réponds à vos voyageurs (26)
 7. Boîte à clés et arrivées (24)
-8. 15 % des nuitées, sans minimum (30)
+8. 18 % des nuitées, sans minimum (30)
 9. Sans durée d’engagement (23)
 10. Audit gratuit du logement (25)
 11. Premier ménage offert (21)
@@ -262,7 +262,7 @@ Les propriétaires qui louent pour la course. À activer de janvier à juin, en 
 1. Vous louez pour la course ? Je m’occupe du ménage, du linge et des arrivées. (76)
 2. Prévenez-moi tôt : je cale les ménages et je prévois le linge en double. (72)
 3. Quand ouvrir son calendrier, quoi préparer : lisez le guide du propriétaire. (76)
-4. 15 % des nuitées + forfait ménage. Sans minimum ni durée d’engagement. Audit gratuit. (85)
+4. 18 % des nuitées + forfait ménage. Sans minimum ni durée d’engagement. Audit gratuit. (85)
 
 ### Pages des autres communes
 
@@ -290,7 +290,7 @@ Pour les noms longs, « Conciergerie Airbnb » + commune dépasse 30 caractères
 
 | Titre | Ligne 1 | Ligne 2 | Page |
 |---|---|---|---|
-| Tarifs | 15 % des nuitées, sans minimum | Ménage et linge dès 55 € | https://lemansconciergerie.fr/tarifs.html |
+| Tarifs | 18 % des nuitées, sans minimum | Ménage et linge dès 55 € | https://lemansconciergerie.fr/tarifs.html |
 | Services | Ménage, linge, voyageurs | Photos de chaque pièce | https://lemansconciergerie.fr/services.html |
 | Questions fréquentes | Prix, contrat, arrivées | Les réponses aux propriétaires | https://lemansconciergerie.fr/faq.html |
 | Audit gratuit | Je viens voir votre logement | Sans engagement | https://lemansconciergerie.fr/contact.html |

@@ -17,7 +17,7 @@ function animate(dur, draw) {
   setTimeout(() => { if (!done) { done = true; draw(1); } }, dur + 120);
 }
 const WEB3FORMS_KEY = '803b3f59-4a6d-459c-a663-c1a6a3bc2694'; // clé Web3Forms (publique, faite pour être dans la page)
-const CONTACT_EMAIL = 'lemansconciergerie@gmail.com';
+const CONTACT_EMAIL = 'lemansconciergerie@outlook.fr';
 
 const SRC_KEY = 'gardea-provenance';
 const ROOT = document.body.dataset.root || '';
@@ -444,7 +444,7 @@ $$('[data-calc]').forEach(f => {
   const n = id => Math.max(0, +$(id, f).value || 0);
   const draw = () => {
     const montant = n('#k-montant'), nb = Math.round(n('#k-nb')), forfait = +$('#k-type', f).value;
-    $('[data-k=com]', f).textContent = fmt(Math.round(montant * .15));
+    $('[data-k=com]', f).textContent = fmt(Math.round(montant * .18));
     $('[data-k=men]', f).textContent = fmt(nb * forfait);
     $('[data-k=cmp]', f).textContent = fmt(Math.round(montant * .22));
   };

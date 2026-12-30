@@ -25,7 +25,7 @@ Mieux vaut un post par semaine toute l'année que dix posts en janvier puis plus
 
 > Conciergerie Airbnb et Booking au Mans 🔑
 > Ménage, linge, voyageurs, photos
-> 15 % des nuitées, sans engagement
+> 18 % des nuitées, sans engagement
 > Audit gratuit ⬇️
 
 Lien : https://lemansconciergerie.fr/contact.html
@@ -42,7 +42,7 @@ Lien : https://lemansconciergerie.fr/contact.html
 
 **LinkedIn**
 
-> Je m'appelle Roman et je gère Le Mans Conciergerie. Je m'occupe des logements loués sur Airbnb et Booking au Mans et dans dix communes voisines : ménage, linge, messages aux voyageurs, arrivées. Le propriétaire garde son annonce, ses prix et ses revenus. Il reçoit une photo de chaque pièce après chaque ménage. 15 % des nuitées plus un forfait ménage et linge, sans minimum ni durée d'engagement.
+> Je m'appelle Roman et je gère Le Mans Conciergerie. Je m'occupe des logements loués sur Airbnb et Booking au Mans et dans dix communes voisines : ménage, linge, messages aux voyageurs, arrivées. Le propriétaire garde son annonce, ses prix et ses revenus. Il reçoit une photo de chaque pièce après chaque ménage. 18 % des nuitées plus un forfait ménage et linge, sans minimum ni durée d'engagement.
 
 ## Les 30 idées
 
@@ -110,7 +110,7 @@ Reprenez ces avis mot pour mot, avec la mention « Avis laissé sur Airbnb ».
 | # | Question | Réponse courte |
 |---|---|---|
 | 27 | Qui encaisse l'argent des voyageurs ? | Vous. Airbnb et Booking vous versent directement. |
-| 28 | Combien ça coûte ? | 15 % des nuitées, plus le forfait ménage et linge : 55 € (studio), 70 € (T2), 90 € (T3), maison sur devis. |
+| 28 | Combien ça coûte ? | 18 % des nuitées, plus le forfait ménage et linge : 55 € (studio), 70 € (T2), 90 € (T3), maison sur devis. |
 | 29 | Je suis engagé combien de temps ? | Aucune durée minimale, 30 jours de préavis. |
 | 30 | Pourquoi vous faire confiance si vous débutez ? | Le premier ménage est offert : jugez sur pièce. |
 

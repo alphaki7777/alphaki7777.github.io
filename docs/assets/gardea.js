@@ -15,7 +15,7 @@
     const n = id => Math.max(0, +$(id, f).value || 0);
     const draw = () => {
       const m = n('#k-montant'), nb = Math.round(n('#k-nb')), forfait = +$('#k-type', f).value;
-      $('[data-k=com]', f).textContent = fmt(m * .15);
+      $('[data-k=com]', f).textContent = fmt(m * .18);
       $('[data-k=men]', f).textContent = fmt(nb * forfait);
       $('[data-k=cmp]', f).textContent = fmt(m * .22);
     };
