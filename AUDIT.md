@@ -59,15 +59,17 @@ Comparaison du texte principal de chaque page après avoir remplacé le nom de l
 | Allonnes | Saint-Saturnin | 27 % |
 | Coulaines | Yvré-l'Évêque | 29 % |
 | Sargé-lès-le-Mans | Yvré-l'Évêque | 30 % |
-| Arnage | Ruaudin | 31 % |
+| Arnage | Ruaudin | 15 % (31 % avant le 30/12) |
 | Changé | La Chapelle-Saint-Aubin | 31 % |
 | La Chapelle-Saint-Aubin | Saint-Saturnin | 31 % |
-| Mulsanne | Ruaudin | 31 % |
-| Ruaudin | Arnage | 31 % |
+| Mulsanne | Changé | 13 % (31 % avant le 30/12) |
+| Ruaudin | Saint-Saturnin | 15 % (31 % avant le 30/12) |
 | Saint-Saturnin | Yvré-l'Évêque | 32 % |
 | Yvré-l'Évêque | Saint-Saturnin | 32 % |
 
 **Aucune page n'est trop proche d'une autre.** Chacune a sa situation, ses repères et son conseil. La part commune vient surtout du paragraphe sur les prix, de la liste des secteurs et du bloc « audit gratuit ». Les plus courtes, à enrichir en premier un jour : Saint-Saturnin et La Chapelle-Saint-Aubin (environ 350 mots). Je ne les ai pas réécrites.
+
+**30 décembre 2026 :** les pages de Mulsanne, Arnage et Ruaudin ont été complétées. Elles font maintenant 880 à 1 060 mots, au lieu de 380 : routes fermées pendant les courses, bus et tram, lieux utiles, quatre questions par page, et les photos d'une maison pour Mulsanne. Les informations locales viennent des mairies, du Département de la Sarthe, de la Setram, de l'Insee et des sites officiels des courses.
 
 ## 24 Heures du Mans
 

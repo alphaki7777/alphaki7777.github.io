@@ -28,6 +28,8 @@ Mesures Lighthouse faites en local le 27/12/2026, une mesure par page avant et u
 | Article 24 Heures | 100 / 96 / 100 / 100 | 100 / 96 / 100 / 100 | 0,6 s | 0,6 s |
 | Mentions légales | 100 / 100 / 100 / 69 | 100 / 100 / 100 / 69 | 0,3 s | 0,3 s |
 
+Page de Mulsanne complétée le 30/12/2026, avec six photos : 95 en performance sur mobile (96 juste avant, dans les mêmes conditions), affichage en 2,8 s au lieu de 2,7 s.
+
 Une variation de quelques dixièmes de seconde entre deux mesures est normale. Le vrai gain est sur l'accueil mobile : le téléphone ne précharge plus la grande photo prévue pour l'ordinateur.
 
 **Mentions légales, 69 en SEO :** c'est voulu. La page est en `noindex`, comme demandé, et Lighthouse enlève des points pour cela.

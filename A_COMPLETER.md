@@ -50,6 +50,7 @@ Rien n'est chargé avant l'accord du visiteur :
 - [ ] **Avis de propriétaires :** en demander un sur la fiche Google à chaque client, sans rien offrir en échange. Les avis du site viennent de voyageurs, pas encore de propriétaires.
 - [ ] **Liens locaux :** office de tourisme, mairies des communes desservies, annuaires d'artisans et de commerçants de la Sarthe, partenaires (agences, artisans, photographe). Quelques vrais liens valent mieux qu'un achat de liens.
 - [ ] **Photo de vous** pour la page « Qui suis-je », et vraies photos avant/après.
+- [ ] **Chaque printemps :** quand le Département publie le [plan de circulation des 24 Heures](https://www.sarthe.fr/actualites/24-heures-du-mans-plan-de-circulation), mettre à jour les pages de Mulsanne, Arnage et Ruaudin. Elles citent les routes fermées en 2026 et les dates des courses de 2027.
 
 ## 5. À décider
 
