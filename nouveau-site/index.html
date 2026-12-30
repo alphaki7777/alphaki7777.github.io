@@ -11,99 +11,75 @@
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="visite">
 <a class="saut" href="#contenu">Aller au contenu</a>
 <header class="haut"><div class="cadre">
   <a href="#contenu" aria-label="Le Mans Conciergerie, accueil"><img src="assets/logo.svg" width="498" height="198" alt="Le Mans Conciergerie"></a>
+  <span class="horloge" aria-hidden="true">11 h 00</span>
   <nav aria-label="Menu principal"><a href="#partage">Qui fait quoi</a><a href="#prix">Prix</a><a href="#demarrer">Démarrer</a><a href="#questions">Questions</a></nav>
   <a class="tel" href="tel:+33770883162"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a12 12 0 0 0 5.700 5.700L16 13l5 2v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></svg>07 70 88 31 62</a>
-</div></header>
+</div><i class="fil" aria-hidden="true"></i></header>
 <main id="contenu">
-<section class="accueil" aria-labelledby="t1">
-  <div class="cadre accroche">
-    <h1 id="t1">Un voyageur part à 11 h, le suivant arrive à 16 h. Entre les deux, c’est moi.</h1>
-    <div><p>Je gère votre location Airbnb ou Booking au Mans : messages, arrivées, ménage, linge. Vous gardez vos loyers et le dernier mot.</p>
-    <div class="btns"><a class="btn" href="#contact">Demander une visite gratuite</a></div></div>
-  </div>
-  <div class="vue"><svg class="scene" id="scene" viewBox="0 0 1200 316" role="img" aria-label="Maison vue en coupe : une chambre, une salle de bain, une cuisine et une entrée. La scène change à chaque étape, du départ à l’arrivée des voyageurs.">
-  <!-- jardin -->
-  <g class="jardin"><path d="M1160 300V236" class="t6"/><circle cx="1160" cy="206" r="34" class="vert"/><circle cx="1177" cy="234" r="20" class="vert2"/></g>
-  <!-- pièces -->
-  <rect x="42" y="40" width="1034" height="260" class="mur"/>
-  <rect x="384" y="40" width="230" height="260" class="mur2"/>
-  <rect x="884" y="40" width="192" height="260" class="mur2"/>
-  <path class="carreaux" d="M384 90H614M384 130H614M384 170H614M384 210H614M384 250H614M424 40V300M464 40V300M504 40V300M544 40V300M584 40V300"/>
-  <!-- chambre -->
-  <rect x="72" y="86" width="86" height="92" rx="4" class="vitre s"/><path d="M115 86V178M72 132H158" class="t3"/>
-  <path d="M62 80H168" class="t6"/><path d="M66 82C74 120 70 150 62 192H84C88 150 88 120 86 82Z" class="orange s"/><path d="M164 82C156 120 160 150 168 192H146C142 150 142 120 144 82Z" class="orange s"/>
-  <rect x="280" y="86" width="60" height="46" rx="3" class="blanc s"/><path d="M286 126L302 104L314 118L322 110L334 126Z" class="ciel"/>
-  <g><path d="M222 40V74" class="t3"/><path class="cone" d="M206 100L150 300H294L238 100Z"/><path d="M198 102L208 74H236L246 102Z" class="navy"/></g>
-  <rect x="352" y="196" width="12" height="104" rx="4" class="navy"/><rect x="172" y="268" width="184" height="16" rx="3" class="navy"/><path d="M184 284V300M340 284V300" class="t6"/>
-  <rect x="168" y="244" width="186" height="28" rx="9" class="blanc s"/>
-  <g class="sale on" data-on="0"><rect x="296" y="214" width="52" height="26" rx="11" class="blanc s" transform="rotate(-24 322 228)"/><path d="M150 300C146 272 164 262 178 248C190 222 210 236 226 226C246 210 262 230 282 236C300 246 296 266 270 264C246 262 240 284 212 284C190 286 178 300 150 300Z" class="ciel s"/><path d="M184 262C200 252 206 258 220 246M236 252C250 242 258 252 270 248" class="t2"/></g>
-  <g class="pose" data-on="1-6"><rect x="300" y="222" width="50" height="24" rx="10" class="blanc s"/><path d="M164 278V250Q164 236 178 236H292V278Z" class="ciel s"/><path d="M268 236H292V278H268Z" class="orange s"/></g>
-  <!-- salle de bain -->
-  <path d="M398 246V112Q398 100 410 100H432" class="t4"/><path d="M420 100H446L450 110H416Z" class="navy"/>
-  <path d="M400 238H524V258Q524 288 496 288H428Q400 288 400 258Z" class="blanc s"/><path d="M394 238H530" class="t6"/><path d="M420 288V300M504 288V300" class="t6"/>
-  <g class="bulles" data-on="2"><circle cx="430" cy="226" r="11"/><circle cx="452" cy="218" r="15"/><circle cx="478" cy="226" r="11"/><circle cx="498" cy="220" r="8"/><circle cx="466" cy="190" r="6"/><circle cx="488" cy="176" r="4"/></g>
-  <path d="M540 172H602" class="t4"/>
-  <g class="pose" data-on="1-6"><path d="M546 172H568V222H546Z" class="orange s"/><path d="M576 172H598V212H576Z" class="blanc s"/></g>
-  <g class="sale on" data-on="0"><path d="M538 300C536 284 552 286 558 278C570 270 578 284 590 284C602 288 602 300 600 300Z" class="orange s"/></g>
-  <path d="M540 126H602" class="t6"/>
-  <g class="pop" data-on="3-6"><circle cx="553" cy="113" r="10" class="blanc s"/><circle cx="553" cy="113" r="3" class="navy"/><circle cx="574" cy="113" r="10" class="blanc s"/><circle cx="574" cy="113" r="3" class="navy"/></g>
-  <g class="pop" data-on="3-6"><rect x="588" y="104" width="12" height="20" rx="3" class="orange s"/><path d="M594 104V97H600" class="t3"/></g>
-  <!-- cuisine -->
-  <path d="M642 150H782" class="t6"/><rect x="642" y="100" width="140" height="0"/>
-  <path d="M654 147V124H672V147ZM678 147V130H694V147Z" class="ciel s"/>
-  <g class="pop" data-on="3-6"><path d="M706 147L709 112H733L736 147Z" class="orange s"/><path d="M709 121H733" class="t3"/></g><g class="pop" data-on="3-6"><rect x="746" y="122" width="24" height="25" rx="3" class="blanc s"/><path d="M746 131H770" class="t3"/></g>
-  <rect x="640" y="240" width="146" height="60" class="blanc s"/><path d="M688 240V300M737 240V300" class="t3"/><path d="M676 252V264M700 252V264M749 252V264" class="t4 o"/><rect x="634" y="230" width="158" height="12" rx="3" class="navy"/>
-  <path d="M664 230V208Q664 200 672 200H680V208" class="t4"/>
-  <g class="sale on" data-on="0-1"><ellipse cx="730" cy="226" rx="24" ry="4.5" class="blanc s"/><ellipse cx="732" cy="219" rx="22" ry="4.5" class="ciel s"/><ellipse cx="728" cy="212" rx="20" ry="4.5" class="blanc s"/><path d="M716 208L720 190H738L741 208Z" class="orange s"/><path d="M766 229V212H780V229Z" class="blanc s"/></g>
-  <rect x="806" y="136" width="64" height="164" rx="7" class="ciel s"/><path d="M806 192H870" class="t3"/><path d="M816 160V180M816 204V232" class="t4"/>
-  <!-- entrée -->
-  <circle cx="940" cy="150" r="29" class="blanc s"/><path d="M924 160L950 132M936 168L958 146" class="t2 c"/>
-  <path d="M900 236H984" class="t8"/><path d="M910 240V300M974 240V300" class="t4"/><path d="M928 232Q928 220 942 220Q956 220 956 232Z" class="orange s"/>
-  <g><path d="M1040 262C1030 240 1022 236 1016 220C1034 224 1040 236 1042 246C1040 226 1044 210 1052 200C1058 216 1054 234 1046 250C1054 238 1062 234 1070 234C1066 248 1056 256 1048 264Z" class="vert"/><path d="M1026 262H1062L1057 300H1031Z" class="blanc s"/></g>
-  <!-- murs -->
-  <path d="M30 28H1086V44H30Z" class="navy"/><path d="M30 28H44V312H30Z" class="navy"/><path d="M380 40H388V148H380ZM610 40H618V148H610ZM880 40H888V148H880Z" class="navy"/><path d="M1074 40H1086V148H1074Z" class="navy"/>
-  <rect x="0" y="300" width="1200" height="16" class="navy"/>
-  <!-- porte et boîte à clés -->
-  <g class="porte on" data-on="0,6"><rect x="1076" y="148" width="9" height="152" class="orange s"/></g>
-  <g class="boite" data-on="6"><circle cx="1104" cy="112" r="25" class="halo"/></g><rect x="1090" y="98" width="24" height="30" rx="4" class="blanc s"/><circle cx="1102" cy="108" r="4.5" class="orange"/><path d="M1102 111V121M1102 118H1107" class="t3 o"/>
-  <!-- moi -->
-  <g class="moi" id="moi"><g class="marche">
-    <path d="M-7 -56V-5M7 -56V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/>
-    <path d="M-18 -56V-104Q-18 -118 -4 -118H4Q18 -118 18 -104V-56Z" class="orange s"/>
-    <path d="M-18 -70H18V-50H-18Z" class="navy"/>
-    <circle cx="0" cy="-134" r="14" class="peau s"/><path d="M-14 -134Q-15 -150 0 -150Q15 -150 14 -136Q6 -141 -2 -141Q-10 -141 -14 -134Z" class="navy"/>
-    <g class="outil" data-on="1"><path d="M-46 -86H-10V-62Q-10 -58 -14 -58H-42Q-46 -58 -46 -62Z" class="blanc s"/><path d="M-44 -86Q-38 -102 -28 -92Q-18 -102 -12 -86Z" class="ciel s"/></g>
-    <g class="outil" data-on="2"><g class="aspi"><path d="M-14 -88L-58 -6" class="t5"/><path d="M-76 -2H-44" class="pied"/><circle cx="-34" cy="-50" r="0"/></g></g>
-    <g class="outil" data-on="3"><path d="M-44 -92H-14V-64H-44Z" class="blanc s"/><path d="M-29 -92V-64" class="t3 o"/></g>
-    <g class="outil" data-on="4"><path d="M-42 -106H-16V-70H-42Z" class="blanc s"/><path d="M-37 -97L-34 -94L-29 -100M-37 -86L-34 -83L-29 -89" class="t3 o"/></g>
-    <g class="outil" data-on="5"><path d="M18 -112H32V-88H18Z" class="navy"/><circle cx="25" cy="-104" r="3" class="ciel"/></g>
-    <path class="bras" d="M-12 -104L-26 -80"/><path class="bras" d="M13 -104L24 -84"/>
-  </g></g>
-  <!-- coches et photos -->
-  <g class="coches" data-on="4"><g transform="translate(214 160)"><circle r="21"/><path d="M-9 0L-3 7L9 -7"/></g><g transform="translate(500 74)"><circle r="21"/><path d="M-9 0L-3 7L9 -7"/></g><g transform="translate(752 84)"><circle r="21"/><path d="M-9 0L-3 7L9 -7"/></g><g transform="translate(980 84)"><circle r="21"/><path d="M-9 0L-3 7L9 -7"/></g></g>
-  <g class="flashs" data-on="5"><rect x="44" y="44" width="336" height="256"/><rect x="388" y="44" width="222" height="256"/><rect x="618" y="44" width="262" height="256"/><rect x="888" y="44" width="186" height="256"/></g>
-  <!-- voyageurs -->
-  <g class="eux" id="eux"><g class="marche">
-    <g transform="translate(-20 0)"><path d="M-7 -54V-5M7 -54V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/><path d="M-17 -52V-100Q-17 -114 -4 -114H4Q17 -114 17 -100V-52Z" class="vert s"/><circle cy="-130" r="14" class="peau2 s"/><path d="M-15 -118Q-19 -148 0 -147Q19 -148 15 -118L11 -132Q0 -140 -11 -132Z" class="navy"/><path class="bras" d="M12 -102L22 -72"/></g>
-    <g transform="translate(26 0)"><path d="M-7 -58V-5M7 -58V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/><path d="M-18 -56V-106Q-18 -120 -4 -120H4Q18 -120 18 -106V-56Z" class="blanc s"/><path d="M-18 -96H18M-18 -82H18M-18 -68H18" class="t3 c"/><circle cy="-136" r="14" class="peau s"/><path d="M-14 -136Q-15 -152 0 -152Q15 -152 14 -138Q0 -146 -14 -136Z" class="brun"/><path class="bras" d="M-12 -106L-20 -78"/></g>
-    <g transform="translate(2 0)"><path d="M-6 -46V-66H6V-46" class="t3"/><rect x="-15" y="-46" width="30" height="40" rx="5" class="orange s"/><path d="M-6 -46V-6M6 -46V-6" class="t2"/><circle cx="-8" cy="-3" r="3" class="navy"/><circle cx="8" cy="-3" r="3" class="navy"/></g>
-  </g></g>
-</svg>
-</div>
-</section>
-<section class="jour sombre" aria-label="Une journée type entre deux voyageurs">
-  <div class="cadre">
-    <ol class="arrets"><li><button type="button">11h00</button></li><li><button type="button">11h15</button></li><li><button type="button">12h00</button></li><li><button type="button">13h30</button></li><li><button type="button">14h00</button></li><li><button type="button">14h30</button></li><li><button type="button">16h00</button></li></ol>
-    <div class="moment"><button class="lire" type="button" aria-label="Mettre en pause"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
-      <span class="heure">11 h 00</span><p><strong>Les voyageurs partent</strong><span>Je vérifie le logement : clés rendues, aucun dégât, aucun objet oublié.</span></p>
-      <span class="petit">Horaires d’exemple, pour un départ à 11 h et une arrivée à 16 h.</span></div>
-  </div>
-</section>
+<svg class="maison" viewBox="-3900 -1500 7800 4900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="-330" cy="-640" r="190" class="soleil"/><path transform="translate(3700 -250) scale(3.6)" d="M0 60Q-50 60 -50 25Q-50 -8 -14 -8Q0 -60 56 -46Q100 -76 134 -30Q190 -34 190 14Q190 60 140 60Z" class="blanc"/><path transform="translate(5300 700) scale(3.4)" d="M0 60Q-50 60 -50 25Q-50 -8 -14 -8Q0 -60 56 -46Q100 -76 134 -30Q190 -34 190 14Q190 60 140 60Z" class="blanc"/><path d="M-620 3000V2300" class="l40"/><circle cx="-620" cy="2135" r="330" class="vert"/><circle cx="-389" cy="2416" r="198" class="vert2"/><path d="M-1500 3000V2540" class="l40"/><circle cx="-1500" cy="2420" r="240" class="vert"/><circle cx="-1332" cy="2624" r="144" class="vert2"/><path d="M4500 3000V2240" class="l40"/><circle cx="4500" cy="2065" r="350" class="vert"/><circle cx="4745" cy="2362" r="210" class="vert2"/><path d="M5400 3000V2520" class="l40"/><circle cx="5400" cy="2395" r="250" class="vert"/><circle cx="5575" cy="2608" r="150" class="vert2"/><rect x="2380" y="-820" width="230" height="560" class="blanc s2"/><path d="M2350 -820H2640" class="l40"/><path d="M-230 0L1600 -940L3430 0Z" class="orange s2"/><circle cx="1600" cy="-400" r="170" class="ciel s2"/><path d="M1600 -570V-230M1430 -400H1770" class="l20"/><g class="piece" data-n="1" transform="translate(0 0)"><rect width="1600" height="1000" fill="#ffe2cf"/><rect y="900" width="1600" height="46" fill="#e9b48c"/><ellipse cx="640" cy="924" rx="360" ry="15" class="vert"/>
+<rect x="150" y="230" width="290" height="330" class="ciel s"/><path transform="translate(230 360) scale(0.7)" d="M0 60Q-50 60 -50 25Q-50 -8 -14 -8Q0 -60 56 -46Q100 -76 134 -30Q190 -34 190 14Q190 60 140 60Z" class="blanc"/><path d="M295 230V560M150 395H440" class="l8"/><path d="M80 200H510" class="l14"/>
+<path d="M100 205C122 380 106 480 88 640H190C202 480 196 360 180 205Z" class="orange s"/><path d="M490 205C468 380 484 480 502 640H400C388 480 394 360 410 205Z" class="orange s"/>
+<rect x="940" y="210" width="240" height="180" rx="6" class="blanc s"/><path d="M962 368L1030 274L1080 334L1112 302L1158 368Z" class="ciel"/><circle cx="1122" cy="256" r="16" class="orange"/>
+<path d="M700 0V120" class="l8"/><path d="M620 215L664 120H736L780 215Z" class="navy"/>
+<path d="M130 770H300L278 930H152Z" class="bois s"/><path d="M137 822H293M144 876H286" class="l6"/><g class="pose" data-on=".45-"><path d="M150 770Q140 700 200 724Q230 680 262 728Q300 716 284 770Z" class="blanc s"/></g>
+<rect x="1420" y="690" width="150" height="240" class="bois s"/><path d="M1420 770H1570" class="l6"/><path d="M1480 730H1510M1480 812H1510" class="l10"/><path d="M1495 690V600" class="l10"/><path d="M1436 604L1464 505H1526L1554 604Z" class="orange s"/>
+<rect x="1350" y="510" width="36" height="420" rx="10" class="navy"/><rect x="716" y="796" width="650" height="48" rx="8" class="navy"/><path d="M750 840V930M1310 840V930" class="l16"/><rect x="712" y="716" width="644" height="88" rx="26" class="blanc s"/>
+<g class="sale" data-on="-.4"><rect x="1130" y="610" width="180" height="92" rx="36" class="blanc s" transform="rotate(-22 1220 656)"/><path d="M640 930C620 840 690 800 740 750C780 650 850 700 900 655C970 595 1030 665 1100 690C1160 720 1150 795 1060 788C980 782 960 850 870 850C790 856 750 922 640 930Z" class="ciel s"/><path d="M760 780C820 740 850 770 900 720M960 750C1010 710 1040 745 1080 735" class="l6"/></g>
+<g class="pose" data-on=".4-"><rect x="1176" y="626" width="170" height="92" rx="34" class="blanc s"/><path d="M700 814V690Q700 648 742 648H1150V814Z" class="ciel s"/><path d="M1062 648H1152V814H1062Z" class="orange s"/></g><g class="pop" data-on=".75-"><path d="M860 526Q865.1 554.9 894 560Q865.1 565.1 860 594Q854.9 565.1 826 560Q854.9 554.9 860 526Z" class="blanc s"/><path d="M930 478Q933.3 496.7 952 500Q933.3 503.3 930 522Q926.7 503.3 908 500Q926.7 496.7 930 478Z" class="blanc s"/><path d="M1270 514Q1273.9 536.1 1296 540Q1273.9 543.9 1270 566Q1266.1 543.9 1244 540Q1266.1 536.1 1270 514Z" class="blanc s"/></g></g><g class="piece" data-n="2" transform="translate(1600 0)"><rect width="1600" height="1000" fill="#d9eef9"/><rect y="900" width="1600" height="46" fill="#b4d3e4"/><path class="carreaux" d="M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600M100 0V900M200 0V900M300 0V900M400 0V900M500 0V900M600 0V900M700 0V900M800 0V900M900 0V900M1000 0V900M1100 0V900M1200 0V900M1300 0V900M1400 0V900M1500 0V900"/><ellipse cx="480" cy="924" rx="300" ry="13" class="orange"/><path d="M150 640V240Q150 196 194 196H262" class="l12"/><path d="M212 196H308L324 236H196Z" class="navy"/>
+<g class="bulles" data-on=".15-.85"><circle cx="230" cy="610" r="46"/><circle cx="320" cy="586" r="62"/><circle cx="430" cy="606" r="50"/><circle cx="530" cy="590" r="58"/><circle cx="620" cy="612" r="40"/><circle cx="380" cy="470" r="24"/><circle cx="470" cy="410" r="16"/><circle cx="560" cy="460" r="20"/></g>
+<path d="M120 640H840V720Q840 860 700 860H260Q120 860 120 720Z" class="blanc s"/><path d="M96 640H864" class="l16"/><path d="M250 862V930M710 862V930" class="l16"/>
+<path d="M70 140H900" class="l14"/><path d="M750 145C728 330 762 480 740 660H886C866 480 896 330 872 145Z" class="orange s"/><path d="M792 150C780 330 798 480 786 655M836 150C830 330 846 480 838 655" class="l6"/>
+<rect x="1020" y="650" width="300" height="280" class="bois s"/><path d="M1170 650V930" class="l6"/><path d="M1146 760V820M1194 760V820" class="l10"/><path d="M990 588H1350L1326 652H1014Z" class="blanc s"/><path d="M1170 588V530Q1170 508 1192 508H1222V534" class="l12"/><circle cx="1170" cy="340" r="128" class="blanc s"/><path d="M1100 380L1210 262M1146 410L1246 306" class="l8 ci"/>
+<path d="M1390 400H1570" class="l14"/><g class="pose" data-on=".6-"><path d="M1406 400H1480V620H1406Z" class="orange s"/><path d="M1494 400H1558V570H1494Z" class="blanc s"/></g><g class="sale" data-on="-.5"><path d="M1380 930C1374 860 1424 870 1446 836C1490 806 1520 860 1556 862C1592 876 1590 930 1580 930Z" class="orange s"/></g>
+<g class="sale" data-on="-.45"><ellipse cx="960" cy="922" rx="52" ry="12" class="bois"/><ellipse cx="1090" cy="926" rx="34" ry="8" class="bois"/><path d="M1080 300q14 30 0 60M1230 380q-14 24 0 44" class="l8 bo"/></g><g class="pop" data-on=".7-"><path d="M1290 206Q1295.1 234.9 1324 240Q1295.1 245.1 1290 274Q1284.9 245.1 1256 240Q1284.9 234.9 1290 206Z" class="blanc s"/><path d="M1040 436Q1043.6 456.4 1064 460Q1043.6 463.6 1040 484Q1036.4 463.6 1016 460Q1036.4 456.4 1040 436Z" class="blanc s"/><path d="M700 530Q704.5 555.5 730 560Q704.5 564.5 700 590Q695.5 564.5 670 560Q695.5 555.5 700 530Z" class="blanc s"/><path d="M180 538Q183.3 556.7 202 560Q183.3 563.3 180 582Q176.7 563.3 158 560Q176.7 556.7 180 538Z" class="blanc s"/></g></g><g class="piece" data-n="3" transform="translate(1600 1000)"><rect width="1600" height="1000" fill="#ffffff"/><rect y="900" width="1600" height="46" fill="#d5dfe8"/><rect x="370" y="450" width="880" height="170" class="glace"/><path d="M370 535H1250M458 450V620M546 450V620M634 450V620M722 450V620M810 450V620M898 450V620M986 450V620M1074 450V620M1162 450V620" class="carreaux"/>
+<rect x="440" y="170" width="260" height="230" class="ciel s"/><path transform="translate(520 290) scale(0.6)" d="M0 60Q-50 60 -50 25Q-50 -8 -14 -8Q0 -60 56 -46Q100 -76 134 -30Q190 -34 190 14Q190 60 140 60Z" class="blanc"/><path d="M570 170V400" class="l8"/>
+<path d="M770 400H1000M770 250H1000" class="l16"/>
+<g class="pop" data-on=".3-"><path d="M786 392L794 300H862L870 392Z" class="orange s"/><path d="M794 326H862" class="l6"/><circle cx="828" cy="358" r="14" class="navy"/></g><g class="pop" data-on=".45-"><circle cx="918" cy="366" r="26" class="blanc s"/><circle cx="918" cy="366" r="8" class="navy"/><circle cx="970" cy="366" r="26" class="blanc s"/><circle cx="970" cy="366" r="8" class="navy"/></g><g class="pop" data-on=".6-"><rect x="790" y="164" width="60" height="78" rx="8" class="blanc s"/><path d="M790 190H850" class="l6"/><rect x="872" y="150" width="44" height="92" rx="10" class="vert s"/><path d="M894 150V122H912" class="l8"/><rect x="940" y="176" width="46" height="66" rx="6" class="ciel s"/></g>
+<rect x="1100" y="0" width="70" height="210" class="ciel s"/><path d="M1030 330L1070 205H1200L1240 330Z" class="ciel s"/>
+<path d="M560 616V530Q560 500 590 500H620V530" class="l12"/><path d="M1070 612V540H1200V612Z" class="orange s"/><path d="M1056 540H1214" class="l12"/><path d="M1135 535V516" class="l12"/><g class="vapeur"><path d="M1110 490q-16 -24 0 -46t0 -46M1160 490q-16 -24 0 -46t0 -46" class="l8 ci"/></g>
+<g class="sale" data-on="-.35"><ellipse cx="800" cy="596" rx="96" ry="15" class="blanc s"/><ellipse cx="806" cy="572" rx="88" ry="15" class="ciel s"/><ellipse cx="796" cy="548" rx="80" ry="15" class="blanc s"/><path d="M760 536L772 470H836L846 536Z" class="orange s"/><path d="M920 610V540H970V610Z" class="blanc s"/></g>
+<rect x="380" y="638" width="860" height="292" class="blanc s"/><path d="M595 640V930M810 640V930M1025 640V930" class="l6"/><path d="M560 690V750M630 690V750M845 690V750" class="l12 or"/><rect x="1052" y="720" width="162" height="150" rx="14" class="navy"/><rect x="1074" y="760" width="118" height="80" rx="8" class="orange"/><circle cx="1080" cy="684" r="10" class="navy"/><circle cx="1132" cy="684" r="10" class="navy"/><circle cx="1184" cy="684" r="10" class="navy"/><rect x="354" y="610" width="912" height="32" rx="8" class="navy"/>
+<rect x="1310" y="320" width="236" height="610" rx="26" class="ciel s"/><path d="M1310 520H1546" class="l6"/><path d="M1346 410V480M1346 560V670" class="l14"/><rect x="1430" y="372" width="66" height="54" class="blanc s" transform="rotate(-6 1463 399)"/><rect x="1440" y="580" width="60" height="70" class="orange s" transform="rotate(5 1470 615)"/>
+<rect x="80" y="700" width="130" height="230" rx="16" class="vert s"/><path d="M66 700H224" class="l16"/></g><g class="piece" data-n="4" transform="translate(0 1000)"><rect width="1600" height="1000" fill="#d3eadf"/><rect y="900" width="1600" height="46" fill="#a9cdbc"/><ellipse cx="620" cy="924" rx="470" ry="16" class="ciel"/>
+<rect x="330" y="200" width="170" height="220" rx="6" class="blanc s"/><path d="M350 398Q420 250 480 398Z" class="orange"/><rect x="540" y="240" width="220" height="150" rx="6" class="blanc s"/><path d="M560 330Q650 250 740 330V370H560Z" class="ciel"/><rect x="800" y="200" width="150" height="190" rx="6" class="blanc s"/><circle cx="875" cy="295" r="44" class="orange"/>
+<path d="M130 930V420M76 930H184" class="l14"/><path d="M50 430L86 290H174L210 430Z" class="blanc s"/>
+<path d="M280 860V640Q280 550 370 550H860Q950 550 950 640V860Z" class="orange s"/><path d="M615 552V720" class="l6"/><rect x="326" y="716" width="290" height="96" rx="24" class="orange s"/><rect x="616" y="716" width="290" height="96" rx="24" class="orange s"/><rect x="236" y="650" width="100" height="232" rx="40" class="orange s"/><rect x="896" y="650" width="100" height="232" rx="40" class="orange s"/><path d="M290 884V930M940 884V930" class="l16"/>
+<g class="sale" data-on="-.3"><rect x="1010" y="850" width="110" height="86" rx="22" class="ciel s" transform="rotate(16 1060 890)"/><path d="M470 716C480 640 560 660 600 690C660 660 720 700 700 770C640 800 520 790 470 716Z" class="blanc s"/></g>
+<g class="pose" data-on=".3-"><rect x="360" y="606" width="120" height="116" rx="24" class="ciel s" transform="rotate(-8 420 660)"/><rect x="750" y="606" width="120" height="116" rx="24" class="blanc s" transform="rotate(8 810 660)"/></g>
+<rect x="430" y="826" width="370" height="24" rx="8" class="bois s"/><path d="M470 850V930M760 850V930" class="l14"/><rect x="500" y="800" width="110" height="24" rx="6" class="vert s"/><rect x="660" y="806" width="90" height="18" rx="8" class="navy"/>
+<rect x="1190" y="770" width="370" height="160" class="bois s"/><path d="M1375 770V930" class="l6"/><path d="M1340 836V866M1410 836V866" class="l10"/><rect x="1210" y="520" width="330" height="214" rx="14" class="navy"/><rect x="1230" y="540" width="290" height="174" class="ciel"/><path d="M1230 714L1330 610L1396 670L1440 632L1520 714Z" class="vert"/><path d="M1375 734V770" class="l16"/><g transform="translate(420 150)"><g class="pop" data-on="0.3-"><circle r="46" class="vert s"/><path d="M-20 0L-6 15L21 -15" class="l12 bl"/></g></g><g transform="translate(705 770)"><g class="pop" data-on="0.45-"><circle r="46" class="vert s"/><path d="M-20 0L-6 15L21 -15" class="l12 bl"/></g></g><g transform="translate(1375 470)"><g class="pop" data-on="0.6-"><circle r="46" class="vert s"/><path d="M-20 0L-6 15L21 -15" class="l12 bl"/></g></g><g transform="translate(130 240)"><g class="pop" data-on="0.75-"><circle r="46" class="vert s"/><path d="M-20 0L-6 15L21 -15" class="l12 bl"/></g></g></g><g class="piece" data-n="5" transform="translate(0 2000)"><rect width="1600" height="1000" fill="#fff0c9"/><rect y="900" width="1600" height="46" fill="#e6cb8b"/><rect x="880" y="190" width="600" height="470" class="ciel s"/><path d="M880 560Q1040 450 1180 540T1480 510V660H880Z" class="vert"/><path d="M1330 560V450" class="l14"/><circle cx="1330" cy="410" r="62" class="vert2"/><path transform="translate(960 320) scale(0.9)" d="M0 60Q-50 60 -50 25Q-50 -8 -14 -8Q0 -60 56 -46Q100 -76 134 -30Q190 -34 190 14Q190 60 140 60Z" class="blanc"/><path d="M1180 190V660" class="l8"/><rect x="880" y="190" width="600" height="470" class="vide s"/>
+<rect x="250" y="230" width="230" height="170" rx="6" class="blanc s"/><path d="M280 370V300H330V270H400V300H450V370Z" class="orange"/>
+<path d="M760 0V170" class="l8"/><path d="M640 290Q640 170 760 170T880 290Z" class="orange s"/>
+<path d="M470 470V930M470 730H590V930" class="l16"/><path d="M1210 730H1090M1210 470V930M1090 730V930" class="l16"/><path d="M462 470V600M1218 470V600" class="l20"/>
+<rect x="510" y="640" width="660" height="30" rx="8" class="bois s"/><path d="M560 670V930M1120 670V930" class="l16"/>
+<g class="sale" data-on="-.25"><path d="M690 640V590H740V640Z" class="blanc s"/><ellipse cx="860" cy="632" rx="70" ry="9" class="blanc s"/><path d="M960 638L990 606L1040 612L1050 638Z" class="ciel s"/></g>
+<g class="pop" data-on=".2-"><path d="M800 560V450Q800 436 812 432V396H836V432Q848 436 848 450V560Z" class="vert s"/><path d="M880 566L930 400Q948 380 962 402L930 566Z" class="bois s"/><circle cx="770" cy="548" r="32" class="orange s"/><circle cx="986" cy="550" r="32" class="orange s"/><path d="M730 552H1020L988 640H762Z" class="blanc s"/><path d="M742 586H1008" class="l8 or"/></g>
+<g class="viseur"><path d="M-300 -150V-220H-220M220 -220H300V-150M300 150V220H220M-220 220H-300V150" class="l14 or"/><circle r="12" class="orange"/></g>
+<g class="flash" data-on=".6-"><rect width="1600" height="946" fill="#fff"/></g>
+<g transform="translate(330 560) rotate(-7)"><g class="pop" data-on=".72-"><rect x="-120" y="-100" width="240" height="220" rx="8" class="blanc s"/><rect x="-98" y="-80" width="196" height="140" class="ciel"/><path d="M-98 60V20H98V60Z" class="bois"/><path d="M-30 20L-44 -20H44L30 20Z" class="orange"/></g></g></g><g class="piece" data-n="6" transform="translate(1600 2000)"><rect width="1600" height="1000" fill="#e6f3fa"/><rect y="900" width="1600" height="46" fill="#bdd6e4"/><path d="M700 930V850H630V765H560V680H490V595H420V510H350V425H280V340H210V255H140V170H70V85H0V930Z" class="blanc s"/><path d="M700 850H630M630 765H560M560 680H490M490 595H420M420 510H350M350 425H280M280 340H210M210 255H140M140 170H70" class="l20 or"/><path d="M690 690L0 -146M690 850V690M560 680V532M420 510V362M280 340V192M140 170V22" class="l12"/><circle cx="690" cy="680" r="22" class="navy"/>
+<path d="M800 330H1050" class="l16"/><path d="M840 330V360M925 330V360M1010 330V360" class="l10"/><path d="M800 640L812 400Q840 356 868 400L880 640Z" class="vert s"/><path d="M960 380Q1010 330 1060 380L1076 396H944Z" class="orange s"/>
+<circle cx="1240" cy="410" r="112" class="ciel s"/><path d="M1180 440L1270 344M1220 470L1306 380" class="l8 bl"/><path d="M1090 640H1390" class="l20"/><path d="M1120 650V930M1360 650V930" class="l14"/><path d="M1200 628Q1200 576 1258 576T1316 628Z" class="orange s"/><path d="M1130 800H1350" class="l10"/>
+<path d="M1470 790C1440 700 1410 690 1390 620C1450 630 1470 690 1480 730C1470 640 1490 570 1520 530C1546 600 1526 670 1500 730C1524 690 1550 680 1580 680C1566 740 1530 760 1500 800Z" class="vert"/><path d="M1424 790H1550L1532 930H1442Z" class="blanc s"/></g><path d="M-50 -40H3250V0H-50ZM-50 0H0V3000H-50ZM3200 0H3250V2340H3200ZM-50 940H3250V1000H-50ZM-50 1940H3250V2000H-50Z" class="navy"/><path d="M1578 0H1622V330H1578Z" class="navy"/><path d="M1578 1000H1622V1330H1578Z" class="navy"/><path d="M1578 2000H1622V2330H1578Z" class="navy"/><rect x="-30000" y="2940" width="60000" height="20000" class="navy"/><g id="roman"><g transform="scale(3.700)" class="perso"><g class="marche"><path d="M-7 -56V-5M7 -56V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/><path d="M-18 -56V-104Q-18 -118 -4 -118H4Q18 -118 18 -104V-56Z" class="orange s"/><path d="M-18 -70H18V-50H-18Z" class="navy"/><circle cy="-134" r="14" class="peau s"/><path d="M-14 -136Q-15 -150 0 -150Q15 -150 14 -138Q6 -143 -2 -143Q-10 -143 -14 -136Z" class="navy"/><circle cx="-5" cy="-134" r="1.500" class="navy"/><circle cx="5" cy="-134" r="1.500" class="navy"/><path d="M-4 -128Q0 -125 4 -128" class="trait"/>
+<g class="outil" data-k="1"><path d="M12 -90H46V-64Q46 -60 42 -60H16Q12 -60 12 -64Z" class="blanc s"/><path d="M12 -76H46" class="trait"/><path d="M14 -90Q20 -104 30 -95Q40 -104 44 -90Z" class="ciel s"/></g>
+<g class="outil" data-k="2"><g class="aspi"><path d="M16 -92L52 -6" class="manche"/><path d="M36 -2H70" class="pied"/></g></g>
+<g class="outil" data-k="3"><path d="M14 -90H46V-58H14Z" class="bois s"/><path d="M18 -90V-108H26V-90M31 -90L34 -104H42V-90" class="vert s"/></g>
+<g class="outil" data-k="4"><path d="M16 -108H42V-72H16Z" class="blanc s"/><path d="M21 -99L24 -96L29 -102M21 -88L24 -85L29 -91" class="trait or"/></g>
+<g class="outil" data-k="5"><path d="M18 -114H40V-98H18Z" class="navy"/><circle cx="33" cy="-106" r="3" class="ciel"/></g>
+<path class="bras" d="M-13 -104L-24 -82"/><path class="bras plie" d="M13 -104L24 -86"/><path class="bras salut" d="M13 -104L30 -126"/></g></g></g><g id="eux"><g transform="scale(3.600)" class="perso"><g class="marche"><g transform="translate(-24 0)"><path d="M-7 -54V-5M7 -54V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/><path d="M-17 -52V-100Q-17 -114 -4 -114H4Q17 -114 17 -100V-52Z" class="vert s"/><circle cy="-130" r="14" class="peau2 s"/><path d="M-15 -114Q-20 -146 0 -146Q20 -146 15 -114L12 -133Q0 -140 -12 -133Z" class="navy"/><g transform="translate(0 4)"><circle cx="-5" cy="-134" r="1.500" class="navy"/><circle cx="5" cy="-134" r="1.500" class="navy"/><path d="M-4 -128Q0 -125 4 -128" class="trait"/></g><path class="bras" d="M12 -102L20 -72"/></g>
+<g transform="translate(26 0)"><path d="M-7 -58V-5M7 -58V-5" class="jambe"/><path d="M-13 -2H-4M3 -2H12" class="pied"/><path d="M-18 -56V-106Q-18 -120 -4 -120H4Q18 -120 18 -106V-56Z" class="blanc s"/><path d="M-17 -96H17M-17 -82H17M-17 -68H17" class="rayure"/><circle cy="-136" r="14" class="peau s"/><path d="M-14 -138Q-15 -152 0 -152Q15 -152 14 -140Q0 -147 -14 -138Z" class="brun"/><g transform="translate(0 -2)"><circle cx="-5" cy="-134" r="1.500" class="navy"/><circle cx="5" cy="-134" r="1.500" class="navy"/><path d="M-4 -128Q0 -125 4 -128" class="trait"/></g><path class="bras" d="M-12 -106L-20 -76"/></g>
+<g transform="translate(0 0)"><path d="M-6 -46V-68H6V-46" class="trait"/><rect x="-15" y="-46" width="30" height="40" rx="5" class="orange s"/><path d="M-6 -46V-6M6 -46V-6" class="trait"/><circle cx="-8" cy="-3" r="3" class="navy"/><circle cx="8" cy="-3" r="3" class="navy"/></g></g></g></g><g class="porte"><rect x="3208" y="2340" width="34" height="600" class="orange s"/></g><circle cx="3335" cy="2215" r="112" class="halo"/><rect x="3280" y="2145" width="110" height="140" rx="16" class="blanc s"/><circle cx="3335" cy="2191" r="20" class="orange"/><path d="M3335 2205V2255M3335 2241H3358" class="l10 or"/></svg>
+<section class="accueil arret" aria-labelledby="t1"><div class="cadre"><div class="accroche">
+  <h1 id="t1">Un voyageur part à 11 h, le suivant arrive à 16 h. Entre les deux, c’est moi.</h1>
+  <p>Je gère votre location Airbnb ou Booking au Mans : messages, arrivées, ménage, linge. Vous gardez vos loyers et le dernier mot.</p>
+  <a class="btn" href="#contact">Demander une visite gratuite</a>
+  <p class="petit suite">Descendez : la journée avance de pièce en pièce.</p>
+</div></div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">11 h 15</span><p><strong>Je change le linge</strong><span>Draps et serviettes repartent. Les lits sont refaits avec du linge propre.</span></p><span class="petit">Horaires d’exemple, pour un départ à 11 h et une arrivée à 16 h.</span></div></div></div>
 <section class="bloc" id="partage" aria-labelledby="t2"><div class="cadre">
   <div class="titre-bascule"><div><h2 id="t2">Je prends le travail, vous gardez les décisions</h2><p class="intro">Louer en courte durée, c’est une longue liste de tâches. Regardez ce qu’il vous en reste avec moi.</p></div>
   <div class="bascule" role="group" aria-label="Comparer"><button type="button" data-mode="sans" aria-pressed="false">Sans conciergerie</button><button type="button" data-mode="avec" aria-pressed="true">Avec moi</button></div></div>
@@ -113,6 +89,7 @@
   </div>
 </div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">12 h 00</span><p><strong>Je fais le ménage complet</strong><span>Cuisine, salle de bain, sols, poussière et poubelles, pièce par pièce.</span></p></div></div></div>
 <section class="bloc sombre" id="prix" aria-labelledby="t3"><div class="cadre prix-grille">
   <div><h2 id="t3">Un prix simple, calculé sur ce que vous louez</h2>
     <p class="taux">18 %</p><p>du prix des nuits, plus un forfait ménage et linge à chaque séjour.</p>
@@ -129,6 +106,7 @@
   </form>
 </div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">13 h 30</span><p><strong>Je remplace ce qui manque</strong><span>Papier toilette, savon, café : les voyageurs trouvent tout ce qui est annoncé.</span></p></div></div></div>
 <section class="bloc glace" aria-labelledby="t4"><div class="cadre demande">
   <div><h2 id="t4">Le prix de vos nuits suit la demande</h2><p class="intro">Un prix fixe est trop haut certains jours, trop bas à d’autres moments. J’utilise PriceLabs, un logiciel qui propose un prix pour chaque nuit. Vous fixez le minimum.</p>
     <div class="choix" role="group" aria-label="Choisir une période"><button type="button" data-k="calme" aria-pressed="true">Deux semaines calmes</button><button type="button" data-k="weekend" aria-pressed="false">Des week-ends demandés</button><button type="button" data-k="course" aria-pressed="false">Les 24 Heures du Mans</button></div></div>
@@ -136,12 +114,14 @@
     <p role="status">Peu de demande : le prix baisse pour rester attractif, sans jamais passer sous votre minimum.</p><p class="petit">Schéma pour comprendre, sans valeur réelle.</p></div>
 </div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">14 h 00</span><p><strong>Je contrôle chaque pièce</strong><span>Une liste de 20 points, de la douche aux piles de la télécommande.</span></p></div></div></div>
 <section class="bloc" id="demarrer" aria-labelledby="t5"><div class="cadre">
   <h2 id="t5">Trois étapes pour démarrer</h2>
   <ol class="etapes"><li><h3>On se rencontre</h3><p>Je visite votre logement, gratuitement. Vous me dites vos règles et vos attentes.</p></li><li><h3>On prépare</h3><p>Je crée ou je reprends votre annonce. Nous réglons les prix ensemble. Vous validez.</p></li><li><h3>On lance</h3><p>Je m’occupe des voyageurs, du ménage et du linge. Chaque mois, vous recevez un point clair.</p></li></ol>
   <div class="extras"><div><h2>Et si vous voulez aller plus loin</h2><p class="intro">Des services en plus, à la demande et sur devis.</p></div><ul><li>Photos du logement</li><li>Aide à l’ameublement et à la décoration</li><li>Surveillance pendant les périodes sans réservation</li><li>Pose d’une boîte à clés ou d’une serrure connectée</li><li>Arrivée ou départ tardif</li><li>Panier d’accueil avec des produits sarthois</li><li>Kit bébé</li><li>Guide numérique du Mans</li><li>Pack spécial 24 Heures du Mans</li></ul></div>
 </div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">14 h 30</span><p><strong>Je vous envoie les photos</strong><span>Une photo de chaque pièce, sur votre téléphone.</span></p></div></div></div>
 <section class="bloc ciel-fond" aria-labelledby="t6"><div class="cadre preuves">
   <div class="texte"><h2 id="t6">Roman, votre seul interlocuteur</h2><p>Je suis entrepreneur au Mans. J’ai créé Le Mans Conciergerie parce que les propriétaires que je connaissais voulaient louer sans confier leur annonce ni leur argent à une agence, et sans y passer leurs soirées.</p><p>Je travaille toute l’année, pas seulement pendant les 24 Heures du Mans. Quand vous appelez, c’est moi qui décroche.</p></div>
   <div><h2>Ce qu’en disent les voyageurs</h2><div class="avis">
@@ -152,6 +132,7 @@
 
 <section class="bloc" id="questions" aria-labelledby="t7"><div class="cadre faq"><h2 id="t7">Vos questions, mes réponses</h2><div><details name="q"><summary>Qui encaisse l’argent des voyageurs ?</summary><p>Vous. Airbnb et Booking vous versent vos loyers directement, je ne touche jamais d’argent pour votre compte. En début de mois, je vous envoie une facture.</p></details><details name="q"><summary>Je m’engage pour combien de temps ?</summary><p>Aucune durée minimale. Vous arrêtez quand vous voulez, avec 30 jours de préavis.</p></details><details name="q"><summary>Que comprend le forfait ménage et linge ?</summary><p>Le ménage complet, les draps et les serviettes, lavés et changés à chaque séjour, et les photos de chaque pièce. Les achats d’équipement pour le logement restent à votre charge.</p></details><details name="q"><summary>Vous débutez : pourquoi vous faire confiance ?</summary><p>Je ne vous demande pas de me croire sur parole. Vous recevez les photos de chaque ménage, les réservations et l’argent restent chez vous, et le premier ménage est offert : jugez sur pièce.</p></details><details name="q"><summary>Et si vous êtes malade ou débordé ?</summary><p>Je travaille avec des aides ménagères indépendantes qui connaissent ma façon de faire et prennent le relais. C’est toujours moi que vous appelez, et moi qui vous réponds.</p></details><details name="q"><summary>Que se passe-t-il en cas de dégât ou de panne ?</summary><p>Je vous préviens avec des photos. Pour une petite réparation, je peux intervenir (30 €/h) ; sinon je vous propose un artisan. Rien n’est engagé sans votre accord.</p></details><details name="q"><summary>Travaillez-vous aussi avec Booking.com ?</summary><p>Oui, avec Airbnb et Booking.com, et avec d’autres plateformes si vous y êtes déjà. Un calendrier synchronisé évite les doubles réservations.</p></details><details name="q"><summary>Et pendant les 24 Heures du Mans ?</summary><p>C’est la semaine la plus chargée de l’année. Prévenez-moi dès que vos voyageurs ont réservé : je cale les ménages tôt et je prévois le linge en double.</p></details></div></div></section>
 
+<div class="etape arret"><div class="cadre"><div class="cartel"><span class="heure">16 h 00</span><p><strong>Les suivants arrivent</strong><span>Ils prennent les clés dans la boîte à clés et entrent à l’heure qui leur convient.</span></p></div></div></div>
 <section class="bloc contact" id="contact" aria-labelledby="t8"><div class="cadre grille">
   <div><h2 id="t8">Parlons de votre logement</h2><p class="intro">Laissez votre numéro : je vous rappelle sous 24 h pour fixer une visite gratuite. Rien n’est signé avant.</p>
     <div class="joindre"><a href="tel:+33770883162">07 70 88 31 62</a><a href="https://wa.me/33770883162" rel="noopener">WhatsApp</a><a href="mailto:lemansconciergerie@outlook.fr">lemansconciergerie@outlook.fr</a></div>
@@ -169,6 +150,7 @@
     <p class="plein etat" role="status"></p>
   </form>
 </div></section>
+<div class="etape arret fin" aria-hidden="true"></div>
 </main>
 <footer class="pied sombre"><div class="cadre">
   <img src="assets/logo-clair.svg" width="498" height="198" alt="Le Mans Conciergerie" loading="lazy">

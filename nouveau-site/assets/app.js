@@ -4,49 +4,87 @@
   const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const euros = n => (n < 0 ? '−' : '') + Math.abs(Math.round(n)).toString().replace(/\B(?=(\d{3})+$)/g, '\u00a0') + '\u00a0€';
 
-  /* ---------- La journée, de 11 h à 16 h ---------- */
-  const scene = $('#scene');
-  if (scene) {
-    // h : heure, moi / eux : position dans la maison, vue : pièce montrée sur téléphone
-    const J = [
-      { h: '11 h 00', t: 'Les voyageurs partent', d: 'Je vérifie le logement : clés rendues, aucun dégât, aucun objet oublié.', moi: 985, eux: 1140, vue: 1000 },
-      { h: '11 h 15', t: 'Je change le linge', d: 'Draps et serviettes repartent. Les lits sont refaits avec du linge propre.', moi: 128, eux: 1300, vue: 210 },
-      { h: '12 h 00', t: 'Je fais le ménage complet', d: 'Cuisine, salle de bain, sols, poussière et poubelles, pièce par pièce.', moi: 590, eux: 1300, vue: 560 },
-      { h: '13 h 30', t: 'Je remplace ce qui manque', d: 'Papier toilette, savon, café : les voyageurs trouvent tout ce qui est annoncé.', moi: 806, eux: 1300, vue: 680 },
-      { h: '14 h 00', t: 'Je contrôle chaque pièce', d: 'Une liste de 20 points, de la douche aux piles de la télécommande.', moi: 640, eux: 1300, vue: 860 },
-      { h: '14 h 30', t: 'Je vous envoie les photos', d: 'Une photo de chaque pièce, sur votre téléphone.', moi: 118, eux: 1300, vue: 210 },
-      { h: '16 h 00', t: 'Les suivants arrivent', d: 'Ils prennent les clés dans la boîte à clés et entrent à l’heure qui leur convient.', moi: 1300, eux: 985, vue: 1010 }
+  /* ---------- La visite : le défilement déplace la caméra de pièce en pièce ---------- */
+  const maison = $('.maison');
+  if (maison) {
+    const arrets = $$('.arret'), haut = $('.haut'), accroche = $('.accroche'), roman = $('#roman'), eux = $('#eux'), porte = $('.porte'), viseur = $('.viseur'), horloge = $('.horloge'), fil = $('.fil');
+    // c, r : colonne et étage ; f : ce que la caméra suit sur petit écran ; x : trajet de Roman ; m : heure en minutes
+    const S = [
+      { m: 660, x: [1180, 1180], c: 1, r: 2 },
+      { m: 675, c: 0, r: 0, f: [420, 960], x: [330, 600] },
+      { m: 720, c: 1, r: 0, f: [430, 1080], x: [700, 930] },
+      { m: 810, c: 1, r: 1, f: [470, 880], x: [250, 700] },
+      { m: 840, c: 0, r: 1, f: [560, 1200], x: [900, 1090] },
+      { m: 870, c: 0, r: 2, f: [380, 900], x: [140, 230] },
+      { m: 960, c: 1, r: 2, f: [1200, 1480], x: [0, 0] },
+      { m: 960 }
     ];
-    const moi = $('#moi'), eux = $('#eux'), arrets = $$('.arrets button'), fil = $('.arrets'), lire = $('.lire'), vue = $('.vue'), dit = $('.moment p');
-    const dans = (regle, i) => regle.split(',').some(p => { const [a, b = a] = p.split('-').map(Number); return i >= a && i <= b; });
-    const objets = $$('[data-on]', scene);
-    let i = 0, joue = !calme, visible = true, horloge, pas;
-    const cadrer = () => {
-      const l = vue.clientWidth, w = scene.getBoundingClientRect().width;
-      if (w <= l + 1) { scene.style.transform = ''; return; }
-      const x = Math.min(0, Math.max(l - w, l / 2 - J[i].vue * w / 1200));
-      scene.style.transform = `translateX(${x}px)`;
+    const pieces = $$('.piece').map(g => ({ g, n: +g.dataset.n, obj: $$('[data-on]', g).map(o => { const [a, b] = o.dataset.on.split('-'); return { o, a: +a || 0, b: b ? +b : 2, sale: o.classList.contains('sale') }; }) })), outils = $$('.outil');
+    const borne = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t, doux = t => t * t * (3 - 2 * t);
+    let L, H, V, tete, bas, haute, tops = [], cam, ici = -1, xr = null, xe = null, tourne = false, dernier = 0, repos;
+    const mesurer = () => {
+      const b = maison.getBoundingClientRect(); L = b.width; H = b.height; V = innerHeight; tete = haut.offsetHeight; bas = document.documentElement.scrollHeight - $('footer').getBoundingClientRect().top - scrollY;
+      tops = arrets.map(a => a.getBoundingClientRect().top + scrollY); haute = L <= 940;
     };
-    const montrer = n => {
-      i = n; const e = J[n];
-      objets.forEach(o => o.classList.toggle('on', dans(o.dataset.on, n)));
-      scene.classList.toggle('soir', n === 6);
-      moi.style.transform = `translate(${e.moi}px,300px)`; eux.style.transform = `translate(${e.eux}px,300px)`;
-      moi.style.opacity = n === 6 ? 0 : 1;
-      scene.classList.add('bouge'); clearTimeout(pas); pas = setTimeout(() => scene.classList.remove('bouge'), 1500);
-      fil.style.setProperty('--p', n);
-      arrets.forEach((b, k) => { b.classList.toggle('fait', k < n); k === n ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'); });
-      $('.heure').textContent = e.h; $('strong', dit).textContent = e.t; $('span', dit).textContent = e.d;
-      cadrer();
+    // cadre = centre et largeur de la vue, en unités du dessin
+    const entiere = fin => {
+      const t = accroche.getBoundingClientRect().bottom + scrollY - tops[0] + tete;
+      const z = fin ? [16, tete + 14, L - 16, Math.max(tete + 200, V - bas)] : haute ? [16, Math.min(t + 14, V - 250), L - 16, V - (L <= 680 ? 100 : 40)] : [L * .52, tete + 20, L - 34, V - 44];
+      const k = Math.min((z[2] - z[0]) / (haute ? 3900 : 4300), (z[3] - z[1]) / 4000);
+      return { x: 1660 - ((z[0] + z[2]) / 2 - L / 2) / k, y: 2990 - (z[3] - H / 2) / k, w: L / k };
     };
-    const suite = () => { clearTimeout(horloge); if (joue && visible) horloge = setTimeout(() => { montrer((i + 1) % J.length); suite(); }, i === 6 ? 5200 : 3800); };
-    const etat = () => { lire.setAttribute('aria-label', joue ? 'Mettre en pause' : 'Lire la journée'); $('path', lire).setAttribute('d', joue ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z'); };
-    arrets.forEach((b, k) => b.addEventListener('click', () => { joue = false; etat(); dit.setAttribute('aria-live', 'polite'); montrer(k); suite(); }));
-    lire.addEventListener('click', () => { joue = !joue; dit.removeAttribute('aria-live'); etat(); if (joue) montrer((i + 1) % J.length); suite(); });
-    new IntersectionObserver(e => { visible = e[0].isIntersecting; suite(); }, { threshold: .15 }).observe(vue);
-    addEventListener('resize', cadrer);
-    // première pose sans mouvement, puis on active les transitions du cadrage
-    montrer(0); etat(); requestAnimationFrame(() => requestAnimationFrame(() => { if (!calme) scene.style.transition = 'transform 1.4s cubic-bezier(.45,.05,.4,1)'; }));
+    const piece = (s, p) => {
+      const w = borne(L / H * 1060, 780, 1700), h = w * H / L, k = L / w, large = w > 1500;
+      const fx = mix(s.f[0], s.f[1], p), dehors = s.c === 1 && s.r === 2;
+      const x = large ? (dehors ? 1010 : 800) : borne(fx, w / 2 - 50, 1650 - w / 2 + (dehors ? 260 : 0));
+      const y = h <= 1100 ? 978 - h / 2 : 500 + ((L <= 680 ? 76 : 0) - tete) / 2 / k;
+      return { x: s.c * 1600 + x, y: s.r * 1000 + y, w };
+    };
+    const vue = (k, p) => k === 0 ? entiere(false) : k === 7 ? entiere(true) : piece(S[k], p);
+    const trajet = (a, b, t) => {
+      if (Math.abs(Math.log(a.w / b.w)) < .05) return { x: mix(a.x, b.x, t), y: mix(a.y, b.y, t), w: mix(a.w, b.w, t) * (1 + .16 * Math.sin(Math.PI * t)) };
+      const w = Math.exp(mix(Math.log(a.w), Math.log(b.w), t)), q = (w - b.w) / (a.w - b.w); return { x: mix(b.x, a.x, q), y: mix(b.y, a.y, q), w };
+    };
+    const lire = () => {
+      const y = scrollY; let k = 0, t = 1;
+      for (let i = 1; i < tops.length; i++) { const u = borne((y - tops[i] + V * .9) / (V * .66)); if (u > 0) { k = i; t = calme ? 1 : u; } }
+      const p = i => i === 0 ? borne(y / (V * .6)) : borne((y - tops[i] + V * .3) / (V * .62));
+      const but = k && t < 1 ? trajet(vue(k - 1, 1), vue(k, 0), doux(t)) : vue(k, p(k));
+      const n = k && t < .5 ? k - 1 : k; let m = S[0].m;
+      for (let i = 1; i < tops.length; i++) { const de = tops[i - 1] + (i > 1 ? V * .4 : 0), a = tops[i] - V * .25; m = mix(m, S[i].m, borne((y - de) / Math.max(1, a - de))); }
+      return { but, n, p: p(n), m };
+    };
+    const image = ms => {
+      const { but, n, p, m } = lire(), dt = Math.min(50, ms - dernier || 16); dernier = ms;
+      const e = calme || !cam ? 1 : 1 - Math.exp(-dt / 85);
+      if (!cam) cam = { ...but };
+      else { cam.x += (but.x - cam.x) * e; cam.y += (but.y - cam.y) * e; cam.w *= Math.pow(but.w / cam.w, e); }
+      const h = cam.w * H / L, x = cam.x - cam.w / 2, y = cam.y - h / 2;
+      maison.setAttribute('viewBox', `${x.toFixed(1)} ${y.toFixed(1)} ${cam.w.toFixed(1)} ${h.toFixed(1)}`);
+      // les pièces hors champ ne sont pas dessinées
+      pieces.forEach(q => {
+        const s = S[q.n], px = s.c * 1600, py = s.r * 1000, vu = px < x + cam.w && px + 1600 > x && py < y + h && py + 1000 > y; if (vu !== q.vu) { q.vu = vu; q.g.style.display = vu ? '' : 'none'; }
+        const r = q.n < n ? 1 : q.n > n ? 0 : p; q.obj.forEach(o => { const on = r >= o.a && r <= o.b; if (on !== o.on) { o.on = on; o.o.classList.toggle('on', on); if (o.sale) o.o.classList.toggle('non', !on); } });
+      });
+      const s = S[n], but_r = s.x ? s.c * 1600 + mix(s.x[0], s.x[1], doux(p)) : 0, but_e = n === 0 ? mix(3560, 4150, p) : mix(3900, 2830, doux(p));
+      if (n !== ici) {
+        ici = n; xr = but_r; xe = but_e; outils.forEach(o => o.classList.toggle('on', +o.dataset.k === n)); $('.salut').classList.toggle('on', n === 0); $('.plie').classList.toggle('non', n === 0);
+        roman.style.display = n >= 6 ? 'none' : ''; eux.style.display = n === 0 || n >= 6 ? '' : 'none'; porte.classList.toggle('fermee', n > 0 && n < 6); $('.halo').classList.toggle('on', n === 6);
+        if (!calme && n && n < 6) roman.animate([{ opacity: 0 }, { opacity: 1 }], 350);
+      }
+      if (n === 7) { xe = 2830; }
+      const dr = but_r - xr, de = but_e - xe; xr += dr * e; xe += de * e;
+      roman.style.transform = `translate(${xr.toFixed(1)}px,${(s.r ?? 2) * 1000 + 935}px)`; eux.style.transform = `translate(${xe.toFixed(1)}px,2935px)`;
+      if (Math.abs(dr) + (n === 0 || n === 6 ? Math.abs(de) : 0) > 6) { maison.classList.add('bouge'); clearTimeout(repos); repos = setTimeout(() => maison.classList.remove('bouge'), 220); }
+      if (n === 5) { viseur.style.opacity = borne(p * 8) * borne((.72 - p) * 12); viseur.setAttribute('transform', `translate(${mix(560, 860, p).toFixed(0)} ${mix(420, 520, p).toFixed(0)})`); }
+      const mm = Math.round(m / 5) * 5; horloge.textContent = `${Math.floor(mm / 60)}\u00a0h\u00a0${String(mm % 60).padStart(2, '0')}`; fil.style.setProperty('--j', ((m - 660) / 300).toFixed(4));
+      const fini = Math.abs(but.x - cam.x) + Math.abs(but.y - cam.y) < cam.w * .0006 && Math.abs(but.w / cam.w - 1) < .0006 && Math.abs(dr) < 1 && Math.abs(de) < 1;
+      if (fini) tourne = false; else requestAnimationFrame(image);
+    };
+    const lancer = () => { if (!tourne) { tourne = true; dernier = performance.now(); requestAnimationFrame(image); } };
+    const refaire = () => { mesurer(); lancer(); };
+    addEventListener('scroll', lancer, { passive: true }); addEventListener('resize', refaire);
+    new ResizeObserver(refaire).observe($('main')); document.fonts?.ready.then(refaire); refaire();
   }
 
   /* ---------- Qui fait quoi : les tâches changent de colonne ---------- */
@@ -68,7 +106,8 @@
     let touche = false;
     boutons.forEach(b => b.addEventListener('click', () => { touche = true; poser(b.dataset.mode === 'avec', true); }));
     if (!calme) {
-      poser(false, false);
+      // hauteur bloquée sur la liste la plus longue : la page ne saute pas quand les tâches changent de colonne
+      poser(false, false); partage.style.minHeight = partage.offsetHeight + 'px'; addEventListener('resize', () => { partage.style.minHeight = ''; }, { once: true });
       const o = new IntersectionObserver(e => { if (e[0].isIntersecting) { o.disconnect(); setTimeout(() => { if (!touche) poser(true, true); }, 900); } }, { threshold: .45 });
       o.observe(partage);
     }

@@ -5,7 +5,7 @@ En ligne : https://lmc-apercu.github.io (indépendant du site officiel, non réf
 
 - `index.html` : la page d'accueil et tout son contenu
 - `assets/style.css` : couleurs, tailles, mise en page
-- `assets/app.js` : journée animée, répartition des tâches, calcul du mois, prix selon la demande, formulaire
+- `assets/app.js` : visite de la maison au défilement (caméra, pièces, heure), répartition des tâches, calcul du mois, prix selon la demande, formulaire
 - `mentions-legales.html`, `cgv.html`, `confidentialite.html`, `404.html`
 
 Tarifs : à changer dans `index.html` (textes) et dans `assets/app.js` (`TAUX` et `MENAGE`).
