@@ -15,7 +15,6 @@ Il me faut le nom de l'assureur et le numéro de contrat. En attendant, rien n'e
 | Confirmer le code postal **72230** de Mulsanne | Vous avez donné la rue et la commune, le code postal a été ajouté. Il est affiché dans le pied de page, les pages légales et les données pour Google. |
 | Faire relire les **CGV** par un juriste | La phrase « Modèle à faire relire par un juriste avant usage » reste affichée en haut de la page tant que ce n'est pas fait. |
 | Adresse **LinkedIn** (Instagram, TikTok et Facebook sont en place) | Si une page Facebook « Le Mans Conciergerie » remplace le compte actuel, changer aussi son adresse. Coller les adresses dans `outils/reseaux.py`, puis lancer `python3 outils/reseaux.py`, qui met à jour le pied de page et les données pour Google partout. |
-| **Quel mois est offert** dans le parrainage | L'offre « Un mois sans commission » est en ligne sur la page Tarifs (`tarifs.html#parrainage`), mais la page ne dit pas de quel mois il s'agit. Idée : le mois qui suit le premier séjour chez le nouveau propriétaire. |
 | Pays d'hébergement de **Web3Forms** (le service du formulaire) | À préciser dans la page Confidentialité. |
 
 ## 3. Google Analytics et Tag Manager
