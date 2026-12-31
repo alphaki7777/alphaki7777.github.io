@@ -2,7 +2,7 @@
 
 ## Nouveau design animé, mesuré le 31/12/2026
 
-Version 1, prête sur la branche de travail. Mesures Lighthouse faites en local, une par page. Ordre des scores : performance / accessibilité / bonnes pratiques / SEO. « Affichage » est le temps d'apparition du plus gros élément (LCP).
+Version 1, publiée le 31/12/2026. Mesures Lighthouse faites en local, une par page. Ordre des scores : performance / accessibilité / bonnes pratiques / SEO. « Affichage » est le temps d'apparition du plus gros élément (LCP).
 
 | Page | Téléphone, site d'avant | Téléphone, nouveau design | Affichage avant | Affichage nouveau | Ordinateur, nouveau design |
 |---|---|---|---|---|---|
