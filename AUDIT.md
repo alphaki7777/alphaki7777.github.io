@@ -56,20 +56,22 @@ Comparaison du texte principal de chaque page après avoir remplacé le nom de l
 
 | Page | Page la plus proche | Ressemblance |
 |---|---|---|
-| Allonnes | Saint-Saturnin | 27 % |
+| Allonnes | Yvré-l'Évêque | 27 % |
 | Coulaines | Yvré-l'Évêque | 29 % |
 | Sargé-lès-le-Mans | Yvré-l'Évêque | 30 % |
 | Arnage | Ruaudin | 15 % (31 % avant le 30/12) |
-| Changé | La Chapelle-Saint-Aubin | 31 % |
-| La Chapelle-Saint-Aubin | Saint-Saturnin | 31 % |
+| Changé | Sargé-lès-le-Mans | 28 % |
+| La Chapelle-Saint-Aubin | Changé | 15 % (31 % avant le 31/12) |
 | Mulsanne | Changé | 13 % (31 % avant le 30/12) |
 | Ruaudin | Saint-Saturnin | 15 % (31 % avant le 30/12) |
-| Saint-Saturnin | Yvré-l'Évêque | 32 % |
-| Yvré-l'Évêque | Saint-Saturnin | 32 % |
+| Saint-Saturnin | Yvré-l'Évêque | 13 % (32 % avant le 31/12) |
+| Yvré-l'Évêque | Sargé-lès-le-Mans | 31 % |
 
-**Aucune page n'est trop proche d'une autre.** Chacune a sa situation, ses repères et son conseil. La part commune vient surtout du paragraphe sur les prix, de la liste des secteurs et du bloc « audit gratuit ». Les plus courtes, à enrichir en premier un jour : Saint-Saturnin et La Chapelle-Saint-Aubin (environ 350 mots). Je ne les ai pas réécrites.
+**Aucune page n'est trop proche d'une autre.** Chacune a sa situation, ses repères et son conseil. La part commune vient surtout du paragraphe sur les prix, de la liste des secteurs et du bloc « audit gratuit ». Les plus courtes, à enrichir en premier un jour : Yvré-l'Évêque, Sargé-lès-le-Mans, Changé, Coulaines et Allonnes (370 à 440 mots).
 
 **30 décembre 2026 :** les pages de Mulsanne, Arnage et Ruaudin ont été complétées. Elles font maintenant 880 à 1 060 mots, au lieu de 380 : routes fermées pendant les courses, bus et tram, lieux utiles, quatre questions par page, et les photos d'une maison pour Mulsanne. Les informations locales viennent des mairies, du Département de la Sarthe, de la Setram, de l'Insee et des sites officiels des courses.
+
+**31 décembre 2026 :** les pages de Saint-Saturnin et de La Chapelle-Saint-Aubin ont été complétées à leur tour (environ 950 à 1 100 mots, au lieu de 340). Une erreur a été corrigée : le cinéma est à Saint-Saturnin, pas à La Chapelle-Saint-Aubin. Sources : les deux mairies, l'Insee, la Setram et le site du Classic British Welcome.
 
 ## 24 Heures du Mans
 
