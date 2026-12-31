@@ -26,7 +26,9 @@ Version 1, publiée le 31/12/2026. Mesures Lighthouse faites en local, une par p
 | Formulaire, calculateurs, téléphone, WhatsApp, e-mail | Tout fonctionne et tout est compté (envoi simulé, aucun vrai e-mail) |
 | Tarif fondateur | Visible jusqu'au 31/03/2027, retiré tout seul le 01/04/2027 (essayé en changeant la date) |
 
-**Non vérifié :** l'affichage sur un vrai iPhone.
+**En ligne, le 31/12/2026 :** 159 fichiers identiques à la version contrôlée. Sur téléphone, accueil 100 / 100 / 100 / 100 en 1,1 s, Mulsanne 100 / 100 / 100 / 100 en 0,9 s (mesuré sans Umami).
+
+**Non vérifié :** l'affichage sur un vrai iPhone, et l'arrivée d'une vraie demande dans la boîte e-mail.
 
 ## Mesures du 27/12/2026, avant et après les corrections SEO
 
