@@ -1,5 +1,35 @@
 # Résultats
 
+## Nouveau design animé, mesuré le 31/12/2026
+
+Version 1, prête sur la branche de travail. Mesures Lighthouse faites en local, une par page. Ordre des scores : performance / accessibilité / bonnes pratiques / SEO. « Affichage » est le temps d'apparition du plus gros élément (LCP).
+
+| Page | Téléphone, site d'avant | Téléphone, nouveau design | Affichage avant | Affichage nouveau | Ordinateur, nouveau design |
+|---|---|---|---|---|---|
+| Accueil | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 | 2,0 s | 1,5 s | 100 / 100 / 100 / 100, 0,5 s |
+| Accueil EN | 99 / 100 / 100 / 100 | 99 / 100 / 100 / 100 | 2,0 s | 1,7 s | 100 / 100 / 100 / 100, 0,5 s |
+| Tarifs | 99 / 100 / 100 / 100 | 99 / 100 / 100 / 100 | 1,9 s | 2,2 s | 100 / 100 / 100 / 100, 0,5 s |
+| Services | 99 / 100 / 100 / 100 | 99 / 100 / 100 / 100 | 1,7 s | 2,0 s | 100 / 100 / 100 / 100, 0,4 s |
+| FAQ | 99 / 100 / 100 / 100 | 97 / 100 / 100 / 100 | 1,7 s | 2,4 s | 100 / 100 / 100 / 100, 0,5 s |
+| Mulsanne | 95 / 100 / 100 / 100 | 99 / 100 / 100 / 100 | 2,8 s | 1,7 s | 100 / 100 / 100 / 100, 0,4 s |
+| Article 24 Heures | 97 / 96 / 100 / 100 | 93 / 100 / 100 / 100 | 2,6 s | 3,2 s | 100 / 100 / 100 / 100, 0,7 s |
+| Mentions légales | 100 / 100 / 100 / 69 | 100 / 100 / 100 / 69 | 1,4 s | 1,4 s | 100 / 100 / 100 / 69, 0,3 s |
+
+**Poids de l'accueil :** environ 3,5 Mo sur téléphone et 8,6 Mo sur ordinateur, contre 0,65 Mo avant sur téléphone. Ce sont les images du film. Elles se chargent après le titre et les boutons, donc l'affichage n'attend pas.
+
+| Contrôle du nouveau design | Résultat |
+|---|---|
+| 58 pages, à 390 et 1440 points de large | Aucune erreur, aucun débordement, aucune image manquante |
+| 6 399 liens et images | Aucun lien cassé |
+| Titres, descriptions, canonical, hreflang, Open Graph, données structurées | Identiques à ceux d'avant |
+| Bandeau cookies | « Refuser » aussi visible que « Accepter », rien n'est chargé chez Google avant l'accord |
+| Formulaire, calculateurs, téléphone, WhatsApp, e-mail | Tout fonctionne et tout est compté (envoi simulé, aucun vrai e-mail) |
+| Tarif fondateur | Visible jusqu'au 31/03/2027, retiré tout seul le 01/04/2027 (essayé en changeant la date) |
+
+**Non vérifié :** l'affichage sur un vrai iPhone.
+
+## Mesures du 27/12/2026, avant et après les corrections SEO
+
 Mesures Lighthouse faites en local le 27/12/2026, une mesure par page avant et une après. Ordre des scores : performance / accessibilité / bonnes pratiques / SEO. « Affichage » est le temps d'apparition du plus gros élément (LCP).
 
 ## Mobile

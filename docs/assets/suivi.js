@@ -64,7 +64,7 @@
     else if (/audit/i.test(a.textContent) && /#contact$|contact\.html/.test(h)) evenement('click_audit', { page });
   });
   // calculateur : son usage est compté, jamais les montants saisis
-  document.querySelectorAll('[data-calc]').forEach(f => {
+  document.querySelectorAll('[data-calc], [data-mz-calc]').forEach(f => {
     let debut = false, fini = false, attente;
     f.addEventListener('input', () => {
       if (!debut) { debut = true; evenement('calculator_start'); }
@@ -86,9 +86,13 @@
 .cookies__b{display:flex;gap:10px}.cookies button{font:inherit;font-weight:500;cursor:pointer;min-height:44px;border-radius:8px}
 .cookies__b button{flex:1;padding:10px 14px;border:1px solid #1b2a44;background:#1b2a44;color:#fff}.cookies__c{display:block;width:100%;margin-top:6px;border:0;background:none;color:inherit;text-decoration:underline}
 .cookies button:focus-visible,.cookies input:focus-visible,.cookies a:focus-visible{outline:3px solid #c9a24a;outline-offset:2px}
-@media(min-width:900px){.cookies{left:auto;right:16px}}`;
-  let boite = null;
-  function fermer() { if (boite) boite.remove(); boite = null; }
+@media(min-width:900px){.cookies{left:auto;right:16px}}
+@media(max-width:700px){.cookies{left:8px;bottom:calc(8px + env(safe-area-inset-bottom));width:calc(100vw - 16px);padding:14px 16px 12px;font-size:14px;line-height:1.4}
+.cookies a{white-space:nowrap}.cookies p,.cookies label{margin-bottom:10px}.cookies .cookies__t{margin-bottom:2px}.cookies__b button{padding:8px 6px}}
+@media(min-width:351px) and (max-width:700px){.cookies:not(.cookies--d){display:grid;grid-template-columns:1fr auto;align-items:center}.cookies:not(.cookies--d) p{grid-column:1/-1}.cookies:not(.cookies--d) .cookies__c{width:auto;margin:0 0 0 12px;padding:0 4px}}
+@media(prefers-reduced-motion:no-preference){.cookies{animation:cookies .5s cubic-bezier(.2,.8,.2,1) both}@keyframes cookies{from{opacity:0;transform:translateY(18px)}}}`;
+  let boite = null; const place = document.documentElement.classList;
+  function fermer() { if (boite) boite.remove(); boite = null; place.remove('a-bandeau'); }
   function enregistrer(mesure, pub) {
     const avant = (chargeGa || chargeGtm) && choix;
     choix = { mesure, pub, date: Date.now() };
@@ -105,11 +109,12 @@
   }
   const lienInfos = [...document.querySelectorAll('footer a')].find(a => /(confidentialite|privacy)\.html$/.test(a.getAttribute('href') || ''));
   function ouvrir(detail, focus) {
+    const reserve = !focus || place.contains('a-bandeau'); // le texte de la page se place au-dessus du bandeau
     fermer();
     boite = document.createElement('div');
-    boite.className = 'cookies'; boite.setAttribute('role', 'dialog'); boite.setAttribute('aria-label', 'Cookies'); boite.tabIndex = -1;
+    boite.className = 'cookies' + (detail ? ' cookies--d' : ''); boite.setAttribute('role', 'dialog'); boite.setAttribute('aria-label', 'Cookies'); boite.tabIndex = -1;
     const page = lienInfos ? lienInfos.getAttribute('href') : L('confidentialite.html', 'privacy.html');
-    const infos = ` <a href="${page}#cookies">${L('En savoir plus', 'Learn more')}</a>`;
+    const infos = ` <a href="${page}#cookies">${L('En savoir plus', 'About cookies')}</a>`;
     const but = gtm ? L('pour compter les visites et savoir si mes publicités fonctionnent', 'to count visits and see whether my ads work') : L('pour compter les visites et améliorer le site', 'to count visits and improve the site');
     boite.innerHTML = `<p class="cookies__t">${L('Vous acceptez les cookies ?', 'Do you accept cookies?')}</p>
       <p>${L(`Avec votre accord, j’utilise les outils de Google ${but}. Sinon, le site marche pareil.`, `With your permission, I use Google tools ${but}. If not, the site works just the same.`)}${infos}</p>` +
@@ -124,7 +129,7 @@
       else if (b.dataset.b === 'garder') enregistrer(coche('mesure'), coche('pub'));
       else enregistrer(b.dataset.b === 'oui', b.dataset.b === 'oui' && gtm);
     });
-    document.body.append(boite);
+    document.body.append(boite); place.toggle('a-bandeau', reserve);
     if (focus) boite.focus();
   }
 

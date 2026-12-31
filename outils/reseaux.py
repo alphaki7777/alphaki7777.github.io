@@ -39,7 +39,7 @@ if actifs:
         f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONES[nom]}</svg></a></li>'
         for nom, url in actifs.items()
     )
-    bloc = f'<!-- RESEAUX --><ul class="reseaux">{liens}</ul><!-- /RESEAUX -->'
+    bloc = f'<!-- RESEAUX --><ul class="mz-pied__reseaux">{liens}</ul><!-- /RESEAUX -->'
 
 same_as = '"sameAs": ' + json.dumps(list(actifs.values()), ensure_ascii=False)
 total = 0

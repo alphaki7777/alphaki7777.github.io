@@ -1,5 +1,10 @@
 # À compléter
 
+## 0. Avant de publier le nouveau design
+
+- [ ] **Photos de la maison de Mulsanne :** montrer les six photos retouchées à l'hôte et garder son accord écrit. Son accord portait sur les photos d'origine.
+- [ ] **Essai sur un vrai iPhone :** ouvrir l'accueil et la page Mulsanne, puis vérifier le film, le menu et le bandeau cookies.
+
 ## 1. Assurance RC pro (en priorité)
 
 Il me faut le nom de l'assureur et le numéro de contrat. En attendant, rien n'est affiché sur l'assurance. Le texte à remettre est prêt dans le code, sous le repère `TODO ASSURANCE RC PRO` :
