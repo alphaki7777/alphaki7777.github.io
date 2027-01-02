@@ -4,7 +4,7 @@
 
 - [ ] **Photos de la maison de Mulsanne :** montrer les six photos retouchées à l'hôte et garder son accord écrit. Son accord portait sur les photos d'origine.
 - [ ] **Vraie demande d'audit :** remplir le formulaire une fois et vérifier que l'e-mail arrive (regarder aussi dans les indésirables).
-- [ ] **Essai sur un vrai iPhone :** ouvrir l'accueil et la page Mulsanne, puis vérifier le film, le menu et le bandeau cookies.
+- [ ] **Essai sur un vrai iPhone :** le menu, les questions et Qui suis-je s'affichent bien (captures du 02/01/2027). Reste à vérifier le film de l'accueil, la page Mulsanne et le bandeau cookies.
 
 ## 1. Assurance RC pro (en priorité)
 
